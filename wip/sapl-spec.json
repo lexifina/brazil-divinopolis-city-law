@@ -1,0 +1,17 @@
+{
+ "folder": "brazil-divinopolis-city-law",
+ "host": "sapl.divinopolis.mg.leg.br",
+ "city": "Divinópolis",
+ "uf": "MG",
+ "code": "BR-MG-DIVINOPOLIS",
+ "slug": "brazil-divinopolis-city",
+ "tz": "America/Sao_Paulo",
+ "email_domain": "divinopolis.mg.leg.br",
+ "norma": 1865,
+ "ta": 648,
+ "lom_date": "1998-05-26",
+ "lom_year": 1998,
+ "lom_label": "Lei Orgânica do Município de Divinópolis, de 26 de maio de 1998",
+ "lom_title": "Lei Orgânica do Município de Divinópolis",
+ "laws": true
+}
