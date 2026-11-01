@@ -22,7 +22,7 @@
    "url": "https://sapl.divinopolis.mg.leg.br/norma/pesquisar",
    "retrieved": "2026-11-01",
    "licence": "Texts: Câmara Municipal de Divinópolis, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.divinopolis.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
-   "notes": "44 acts in this part."
+   "notes": "41 acts in this part."
   }
  ],
  "laws": {
@@ -48,17 +48,6 @@
    "restores": null,
    "note": null
   },
-  "lei-2026-09751": {
-   "label": "Lei nº 9.751, de 2 de setembro de 2026",
-   "title": "Altera a Lei nº 6.655, de 1º de novembro de 2007, com o fim de atualizar para Auditor Fiscal a nomenclatura e as atribuições do cargo de Fiscal de Rendas.",
-   "kind": "law",
-   "enacted": "2026-09-02",
-   "published": "2026-09-03",
-   "url": "https://sapl.divinopolis.mg.leg.br/norma/22279",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
   "lei-2026-09750": {
    "label": "Lei nº 9.750, de 27 de agosto de 2026",
    "title": "Autoriza a dação de imóvel em pagamento pela execução de obras de construção civil que especifica.",
@@ -66,17 +55,6 @@
    "enacted": "2026-08-27",
    "published": "2026-08-31",
    "url": "https://sapl.divinopolis.mg.leg.br/norma/22254",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2026-09749": {
-   "label": "Lei nº 9.749, de 27 de agosto de 2026",
-   "title": "Altera a Lei nº 9.330 de 2024, que dispõe sobre o uso e ocupação do solo no município de Divinópolis, para estabelecer parâmetros de dimensionamento de vagas, instituir a Anuência Prévia de Trânsito - Condicionada, e fixar soluções alternativas ante a impossibilidade de implantação de vagas, inclusive criando a Contrapartida de Mobilidade Urbana.",
-   "kind": "law",
-   "enacted": "2026-08-27",
-   "published": "2026-08-31",
-   "url": "https://sapl.divinopolis.mg.leg.br/norma/22253",
    "temporary_until": null,
    "restores": null,
    "note": null
@@ -356,17 +334,6 @@
    "restores": null,
    "note": null
   },
-  "lei-2026-09722": {
-   "label": "Lei nº 9.722, de 18 de junho de 2026",
-   "title": "Altera a Lei n° 9.649, de 23 de dezembro de 2025, que dispõe sobre o Plano Plurianual de Governo do Município de Divinópolis, para o período de 2026 a 2029, para a inclusão da ação \"02.06.02.12.365.2060.2358 - GESTÃO DA EDUCAÇÃO INFANTIL (FUNDEB - ETI 4%)\", totalizando o montante de R$ 6.030.000,00.",
-   "kind": "law",
-   "enacted": "2026-06-18",
-   "published": "2026-06-22",
-   "url": "https://sapl.divinopolis.mg.leg.br/norma/22077",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
   "lei-2026-09721": {
    "label": "Lei nº 9.721, de 16 de junho de 2026",
    "title": "Autoriza a criação de espaços reservados para embarque e desembarque de passageiros destinados a motoristas de aplicativos cadastrados e taxistas durante eventos de grande porte no Município de Divinópolis.",
@@ -599,69 +566,6 @@
    ]
   },
   {
-   "slug": "lei-2026-09751",
-   "short": "Lei 9751/2026",
-   "title": "Lei nº 9.751, de 2 de setembro de 2026",
-   "url": "https://sapl.divinopolis.mg.leg.br/norma/22279",
-   "first_law": "lei-2026-09751",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2026-09-03",
-     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/22279/lei_no_9751-2026_-_altera_l_6655-07_-_alteracao_nomenclatura_para_o_cargo_fiscal_de_rendas.pdf",
-     "sha256": "8e2786100fb2b249b9d70669fac2f3043aae8f8464e53e03f36854fc2dbf338e",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI Nº 9.751, DE 02 DE SETEMBRO DE 2026 Altera a Lei nº 6.655, de 1º de novembro de 2007, que dispõe sobre o Plano de Cargos e Salários dos Servidores do Poder Executivo do Município de Divinópolis e dá outras providências, para atualizar a nomenclatura e as atribuições do cargo de Fiscal de Rendas, e dá providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita, sanciono a seguinte Lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º A legenda do tópico GRAU HIERÁRQUICO 18-A, contido no Anexo II-I da Tabela correspondente ao Anexo II da Lei nº 6.655, de 1º de novembro de 2007, na parte que se refere ao cargo de Fiscal de Rendas, passa a constar como Auditor Fiscal, da seguinte forma:\nLEGENDAS Nº Cargo:\nNível:\nEscolaridade ...\n...\n...\n...\nAuditor Fiscal 18/A 3º Grau em Contabilidade, Direito, Economia ou Administração Pública/de Empresas 18/B Pós-Graduação na área de formação ou relacionada a tributos 18/C Mestrado na área de formação ou relacionada a tributos 18/D Doutorado na área de formação ou relacionada a tributos ...\n...\n...\n...\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º O tópico do ANEXO III-I do Anexo III - Habilitação e Enquadramento - da Lei nº 6.655, de 1º de novembro de 2007, na parte que se refere ao cargo de Fiscal de Rendas, passa a vigorar sob a denominação de Auditor Fiscal, da seguinte forma:\nGrau Hierárquico Grupo Cargos Carga Horaria Mês Vagas … … … … ...\nG.H.18 A Auditor Fiscal - Ensino Superior Completo - Ensino Superior Completo em Contabilidade, Direito, Economia ou Administração Pública/de Empresas.\n200 h G.H.18 B Auditor Fiscal - Pós-Graduação na área de formação ou relacionada a tributos 200 h - G.H.18 C Auditor Fiscal - Mestrado na área de formação ou 200 h - Grau Hierárquico Grupo Cargos Carga Horaria Mês Vagas … … … … ...\nrelacionada a tributos G.H.18 D Auditor Fiscal - Doutorado na área de formação ou relacionada a tributos 200 h -\n"
-      },
-      "art-0003": {
-       "label": "Art. 3º",
-       "kind": "article",
-       "text": "Art. 3º O tópico 39 do ANEXO VI-I ADMINISTRAÇÃO GERAL do ANEXO VI - ATRIBUIÇÕES QUADRO GERAL - SERVIDORES EFETIVOS E FUNÇÃO PÚBLICA da Lei nº 6.655, de 1º de novembro de 2007, que se refere ao cargo de Fiscal de Rendas, passa a ser denominado Auditor Fiscal, com a seguinte redação:\nANEXO VI-I - ADMINISTRAÇÃO GERAL ...\n39- AUDITOR FISCAL: planejar, executar e supervisionar ações de fiscalização, lançamento, arrecadação e cobrança dos tributos de competência municipal; atuar na fiscalização compartilhada do IBS, em regime de cooperação federativa, nos termos da Constituição Federal e da legislação complementar aplicável; proceder à constituição do crédito tributário, mediante lançamento de ofício, por homologação ou por declaração, inclusive no que se refere aos tributos sujeitos à não cumulatividade; instruir, em primeira instância administrativa, processos administrativos tributários, inclusive aqueles decorrentes de conflitos interpretativos no período de transição do sistema tributário; atuar na prevenção e repressão de infrações tributárias, inclusive por meio do cruzamento de dados, auditorias digitais e uso de sistemas eletrônicos compartilhados; exercer atividades de inteligência fiscal, análise de risco e monitoramento de conformidade tributária;\nparticipar de ações integradas de fiscalização, inclusive com outros entes federativos, observadas as competências constitucionais; elaborar pareceres técnicos, relatórios fiscais e manifestações em processos administrativos e judiciais relacionados à matéria tributária; acompanhar e aplicar as normas relativas ao contencioso administrativo e à cooperação entre administrações tributárias, conforme previsto na legislação complementar federal; efetuar diligências destinadas a verificar o cumprimento de obrigações tributárias principais e acessórias e à apuração de dados do interesse do fisco, podendo, inclusive, invalidar retificações de declarações efetuadas em desacordo com a legislação tributária vigente; executar os procedimentos de fiscalização, praticando todos os atos definidos na legislação específica, lavrando e efetuando autuações, intimações, notificações, ocorrências e demais termos, laudos e boletins que se fizerem necessários; estimar e arbitrar base de cálculo de impostos municipais, nos termos previstos em lei; promover e acompanhar a apuração do Valor Adicionado Fiscal para fins de determinação do índice de participação do Município nas receitas estadual e federal; colaborar no planejamento de metas coletivas e individuais no âmbito da administração fazendária municipal; estudar e propor métodos e técnicas de aprimoramento da administração tributária; ministrar cursos de reciclagem e aperfeiçoamento em matéria fiscal e tributária; proceder à orientação do sujeito passivo no tocante à aplicação da legislação tributária; supervisionar eventuais atividades de orientação dos contribuintes efetuadas por intermédio de mídia eletrônica, telefone e plantão fiscal; desempenhar outras atividades de maior complexidade e especial interesse da administração, por designação do Secretário da Fazenda; assessorar, em caráter individual ou em grupos de trabalho, as autoridades superiores da Secretaria Municipal de Fazenda ou de outros órgãos da Administração e prestar-lhes assistência especializada, com vista à formulação e à adequação da política tributária ao desenvolvimento econômico, envolvendo planejamento, coordenação, controle, supervisão, orientação e treinamento.\n"
-      },
-      "art-0004": {
-       "label": "Art. 4º",
-       "kind": "article",
-       "text": "Art. 4º No exercício das competências relacionadas ao IBS, o Auditor Fiscal atuará de forma integrada, cooperativa e coordenada, observando:\nI - as diretrizes estabelecidas pela legislação municipal e federal vigente;\nII - as diretrizes e deliberações estabelecidas pelo Comitê Gestor do IBS;\nIII - os princípios da legalidade, eficiência, transparência e segurança jurídica;\nIV - os procedimentos uniformizados de fiscalização e julgamento administrativo.\n"
-      },
-      "art-0005": {
-       "label": "Art. 5º",
-       "kind": "article",
-       "text": "Art. 5º Durante o período de transição do sistema tributário, o Auditor Fiscal poderá exercer, de forma concomitante:\nI - atribuições relativas aos tributos extintos ou em fase de extinção;\nII - atribuições relativas aos novos tributos instituídos pela Reforma Tributária.\n"
-      },
-      "art-0006": {
-       "label": "Art. 6º",
-       "kind": "article",
-       "text": "Art. 6º A atuação do Auditor Fiscal em ambiente de cooperação federativa não afasta nem restringe as competências constitucionais do Município, nem implica subordinação funcional a outros entes federativos.\n"
-      },
-      "art-0007": {
-       "label": "Art. 7º",
-       "kind": "article",
-       "text": "Art. 7º Os casos omissos serão resolvidos pela autoridade administrativa competente.\n"
-      },
-      "art-0008": {
-       "label": "Art. 8º",
-       "kind": "article",
-       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nParágrafo único. A alteração da nomenclatura do cargo de Fiscal de Rendas para Auditor Fiscal aplica-se aos servidores ativos, bem como a aposentados e pensionistas com direito à paridade, sem implicar criação de vantagens remuneratórias.\nDivinópolis, 02 de setembro de 2026.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.751, de 2 de setembro de 2026; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
    "slug": "lei-2026-09750",
    "short": "Lei 9750/2026",
    "title": "Lei nº 9.750, de 27 de agosto de 2026",
@@ -701,64 +605,6 @@
       }
      },
      "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.750, de 27 de agosto de 2026; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2026-09749",
-   "short": "Lei 9749/2026",
-   "title": "Lei nº 9.749, de 27 de agosto de 2026",
-   "url": "https://sapl.divinopolis.mg.leg.br/norma/22253",
-   "first_law": "lei-2026-09749",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2026-08-31",
-     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/22253/lei_no_9749-2026_-_altera_l_9330_-_luos.pdf",
-     "sha256": "bedb161eece0a7f304001bdfb41b8a56f3668c0743883a9170ec694da16483f7",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI Nº 9.749, DE 27 DE AGOSTO DE 2026 Altera a Lei nº 9.330 de 2024, que dispõe sobre o uso e ocupação do solo no município de Divinópolis, para estabelecer parâmetros de dimensionamento de vagas, instituir a Anuência Prévia de Trânsito - Condicionada, e fixar soluções alternativas ante a impossibilidade de implantação de vagas, inclusive criando a Contrapartida de Mobilidade Urbana.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita, sanciono a seguinte Lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º O art. 39-B da Lei nº 9.330/24 passa a vigorar acrescido do parágrafo único, com a seguinte redação:\n\"Art. 39-B. (…) ...\nParágrafo único. Na hipótese de comprovada impossibilidade técnica ou urbanística, para a implantação total ou parcial das vagas exigidas, no próprio imóvel correspondente ao empreendimento, admitir-se-á, alternativamente, uma das seguintes medidas mitigatórias:\na) disponibilização permanente de vagas em imóvel diverso, localizado em raio máximo de até 200 m (duzentos metros) do empreendimento, admitindo-se distância de até 500 m (quinhentos metros), mediante laudo técnico que comprove condições adequadas de acessibilidade, segurança, sinalização e efetiva utilização das vagas, em estacionamento privado regularmente licenciado ou em imóvel legalmente adaptado para essa finalidade;\nb) recolhimento da Contrapartida de Mobilidade Urbana, nos termos desta Lei.\"\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º A Lei nº 9.330/24 passa a vigorar acrescida do art. 39-C, com a seguinte redação:\n\"Art. 39-C. Fica instituída a Contrapartida de Mobilidade Urbana, de natureza compensatória e não tributária, devida ao Município como forma de compensação dos impactos viários, decorrentes da impossibilidade técnica ou urbanística para a implantação das vagas de estacionamento exigidas.\n§ 1º A Contrapartida de Mobilidade Urbana será devida a partir da concessão, renovação ou regularização do alvará de funcionamento, conforme o caso, e será recolhida anualmente, com vencimento em 30 de abril do exercício subsequente.\n§ 2º A Contrapartida de Mobilidade Urbana será devida por cada vaga não implantada, aplicando-se, no primeiro exercício de cobrança, o valor proporcional ao período compreendido entre a data da concessão, renovação ou regularização do alvará e a data do respectivo vencimento, e integralmente nos exercícios subsequentes.\n§ 3º A Contrapartida de Mobilidade Urbana deverá ser fixada com base nos seguintes valores:\nI - para edificações com uso preexistente à data de publicação desta Lei:\na) vaga para motocicleta: 1,5 (um vírgula cinco) UPFMD por vaga, ao ano;\nb) vaga para veículo leve e táxi: 5,5 (cinco vírgula cinco) UPFMD por vaga, ao ano;\nc) vaga para veículo utilitário e veículo de emergência (ambulância): 24,5 (vinte e quatro vírgula cinco) UPFMD por vaga, ao ano;\nd) vaga de curta duração: 10 (dez) UPFMD por vaga, ao ano, correspondente a uma área de até 10 (dez) metros lineares;\ne) vaga para Veículo Urbano de Carga (VUC): 25,0 (vinte e cinco) UPFMD por vaga, ao ano;\nf) vaga para veículo de carga leve: 30,5 (trinta vírgula cinco) UPFMD por vaga, ao ano;\ng) vaga para veículo de carga média: 45,5 (quarenta e cinco vírgula cinco) UPFMD por vaga, ao ano;\nh) vaga para veículo de carga grande: 50,0 (cinquenta) UPFMD por vaga, ao ano;\ni) vaga para ônibus: 55,0 (cinquenta e cinco) UPFMD por vaga, ao ano.\nII - para edificações irregulares implantadas após a vigência desta Lei, executadas sem o atendimento das exigências mínimas de vagas de estacionamento, os valores previstos no inciso I serão aplicados em triplo, por vaga não implantada.\n§ 4º O estabelecimento comercial não enquadrado como Polo Gerador de Viagens (PGVs) que, por necessidade operacional, requeira vaga de carga e descarga ou vaga destinada a veículo de emergência (ambulância, bombeiros ou polícia) e não disponha de área própria para sua implantação, ficará sujeito ao recolhimento da Contrapartida de Mobilidade Urbana, por vaga não implantada, observados os seguintes critérios:\nI - para vaga de carga e descarga, aplicar-se-á o valor previsto na alínea \"e\" do inciso I (vaga para Veículo Urbano de Carga (VUC));\nII - para vaga destinada a veículo de emergência, aplicar-se-á o valor previsto na alínea \"c\" do inciso I (vaga para veículo utilitário e de emergência);\nIII - para vaga de embarque e desembarque, aplicar-se-á o valor previsto na alínea \"d\" do inciso I (vaga de curta duração).\n§ 5º Para fins de cálculo da Contrapartida prevista no § 4º, considera-se, para cada vaga, a dimensão técnica mínima de 2,20 m × 10,00 m, ou outra que venha a ser definida em regulamento pelo órgão municipal de trânsito.\n§ 6º Os recursos arrecadados com a Contrapartida de Mobilidade Urbana deverão ser obrigatoriamente vinculados a ações, obras, projetos e serviços voltados à mobilidade urbana, segurança viária e melhoria do sistema viário municipal, na forma de regulamento.\n§ 7º As vagas de curta duração, embarque e desembarque ou de carga e descarga implantadas em via pública pelo órgão municipal de trânsito e transportes, ainda que vinculadas a Polos Geradores de Viagens, não geram direito adquirido, não se caracterizam como exclusivas e não ensejam presunção de gratuidade permanente.\n§ 8º As vagas referidas no § 7º que tenham sido implantadas anteriormente à vigência desta Lei, sem ônus ao empreendedor, passam a sujeitar-se à Contrapartida de Mobilidade Urbana, observado o prazo de adaptação de 12 (doze) meses, contados da regulamentação desta Lei, para:\nI - implantar as vagas exigidas no interior do lote, quando tecnicamente viável; ou\nII - adequar-se ao recolhimento da Contrapartida de Mobilidade Urbana correspondente.\n§ 9º Findo o prazo previsto no § 8º, o recolhimento da Contrapartida de Mobilidade Urbana passará a ser obrigatório, independentemente da data de implantação da vaga em via pública.\n§ 10. Ficam isentos do recolhimento da Contrapartida de Mobilidade Urbana os Polos Geradores de Viagens vinculados:\nI - à Administração Pública Direta e Indireta da União, dos Estados, do Distrito Federal e dos Municípios;\nII - a entidades privadas sem fins lucrativos, devidamente declaradas de utilidade pública ou reconhecidas como de relevante interesse social, assistencial, educacional ou de saúde, desde que:\na) não explorem atividade econômica com fins lucrativos;\nb) comprovem documentalmente sua natureza jurídica e finalidade institucional;\nc) sejam assim reconhecidas pelo órgão municipal competente.\n§ 11. À isenção prevista no § 10 aplica-se o seguinte:\nI - não afasta a obrigatoriedade de apresentação de estudos técnicos de impacto viário, nem impede a exigência de medidas mitigadoras ou operacionais, quando necessárias à segurança e à fluidez do trânsito;\nII - não gera direito adquirido e poderá ser revista caso haja alteração na natureza jurídica, na finalidade institucional ou no padrão de funcionamento do empreendimento;\nIII - não se aplica aos empreendimentos que, embora formalmente constituídos como entidades sem fins lucrativos, exerçam atividade econômica regular, com cobrança de contraprestação financeira, ainda que revertida integralmente para suas atividades institucionais.\n§ 12. Para fins do disposto no inciso III do § 11, considera-se atividade econômica regular aquela exercida de forma contínua, organizada e remunerada, ainda que sob a forma de mensalidades, taxas, contribuições ou valores equivalentes.\n§ 13. A Contrapartida de Mobilidade Urbana está vinculada exclusivamente ao uso do empreendimento e à sua classificação como Polo Gerador de Viagens, não se caracterizando como obrigação permanente do imóvel.\n§ 14. Cessada a atividade que caracterize o empreendimento como Polo Gerador de Viagens, ou alterado o uso para atividade que não se enquadre nessa classificação, cessará a obrigação de recolhimento da Contrapartida de Mobilidade Urbana, mediante comprovação em procedimento administrativo próprio.\n§ 15. A cessação da obrigação dependerá de vistoria técnica ou ato administrativo formal do órgão municipal competente, atestando a efetiva alteração do uso e do funcionamento do empreendimento.\n§ 16. A Contrapartida de Mobilidade Urbana, sob natureza de compensação financeira, não constitui crédito tributário, não se configurando como taxa, imposto ou contribuição, nem substitui outras obrigações urbanísticas, ambientais ou viárias previstas na legislação vigente.\n§ 17. As vagas implantadas em via pública poderão ser suprimidas, remanejadas ou ter seu uso alterado a qualquer tempo, por decisão técnica do órgão municipal de trânsito e transportes, sem direito à indenização ou à compensação ao empreendedor.\n§ 18. Nos casos de atividades temporárias, sazonais ou intermitentes, o decreto de regulamentação poderá estabelecer critérios diferenciados ou proporcionais para o recolhimento da Contrapartida de Mobilidade Urbana.\"\n"
-      },
-      "art-0003": {
-       "label": "Art. 3º",
-       "kind": "article",
-       "text": "Art. 3º O art. 43 da Lei nº 9.330/24 passa a vigorar com a seguinte redação:\n\"Art. 43. As edificações existentes que não atendam às exigências mínimas de vagas de estacionamento poderão continuar em operação e ter seus alvarás renovados, desde que recolham anualmente a Contrapartida de Mobilidade Urbana relativa às vagas faltantes, nos termos do art. 39-C.\n§ 1º O disposto no caput não se aplica quando ocorrer:\nI - ampliação da área construída superior a 25% (vinte e cinco por cento);\nII - mudança de uso que caracterize a edificação como Polo Gerador de Viagens;\nIII - regularização ou modificação que altere significativamente a demanda por vagas de estacionamento.\n§ 2º Nos casos em que não for tecnicamente viável atender às exigências mínimas de vagas, o interessado deverá apresentar laudo técnico fundamentado, assinado por profissional legalmente habilitado, acompanhado da respectiva Anotação ou Registro de Responsabilidade Técnica, comprovando a impossibilidade de adequação.\n§ 3º Considera-se edificação existente aquela cuja construção tenha sido concluída ou devidamente licenciada até a data de publicação desta Lei.\"\n"
-      },
-      "art-0004": {
-       "label": "Art. 4º",
-       "kind": "article",
-       "text": "Art. 4º A Lei nº 9.330/24 passa a vigorar acrescida do art. 46-A, com a seguinte redação:\n\"Art. 46-A. Os projetos de edificações, ampliações, regularizações ou mudanças de uso que possam se caracterizar como Polos Geradores de Viagens (PGVs) estarão sujeitos à análise prévia do órgão municipal de trânsito e transportes, observados os documentos, procedimentos e prazos estabelecidos neste artigo.\n§ 1º Fica instituída a Anuência Prévia de Trânsito - Condicionada, a ser emitida pelo órgão municipal de trânsito e transportes, nos termos do art. 93 do Código de Trânsito Brasileiro, como etapa preliminar para a tramitação urbanística de empreendimentos que possam se caracterizar como Polos Geradores de Viagens, para fins de viabilização da tramitação do projeto junto aos demais órgãos municipais.\n§ 2º A Anuência Prévia de Trânsito - Condicionada consistirá em parecer técnico preliminar, destinado a verificar a viabilidade viária mínima do empreendimento, contemplando, no mínimo:\nI - o dimensionamento preliminar das vagas de estacionamento, circulações e sistema interno;\nII - os acessos veiculares e de pedestres;\nIII - as áreas de carga e descarga e de embarque e desembarque;\nIV - a inserção do empreendimento no sistema viário do entorno.\n§ 3º A Anuência Prévia de Trânsito - Condicionada:\nI - não substitui a aprovação definitiva do projeto de trânsito;\nII - não autoriza o início do funcionamento da atividade;\nIII - não autoriza a emissão de Habite-se ou de Alvará de Funcionamento;\nIV - não gera direito adquirido, expectativa de direito ou presunção de aprovação final do projeto.\n§ 4º A Anuência Prévia de Trânsito - Condicionada deverá ser emitida no prazo máximo de 10 (dez) dias úteis, contados da data do protocolo da documentação mínima exigida.\n§ 5º Após a emissão da Anuência Prévia de Trânsito - Condicionada, o interessado deverá apresentar o projeto de trânsito definitivo e a documentação técnica complementar exigida, cabendo ao órgão municipal de trânsito e mobilidade urbana o prazo de até 45 (quarenta e cinco) dias corridos, contados do protocolo completo, para a análise técnica conclusiva.\n§ 6º Constatada a necessidade de ajustes, complementações ou correções no projeto, o interessado será notificado para promovê-las no prazo de 15 (quinze) dias corridos, contados da ciência da notificação, cabendo ao órgão municipal de trânsito e transportes igual prazo para nova análise após a reapresentação.\n§ 7º O não atendimento das correções solicitadas no prazo estabelecido implicará o arquivamento do processo, sem prejuízo de novo protocolo pelo interessado.\n§ 8º Todas as manifestações técnicas e decisões proferidas pelo órgão municipal de trânsito e transportes deverão ser expressamente motivadas, de forma clara, objetiva e fundamentada, indicando os critérios técnicos adotados.\n§ 9º Os prazos previstos neste artigo poderão ser suspensos uma única vez, mediante justificativa técnica expressa, quando houver necessidade de diligências externas, pareceres de outros órgãos ou complementações documentais relevantes.\n§ 10. Eventual desatendimento do prazo fixado no § 6º implicará a aprovação tácita.\"\n"
-      },
-      "art-0005": {
-       "label": "Art. 5º",
-       "kind": "article",
-       "text": "Art. 5º O Anexo IV da Lei nº 9.330/24 passa a vigorar com as seguintes alterações:\n\"ANEXO IV ANEXO IV: ÁREAS DE ESTACIONAMENTO 3.1. Polo Gerador de Viagens Categoria de Uso Grau de Classificação Porte Vagas auto C/D E/D Moto Bicicleta Centro de Compras e Serviços (shoppings centers e galerias comerciais) MICROPOLO 1.500m² ≤ AEC ≤ 2.500m² 01 / 35m² 1 VUC + 1 carga leve 1 vaga 2.500m² <AEC ≤ 5.000m² 01 / 30m² 2 carga leve 2 vagas AEC > 5.000m² 01 / 25m² 3 carga leve + 1 carga médio 3 vagas (prever local para táxi) Edifício comercial / loja de departamentos (magazines) / lojas especializadas (conveniências, farmácias, tabacarias, dentre outros) MICROPOLO 500m² ≤ AEC ≤ 1.500m² 01 / 55m² 1 VUC - 1.500m² < AEC ≤ 3.000m² 01 / 50m² 1 carga médio - AEC > 3.000m² 01 / 45m² 1 carga médio - Supermercado, hipermercado, hortomercado, mercearia e similares MICROPOLO 1.500m² ≤ AEC ≤ 2.000m² 01 / 35m² 2 carga médio - 2.000m² < AEC ≤ 3.000m² 01 / 35m² 2 carga leve + 2 carga médio - AEC > 3.000m² 01 / 30m² 4 carga médio + 1 carga grande - Entrepostos, terminais de carga e passageiros, armazéns e depósitos (transbordo e movimentação de mercadorias ou pessoas para redistribuição ou embarque) MICROPOLO 3.000m² ≤ AEC ≤ 3.500m² 01/ 35m² 2 carga leve - 3.500m² < AEC ≤ 4.000m² 01 / 30m² 2 carga leve + 1 utilitário - AEC > 4.000m² 01 / 25m² 2 carga leve + 2 utilitários - Escritórios e edificações destinadas à prestação de serviços com área edificada superior a 6.000 m² MICROPOLO 6.000m² ≤ AEC ≤ 7.500m² 01 / 50m² 2 carga médio 2 vagas 7.500m² < AEC ≤ 9.000m² 01 / 45m² 2 carga médio 3 vagas (prever local para táxi) AEC > 9.000m² 01 / 40m² 2 carga médio 4 vagas (prever local para táxi) (...) Hospital / maternidade / pronto socorro / ambulatório e posto de saúde / clínica médica (com internação) MICROPOLO ≤ 50 leitos 1 vaga / 1 leito 1 carga leve + ambulância conforme Resolução RDC 2 vagas 5% 51 ≤ leitos ≤ 1 vaga / 1,5 leito 1 carga médio + ambulância conforme Resolução RDC 3 vagas (prever local para táxi) 5% > 200 leitos 1 vaga / 2 leitos 2 carga médio + ambulância conforme Resolução RDC 4 vagas (prever local para táxi) 5% (...)\"\n"
-      },
-      "art-0006": {
-       "label": "Art. 6º",
-       "kind": "article",
-       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\n"
-      },
-      "art-0007": {
-       "label": "Art. 7º",
-       "kind": "article",
-       "text": "Art. 7º Revogam-se os §§ 6º, 7º, 8º, 9º, 10, 11 e 12 do art. 46 da Lei nº 9.330/24.\nDivinópolis, 27 de agosto de 2026.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.749, de 27 de agosto de 2026; dated by its publication date in SAPL."
     }
    ]
   },
@@ -2879,39 +2725,6 @@
       }
      },
      "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.723, de 18 de junho de 2026; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2026-09722",
-   "short": "Lei 9722/2026",
-   "title": "Lei nº 9.722, de 18 de junho de 2026",
-   "url": "https://sapl.divinopolis.mg.leg.br/norma/22077",
-   "first_law": "lei-2026-09722",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2026-06-22",
-     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/22077/via_assinada_-_lei_no_9722-2026_-_altera_lei_9649-2025_ppa-copia-impressao.pdf",
-     "sha256": "fd8be13ed97bd397dfd4c2d219f229c4f46983f8e1306fae0e4f771f122a7fc4",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI Nº 9.722, DE 18 DE JUNHO DE 2026 Altera a Lei n° 9.649, de 23 de dezembro de 2025, que dispõe sobre o Plano Plurianual de Governo do Município de Divinópolis, para o período de 2026 a 2029, com a inclusão das ações \"02.06.02.12.367.2060.2356 - GESTÃO DA EDUCAÇÃO ESPECIAL (FUNDEB 70%)\" e \"02.06.02.12.365.2060.2358 - GESTÃO DA EDUCAÇÃO INFANTIL (FUNDEB - ETI 4%)\", totalizando o montante de R$ 14.020.000,00 (quatorze milhões, vinte mil reais) e R$ 6.030.000,00 (seis milhões e trinta mil reais), respectivamente, e atualização dos anexos III e IV.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita, sanciono a seguinte Lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º Acrescenta no Anexo III - Despesa por Programas de Governo e Ações e no Anexo IV - Resumo dos Programas e Ações por Função e Subfunção, da Lei nº 9.649/25, as ações \"02.06.02.12.367.2060.2356 - GESTÃO DA EDUCAÇÃO ESPECIAL (FUNDEB 70%)\" e \"02.06.02.12.365.2060.2358 - GESTÃO DA EDUCAÇÃO INFANTIL (FUNDEB - ETI 4%)\", nos montantes de R$ 14.020.000,00 (quatorze milhões e vinte mil reais) e R$ 6.030.000,00 (seis milhões e trinta mil reais), respectivamente, com seus correspondentes indicadores e metas.\n§ 1º Para inclusão das ações previstas no caput, bem como para adequação das ações utilizadas como fonte de recurso para abertura do respectivo crédito, fica atualizado o Anexo III - Despesa por Programas de Governo e Ações, da Lei nº 9.649/25, que passa a vigorar com a seguinte redação:\nAnexo III Despesa por Programas de Governo e Ações Ações Produto (Un. de medida) Recurso Metas Física Metas Financeiras ...\n2351 - GESTÃO DO ENSINO FUNDAMENTAL (FUNDEB 70%) EFICIÊNCIA DA EXECUÇÃO ORÇAMENTÁRIA (Per) 1.540.000.0000 - Transf.\ndo FUNDEB - Impostos e Transf. de Impostos 400,00 331.644.742,04 ...\n2353 - GESTÃO DA EDUCAÇÃO ESPECIAL (FUNDEB 70%) EFICIÊNCIA DA EXECUÇÃO ORÇAMENTÁRIA (Per) 1.540.000.0000 - Transf.\ndo FUNDEB - Impostos e Transf. de Impostos 400,00 220.738.384,71 ...\n...\n...\n2356 - GESTÃO DA EDUCAÇÃO ESPECIAL (FUNDEB 70%) EFICIÊNCIA DA EXECUÇÃO ORÇAMENTÁRIA (Per) 1.540.000.0000 - Transf.\ndo FUNDEB - Impostos e Transf. de Impostos 400,00 25.587.201,40 2356 - GESTÃO DA EDUCAÇÃO ESPECIAL (FUNDEB 70%) EFICIÊNCIA DA EXECUÇÃO ORÇAMENTÁRIA (Per) 1.540.000.0000 - Transf.\ndo FUNDEB - Impostos e Transf. de Impostos 400,00 14.020.000,00 ...\n2358 - GESTÃO DA EDUCAÇÃO INFANTIL (FUNDEB - ETI 4%) EFICIÊNCIA DA EXECUÇÃO ORÇAMENTÁRIA (Per) 1.540.000.0000 - Transf.\ndo FUNDEB - Impostos e Transf. de Impostos 6.030.000,00 ..\n..\n...\n§ 2º § 2º Para inclusão das ações previstas no caput, bem como para adequação das ações utilizadas como fonte de recurso para abertura do respectivo crédito, fica atualizado o Anexo IV - Resumo dos Programas e Ações por Função e Subfunção, da Lei nº 9.649/25, que passa a vigorar com a seguinte redação:\nAnexo IV Resumo dos Programas e Ações por Função e Subfunção Ação 2026 2027 2028 2029 Total Função: 12 - Educação ...\nSubfunção: 361 - Ensino Fundamental Programa: 2060 - PROGRAMA APRENDER+ DIVINÓPOLIS - EDUCAÇÃO QUE TRANSFORMA 562.906.207,93 ...\n2.351 - GESTÃO DO ENSINO FUNDAMENTAL (FUNDEB 70%) 67.910.000,00 82.888.586,00 90.738.135,10 99.331.036,49 ...\nSubfunção: 365 - Educação Infantil Programa: 2060 - PROGRAMA APRENDER+ DIVINÓPOLIS - EDUCAÇÃO QUE TRANSFORMA 400.219.502,46 ...\n2353 - GESTÃO DA EDUCAÇÃO INFANTIL (FUNDEB 70%) 39.693.500,00 54.977.571,00 60.183.946,97 65.883.366,74 ...\n2358 - GESTÃO DA EDUCAÇÃO INFANTIL (FUNDEB - ETI 4%) 6.030.000,00 ...\nSubfunção: 366 - Educação de jovens e adultos Programa: 2060 - PROGRAMA APRENDER+ DIVINÓPOLIS - EDUCAÇÃO QUE TRANSFORMA 32.821.216,34 2356 - GESTÃO DA EDUCAÇÃO ESPECIAL (FUNDEB 70%) 4.026.500,00 6.547.299,00 7.167.328,22 7.846.074,18 ...\nSubfunção: 367 - Educação Especial Programa: 2060 - PROGRAMA APRENDER+ DIVINÓPOLIS - EDUCAÇÃO QUE TRANSFORMA 117.534.514,99 ...\n2356 - GESTÃO DA EDUCAÇÃO ESPECIAL (FUNDEB 70%) 14.020.000,00 ...\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 18 de junho de 2026.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.722, de 18 de junho de 2026; dated by its publication date in SAPL."
     }
    ]
   },

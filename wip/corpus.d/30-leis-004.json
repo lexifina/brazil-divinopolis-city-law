@@ -22,7 +22,7 @@
    "url": "https://sapl.divinopolis.mg.leg.br/norma/pesquisar",
    "retrieved": "2026-11-01",
    "licence": "Texts: Câmara Municipal de Divinópolis, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.divinopolis.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
-   "notes": "45 acts in this part."
+   "notes": "44 acts in this part."
   }
  ],
  "laws": {
@@ -165,17 +165,6 @@
    "enacted": "2025-12-11",
    "published": "2025-12-16",
    "url": "https://sapl.divinopolis.mg.leg.br/norma/21574",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2025-09642": {
-   "label": "Lei nº 9.642, de 9 de dezembro de 2025",
-   "title": "Altera quantitativos de vagas constantes do ANEXO III-I e do ANEXO III-II - ÁREA DA SAÚDE, ambos da Lei nº6.655/07, que \"dispõe sobre o Plano de Cargos e Salários dos Servidores do Município de Divinópolis\".",
-   "kind": "law",
-   "enacted": "2025-12-09",
-   "published": "2025-12-12",
-   "url": "https://sapl.divinopolis.mg.leg.br/norma/21562",
    "temporary_until": null,
    "restores": null,
    "note": null
@@ -1174,39 +1163,6 @@
       }
      },
      "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.643, de 11 de dezembro de 2025; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2025-09642",
-   "short": "Lei 9642/2025",
-   "title": "Lei nº 9.642, de 9 de dezembro de 2025",
-   "url": "https://sapl.divinopolis.mg.leg.br/norma/21562",
-   "first_law": "lei-2025-09642",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2025-12-12",
-     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21562/lei_no_9642-2025_-_altera_lei_6655-2007_-_altera_comportas_de_cargos.pdf",
-     "sha256": "5a30fb122f0834c85c3a817b2ef47587befa93652d34a2a200ad6c177f6f76a0",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI Nº 9.642, DE 09 DE DEZEMBRO DE 2025 Altera quantitativos de vagas constantes do ANEXO III-I e do ANEXO III-II - ÁREA DA SAÚDE, ambos da Lei nº 6.655, 1º de novembro de 2007, que dispõe sobre o Plano de Cargos e Salários dos Servidores do Município de Divinópolis.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º Ficam alterados os quantitativos de vagas dos cargos abaixo relacionados, constantes do ANEXO III-I e do ANEXO III-II - ÁREA DA SAÚDE, ambos da Lei nº 6.655, de 1º de novembro de 2007, passando a vigorar com a seguinte redação:\nANEXO III-I Grau Hierárquico Grupo Cargos Carga horária/Mês Vagas G.H.39 A Advogado da Assistência Social - Ensino Superior Completo em Direito, com registro na OAB - Ordem dos Advogados do Brasil 150h G.H.11 A Agente de Administração - Ensino Fundamental Completo (artigo 19) - Ensino Médio Completo 200h G.H.18-A A Arquiteto - Ensino Superior Completo e registro no órgão competente 200h G.H.18 A Contador - Ensino Superior Completo e registro no órgão competente 200h G.H.12 A Motorista de Veículos Leves - CNH - Categoria \"B\" - 4ª Série do Ensino Fundamental (artigo 19) - Ensino Fundamental Completo 200h ANEXO III-II ÁREA DA SAÚDE Grau Hierárquico Grupo Cargos Carga horária/Mês Vagas G.H.33 A Atendente de Consultório Dentário - Para Atendimento ao Programa de Saúde da Família - Ensino Fundamental Completo - Registro no órgão competente 200h G.H.28 A Dentista - Especialização em Endodontia - Ensino Superior Completo - Registro no órgão competente 100h G.H.28 A Farmacêutico - Ensino Superior Completo - Registro no órgão competente 100h G.H.27 A Fisioterapeuta - Ensino Superior Completo - Registro no órgão competente 100h G.H.36-A A Médico Generalista - Para Atendimento ao Programa de Saúde da Família - Ensino Superior Completo - Registro no órgão competente 20h G.H.29 A Médico Dermatologista - Ensino Superior Completo - Residência em Dermatologia - Registro no órgão competente 12h G.H.29 A Médico Infectologista - Ensino Superior Completo - Residência em Infectologia - Registro no órgão competente 12h\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 09 de dezembro de 2025.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.642, de 9 de dezembro de 2025; dated by its publication date in SAPL."
     }
    ]
   },

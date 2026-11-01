@@ -22,7 +22,7 @@
    "url": "https://sapl.divinopolis.mg.leg.br/norma/pesquisar",
    "retrieved": "2026-11-01",
    "licence": "Texts: Câmara Municipal de Divinópolis, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.divinopolis.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
-   "notes": "45 acts in this part."
+   "notes": "44 acts in this part."
   }
  ],
  "laws": {
@@ -495,17 +495,6 @@
    "enacted": "2026-03-03",
    "published": "2026-03-05",
    "url": "https://sapl.divinopolis.mg.leg.br/norma/21751",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2026-09659": {
-   "label": "Lei nº 9.659, de 3 de março de 2026",
-   "title": "Altera a Lei 6.655, de 01 de novembro de 2007, que dispõe sobre o Plano de Cargos e Salários dos Servidores do Poder Executivo do Município de Divinópolis, para estabelecer as gratificação para os cargos de Coordenador de Centro de Referência de Assistência Social (CRAS) e Coordenador de Centro de Referência Especializado de Assistência Social (CREAS).",
-   "kind": "law",
-   "enacted": "2026-03-03",
-   "published": "2026-03-05",
-   "url": "https://sapl.divinopolis.mg.leg.br/norma/21750",
    "temporary_until": null,
    "restores": null,
    "note": null
@@ -2419,49 +2408,6 @@
       }
      },
      "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.660, de 3 de março de 2026; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2026-09659",
-   "short": "Lei 9659/2026",
-   "title": "Lei nº 9.659, de 3 de março de 2026",
-   "url": "https://sapl.divinopolis.mg.leg.br/norma/21750",
-   "first_law": "lei-2026-09659",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2026-03-05",
-     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21750/lei_no_9659-2026_-_altera_l_6655-2007_-_gratificacao_coordenador_cras_e_creas.pdf",
-     "sha256": "c436858cb1e91106b2920592130f3f2a06dd8b09b27acfa943a6df67e578aa14",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI Nº 9.659, DE 03 DE MARÇO DE 2026 Altera a Lei 6.655, de 01 de novembro de 2007, que dispõe sobre o Plano de Cargos e Salários dos Servidores do Poder Executivo do Município de Divinópolis, para estabelecer as gratificação para os cargos de Coordenador de Centro de Referência de Assistência Social (CRAS) e Coordenador de Centro de Referência Especializado de Assistência Social (CREAS).\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º O art. 11 da Lei nº 6.655, de 1º de novembro de 2007, passa a vigorar acrescido do\n§ 10, com a seguinte redação:\n\"Art. 11. (...)\n§ 10. Para as funções de Coordenador de Centro de Referência de Assistência Social (CRAS) e Coordenador de Centro de Referência Especializado de Assistência Social (CREAS), privativas de servidor investido em cargo de provimento efetivo, serão pagas as gratificações fixadas no Anexo IX desta Lei, observando-se:\nI - o servidor deverá possuir formação de nível superior, bem como integrar equipe de referência do Sistema Único de Assistência Social (SUAS), em conformidade com a Norma Operacional Básica de Recursos Humanos do SUAS;\nII - uma vez designado para a função gratificada, o servidor deverá cumprir jornada de 40 (quarenta) horas semanais, independentemente da carga horária do cargo efetivo de origem;\nIII - caso o servidor ocupe mais de um cargo do quadro de pessoal efetivo, a gratificação vincular-se-á à matrícula funcional mais antiga;\nIV - fica vedada a percepção decorrente de horas extraordinárias de atividade.\"\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º A Lei nº 6.655, de 1º de novembro de 2007, passa a vigorar acrescida do Anexo IX, com a seguinte redação:\nANEXO IX FUNÇÕES GRATIFICADAS - COORDENAÇÕES DO SUAS / CRAS / CREAS ATIVIDADE QUANTIDADE GRATIFICAÇÃO Coordenador de Centro de Referência de Assistência Social (CRAS) 21 UPFMD Coordenador de Centro de Referência Especializado de Assistência Social (CREAS) 21 UPFMD\n"
-      },
-      "art-0003": {
-       "label": "Art. 3º",
-       "kind": "article",
-       "text": "Art. 3º As despesas decorrentes da execução desta Lei ocorrerão por conta das dotações orçamentárias próprias, podendo utilizar recursos do cofinanciamento federal do Sistema Único de Assistência Social (SUAS), nos termos da legislação vigente.\n"
-      },
-      "art-0004": {
-       "label": "Art. 4º",
-       "kind": "article",
-       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 03 de março de 2026.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.659, de 3 de março de 2026; dated by its publication date in SAPL."
     }
    ]
   },
