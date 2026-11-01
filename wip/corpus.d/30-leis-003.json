@@ -1,0 +1,2526 @@
+{
+ "country": {
+  "code": "BR-MG-DIVINOPOLIS",
+  "name": "Divinópolis",
+  "slug": "brazil-divinopolis-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Divinópolis (SAPL)",
+   "email": "sapl@divinopolis.mg.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Divinópolis, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.divinopolis.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Divinópolis, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-01",
+   "licence": "Texts: Câmara Municipal de Divinópolis, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.divinopolis.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "45 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-09705": {
+   "label": "Lei nº 9.705, de 18 de maio de 2026",
+   "title": "Autoriza o Poder Executivo Municipal a adotar as providências necessárias para fomentar a adesão de hospitais privados e entidades filantrópicas ao programa federal \"Agora Tem Especialistas\", com o objetivo de ampliar o acesso da população aos serviços especializados do Sistema Único de Saúde (SUS).",
+   "kind": "law",
+   "enacted": "2026-05-18",
+   "published": "2026-05-20",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21991",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-00252": {
+   "label": "Lei Complementar nº 252, de 18 de maio de 2026",
+   "title": "Altera a Lei Complementar nº 30, de 14 de agosto de 1996, que \"Aprova o Código de Saúde para o Município de Divinópolis\", para atribuir à regulamento próprio a fixação da data base e forma de pagamento da taxa de Fiscalização Sanitária .",
+   "kind": "law",
+   "enacted": "2026-05-18",
+   "published": "2026-05-20",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21994",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09703": {
+   "label": "Lei nº 9.703, de 13 de maio de 2026",
+   "title": "Dispõe sobre o a aplicação de multa ao cidadão que impedir ou dificultar a passagem, o trânsito ou a operação de máquinas motoniveladoras (\"patrol\") ou qualquer outro equipamento utilizado para manutenção, patrolamento, alargamento ou reparos de vias públicas e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-13",
+   "published": "2026-05-15",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21979",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09702": {
+   "label": "Lei nº 9.702, de 13 de maio de 2026",
+   "title": "Dispõe sobre a permissão de substituição dos sinais sonoros convencionais por sinais musicais ou visuais adequados em instituições municipais de ensino e outros estabelecimentos, visando à inclusão de estudantes e pessoas com hipersensibilidade sensorial.",
+   "kind": "law",
+   "enacted": "2026-05-13",
+   "published": "2026-05-15",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21978",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09701": {
+   "label": "Lei nº 9.701, de 4 de maio de 2026",
+   "title": "Institui no âmbito do município de Divinópolis o Selo Municipal \"Sabores de Divinópolis\" para produtos das agroindústrias familiares cadastradas no município de Divinópolis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-04",
+   "published": "2026-05-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21962",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09699": {
+   "label": "Lei nº 9.699, de 28 de abril de 2026",
+   "title": "Altera a Lei nº 9.313, de 14 de dezembro de 2023, que autoriza a doação de imóvel de propriedade do Município ao SINVESD - Sindicato da Indústria e do Vestuário de Divinópolis, a fim de autorizar a celebração de parcerias e estender o prazo para destinação e edificação.",
+   "kind": "law",
+   "enacted": "2026-04-28",
+   "published": "2026-05-01",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21948",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09697": {
+   "label": "Lei nº 9.697, de 15 de abril de 2026",
+   "title": "Autoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o crédito adicional suplementar no montante de R$ 19.717.317,61 (dezenove milhões, setecentos e dezessete mil, trezentos e dezessete reais e sessenta e um centavos).",
+   "kind": "law",
+   "enacted": "2026-04-15",
+   "published": "2026-04-20",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21922",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-00251": {
+   "label": "Lei Complementar nº 251, de 13 de abril de 2026",
+   "title": "Altera a Lei Complementar nº 126, de 26 de dezembro de 2006, que reestrutura a Previdência Municipal dos Servidores do Município de Divinópolis - DIVIPREV, para estabelecer condições para a participação como membros do Conselho Fiscal e Administrativo e desobrigar a consulta prévia de Projetos Leis a membros desses conselhos.",
+   "kind": "law",
+   "enacted": "2026-04-13",
+   "published": "2026-04-24",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21897",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09696": {
+   "label": "Lei nº 9.696, de 7 de abril de 2026",
+   "title": "Institui o Selo \"Empresa Amiga do Universitário\" no âmbito do Município de Divinópolis/MG.",
+   "kind": "law",
+   "enacted": "2026-04-07",
+   "published": "2026-04-08",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21878",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09695": {
+   "label": "Lei nº 9.695, de 7 de abril de 2026",
+   "title": "Cria a Faixa Prefeital, como distintivo do cargo de Prefeito do Município de Divinópolis.",
+   "kind": "law",
+   "enacted": "2026-04-07",
+   "published": "2026-04-08",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21877",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09694": {
+   "label": "Lei nº 9.694, de 7 de abril de 2026",
+   "title": "Institui a Semana Municipal da Podologia e o Dia Municipal do Podólogo no Município de Divinópolis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-07",
+   "published": "2026-04-08",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21876",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09693": {
+   "label": "Lei nº 9.693, de 1 de abril de 2026",
+   "title": "Denomina \"José Alves Campos\" a Rua \"Vinte e Quatro\", localizada no Bairro Golden Sul, neste município.",
+   "kind": "law",
+   "enacted": "2026-04-01",
+   "published": "2026-04-07",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21864",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09692": {
+   "label": "Lei nº 9.692, de 1 de abril de 2026",
+   "title": "Denomina \"Dona Ivone Morato\" a Praça localizada na Rua Itutinga, entre as Ruas Profª. Diva e Ítalo Cônsoli, no Bairro Nossa Senhora da Conceição, neste Município.",
+   "kind": "law",
+   "enacted": "2026-04-01",
+   "published": "2026-04-07",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21863",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09691": {
+   "label": "Lei nº 9.691, de 1 de abril de 2026",
+   "title": "Dispõe sobre a obrigatoriedade de disponibilização de ao menos uma unidade na versão impressa ou em tablet do cardápio em estabelecimentos comerciais no Município de Divinópolis, quando optarem por oferecer aos consumidores cardápio na forma digital, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-01",
+   "published": "2026-04-07",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21862",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09690": {
+   "label": "Lei nº 9.690, de 1 de abril de 2026",
+   "title": "Dispõe sobre a definição do local de entrega de mercadorias de pequeno porte, realizada por entregadores em condomínios residenciais e comerciais no Município de Divinópolis.",
+   "kind": "law",
+   "enacted": "2026-04-01",
+   "published": "2026-04-07",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21861",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09689": {
+   "label": "Lei nº 9.689, de 1 de abril de 2026",
+   "title": "Dispõe sobre a proteção da lotação ou setor de trabalho de servidoras públicas submetidas a medidas protetivas nos Portais de Transparência dos Poderes Executivo e Legislativo do Município de Divinópolis/MG e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-01",
+   "published": "2026-04-07",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21860",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09687": {
+   "label": "Lei nº 9.687, de 30 de março de 2026",
+   "title": "Autoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde o crédito adicional suplementar no montante de R$ 4.397.007,09 (quatro milhões, trezentos e noventa e sete mil e sete reais e nove centavos).",
+   "kind": "law",
+   "enacted": "2026-03-30",
+   "published": "2026-03-31",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21847",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09686": {
+   "label": "Lei nº 9.686, de 26 de março de 2026",
+   "title": "Institui e inclui no Calendário Oficial de Eventos e Festas do Município de Divinópolis o Dia Municipal dos Legendários.",
+   "kind": "law",
+   "enacted": "2026-03-26",
+   "published": "2026-03-27",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21832",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09685": {
+   "label": "Lei nº 9.685, de 26 de março de 2026",
+   "title": "Altera a Lei nº 5.207, de 23 de novembro de 2001, que \"Dispõe sobre a declaração de utilidade pública e dá outras providências\", para estabelecer nova data de prestação de contas para as entidades declaradas de utilidade pública e acrescentar critérios para aquelas beneficiadas por emendas parlamentares.",
+   "kind": "law",
+   "enacted": "2026-03-26",
+   "published": "2026-03-27",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21831",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09684": {
+   "label": "Lei nº 9.684, de 23 de março de 2026",
+   "title": "Institui a Semana Municipal da Fonoaudiologia no calendário oficial de Divinópolis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-23",
+   "published": "2026-03-25",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21822",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09683": {
+   "label": "Lei nº 9.683, de 23 de março de 2026",
+   "title": "Institui, no âmbito do Município de Divinópolis, a Semana Municipal da Juventude Cristã e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-23",
+   "published": "2026-03-25",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21821",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09682": {
+   "label": "Lei nº 9.682, de 23 de março de 2026",
+   "title": "Autoriza o município a instituir o programa \"Cuidando de Quem Cuida\", visando promover ações de orientação e atenção às mães e famílias atípicas no município de Divinópolis, e estabelece a Semana da Maternidade Atípica.",
+   "kind": "law",
+   "enacted": "2026-03-23",
+   "published": "2026-03-25",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21820",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09681": {
+   "label": "Lei nº 9.681, de 19 de março de 2026",
+   "title": "Denomina \"Mussula Apolinário de Brito\" a Rua \"Treze\", nos bairros Residencial São Frei Galvão e Nova Suiça, neste Município.",
+   "kind": "law",
+   "enacted": "2026-03-19",
+   "published": "2026-03-23",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21812",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09680": {
+   "label": "Lei nº 9.680, de 19 de março de 2026",
+   "title": "Autoriza o Poder Executivo a instituir a Campanha \"Junho Verde\", no âmbito do município de Divinópolis/MG.",
+   "kind": "law",
+   "enacted": "2026-03-19",
+   "published": "2026-03-23",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21811",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09679": {
+   "label": "Lei nº 9.679, de 19 de março de 2026",
+   "title": "Institui no âmbito do município de Divinópolis, а Semana de Conscientização e Incentivo à Amamentação, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-19",
+   "published": "2026-03-23",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21810",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09678": {
+   "label": "Lei nº 9.678, de 19 de março de 2026",
+   "title": "Declara de utilidade pública a Associação \"Agência de Desenvolvimento Novo Oeste\", com sede e foro no município de Divinópolis.",
+   "kind": "law",
+   "enacted": "2026-03-19",
+   "published": "2026-03-23",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21809",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09677": {
+   "label": "Lei nº 9.677, de 19 de março de 2026",
+   "title": "Regulamenta os parâmetros urbanísticos de uso e ocupação do solo dos lotes 207 e 237, da quadra 10, zona 17, situados no Centro deste município.",
+   "kind": "law",
+   "enacted": "2026-03-19",
+   "published": "2026-03-25",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21819",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09676": {
+   "label": "Lei nº 9.676, de 19 de março de 2026",
+   "title": "Autoriza o Poder Executivo a desafetar e a alienar o imóvel público que especifica.",
+   "kind": "law",
+   "enacted": "2026-03-19",
+   "published": "2026-03-23",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21808",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09675": {
+   "label": "Lei nº 9.675, de 12 de março de 2026",
+   "title": "Declara de utilidade pública o Instituto Musa de Divinópolis, com sede e foro neste Município.",
+   "kind": "law",
+   "enacted": "2026-03-12",
+   "published": "2026-03-16",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21788",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09674": {
+   "label": "Lei nº 9.674, de 12 de março de 2026",
+   "title": "Declara de utilidade pública a Associação Olhares Notáveis de apoio às pessoas com Transtorno do Espectro Autista (TEA).",
+   "kind": "law",
+   "enacted": "2026-03-12",
+   "published": "2026-03-16",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21787",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09673": {
+   "label": "Lei nº 9.673, de 12 de março de 2026",
+   "title": "Dispõe sobre a utilização de pulseiras de identificação para pessoas com Transtorno do Espectro Autista (TEA) e com deficiências ocultas nas unidades públicas de saúde do Município de Divinópolis.",
+   "kind": "law",
+   "enacted": "2026-03-12",
+   "published": "2026-03-23",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21807",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09672": {
+   "label": "Lei nº 9.672, de 12 de março de 2026",
+   "title": "Denomina \"Júlio Maria Pinto\" a Praça localizada entre as Ruas Petrópolis, Pedro Pires, Orsini Gomides Campos e São Sebastião, no Bairro São Sebastião.",
+   "kind": "law",
+   "enacted": "2026-03-12",
+   "published": "2026-03-16",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21786",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09670": {
+   "label": "Lei nº 9.670, de 12 de março de 2026",
+   "title": "Dispõe sobre o reconhecimento da Alvorada de Santo Antônio e São Sebastião realizada em Santo Antônio dos Campos, como patrimônio imaterial do Município de Divinópolis.",
+   "kind": "law",
+   "enacted": "2026-03-12",
+   "published": "2026-03-16",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21784",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09669": {
+   "label": "Lei nº 9.669, de 11 de março de 2026",
+   "title": "Autoriza o Poder Executivo a abrir na Superintendência de Obras Públicas e Planejamento, o crédito adicional suplementar no montante de R$ 17.924.838,38 (dezessete milhões, novecentos e vinte e quatro mil, oitocentos e trinta e oito reais e trinta e oito centavos).",
+   "kind": "law",
+   "enacted": "2026-03-11",
+   "published": "2026-03-12",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21776",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09668": {
+   "label": "Lei nº 9.668, de 10 de março de 2026",
+   "title": "Cria o Selo \"Empresa Sustentável\" no Município de Divinópolis, destinado a reconhecer empresas que adotem boas práticas ambientais, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-10",
+   "published": "2026-03-12",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21775",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09667": {
+   "label": "Lei nº 9.667, de 5 de março de 2026",
+   "title": "Dispõe sobre o reconhecimento da Festa do Carro de Boi, como Patrimônio Cultural Imaterial do Município de Divinópolis.",
+   "kind": "law",
+   "enacted": "2026-03-05",
+   "published": "2026-03-06",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21761",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09666": {
+   "label": "Lei nº 9.666, de 5 de março de 2026",
+   "title": "Declara de utilidade pública a Associação de Formação de Atletas Mirins - AFAM, com sede e foro neste município.",
+   "kind": "law",
+   "enacted": "2026-03-05",
+   "published": "2026-03-06",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21760",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09665": {
+   "label": "Lei nº 9.665, de 3 de março de 2026",
+   "title": "Reconhece a Seresta como Patrimônio Cultural Imaterial do Município de Divinópolis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-03",
+   "published": "2026-03-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21753",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09664": {
+   "label": "Lei nº 9.664, de 3 de março de 2026",
+   "title": "Denomina \"Antônio Lino de Azevedo\" a praça de Esportes do Bairro Jardim Betânia neste Município.",
+   "kind": "law",
+   "enacted": "2026-03-03",
+   "published": "2026-03-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21754",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09663": {
+   "label": "Lei nº 9.663, de 3 de março de 2026",
+   "title": "Declara de utilidade Pública a \"Associação Cultural Roça Mãe Dandá\".",
+   "kind": "law",
+   "enacted": "2026-03-03",
+   "published": "2026-03-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21756",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09662": {
+   "label": "Lei nº 9.662, de 3 de março de 2026",
+   "title": "Denomina \"Leonardo Antônio dos Santos\" a praça localizada no Complexo Esportivo do Bairro Belo Vale.",
+   "kind": "law",
+   "enacted": "2026-03-03",
+   "published": "2026-03-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21755",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09661": {
+   "label": "Lei nº 9.661, de 3 de março de 2026",
+   "title": "Institui o \"Dia Cidade das Histórias\".",
+   "kind": "law",
+   "enacted": "2026-03-03",
+   "published": "2026-03-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21752",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09660": {
+   "label": "Lei nº 9.660, de 3 de março de 2026",
+   "title": "Institui o Programa de Incentivo à Cidadania Ativa, no município de Divinópolis, autorizando a concessão de recompensa, por denúncia que permita a identificação e responsabilização de autores de infrações contra o patrimônio público, o meio ambiente e a ordem pública.",
+   "kind": "law",
+   "enacted": "2026-03-03",
+   "published": "2026-03-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21751",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09659": {
+   "label": "Lei nº 9.659, de 3 de março de 2026",
+   "title": "Altera a Lei 6.655, de 01 de novembro de 2007, que dispõe sobre o Plano de Cargos e Salários dos Servidores do Poder Executivo do Município de Divinópolis, para estabelecer as gratificação para os cargos de Coordenador de Centro de Referência de Assistência Social (CRAS) e Coordenador de Centro de Referência Especializado de Assistência Social (CREAS).",
+   "kind": "law",
+   "enacted": "2026-03-03",
+   "published": "2026-03-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21750",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-09658": {
+   "label": "Lei nº 9.658, de 3 de março de 2026",
+   "title": "Altera dispositivos da Lei Municipal nº 8.601, de 22 de maio de 2019, que dispõe sobre a aplicação de multa ao cidadão que for flagrado jogando lixo em logradouros públicos, aumentando o valor da penalidade e instituindo canal oficial para denúncias.",
+   "kind": "law",
+   "enacted": "2026-03-03",
+   "published": "2026-03-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21749",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-09705",
+   "short": "Lei 9705/2026",
+   "title": "Lei nº 9.705, de 18 de maio de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21991",
+   "first_law": "lei-2026-09705",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-20",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21991/lei_no_9705-2026_-_fomento_ao_programa_federal_agora_tem_especialistas.pdf",
+     "sha256": "a51609e8e1aeef5f5b910cb69c9bf92a8d74c435c2caecf3ee1bda3ee349a9e4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.705, DE 18 DE MAIO DE 2026 Autoriza o Poder Executivo Municipal a adotar as providências necessárias para fomentar a adesão de hospitais privados e entidades filantrópicas ao Programa Federal \"Agora Tem Especialistas\", com o objetivo de ampliar o acesso da população aos serviços especializados do Sistema Único de Saúde (SUS).\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a adotar as providências necessárias para fomentar a adesão de hospitais privados e entidades filantrópicas ao Programa Federal \"Agora Tem Especialistas\", nos termos da Portaria GM/MS nº 7.266, de 18 de junho de 2025, com o objetivo de ampliar o acesso da população aos serviços especializados do SUS.\n§ 1º O objetivo desta autorização é a ampliação da oferta de atendimentos especializados à população usuária do Sistema Único de Saúde (SUS), com foco na redução das filas de espera por consultas, exames e cirurgias, conforme diretrizes federais.\n§ 2º A adesão das instituições poderá ocorrer:\nI - pela compensação de dívidas tributárias junto à União;\nII - quando não houver débitos, pela concessão de créditos tributários para abatimento futuro de tributos federais, observados os limites legais estabelecidos pelo Governo Federal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para a efetivação dos objetivos desta Lei, o Poder Executivo poderá:\nI - identificar e mapear hospitais e entidades aptas à adesão;\nII - fornecer apoio técnico e institucional às instituições interessadas;\nIII - formalizar pactuações administrativas que integrem os atendimentos ao fluxo da regulação do SUS local;\nIV - priorizar demandas reprimidas da rede municipal no planejamento dos atendimentos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Secretaria Municipal de Saúde poderá, na forma do regulamento:\nI - acompanhar a execução dos serviços prestados no âmbito do programa;\nII - adotar mecanismos de controle, transparência e prestação de contas;\nIII - promover articulação com o Conselho Municipal de Saúde para acompanhamento e validação social da medida.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 18 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.705, de 18 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-00252",
+   "short": "LC 252/2026",
+   "title": "Lei Complementar nº 252, de 18 de maio de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21994",
+   "first_law": "lc-2026-00252",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-20",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21994/lei_complementar_no_252-2026.pdf",
+     "sha256": "dfe4c503f8b2550cde2c5f8b0a301ea004ca7b451b78e3f119d591d36355818d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 252, DE 18 DE MAIO DE 2026 Altera a Lei Complementar nº 30, de 14 de agosto de 1996, que aprova o Código de Saúde para o Município de Divinópolis.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita Municipal, em seu nome, sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O § 8º do art. 37 da Lei Complementar nº 30, de 14 de agosto de 1996, passa a vigorar com a seguinte redação:\n\"Art. 37 (…)\n§ 8º A Taxa de Fiscalização Sanitária deverá ser recolhida anualmente, observando-se a data-base e formas de pagamento fixadas em regulamento próprio do Executivo, cabendo aos estabelecimentos o dever de cumprir as legislações sanitárias vigentes, sob pena de suspensão ou cassação do alvará. \"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nDivinópolis, 18 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 252, de 18 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09703",
+   "short": "Lei 9703/2026",
+   "title": "Lei nº 9.703, de 13 de maio de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21979",
+   "first_law": "lei-2026-09703",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-15",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21979/lei_no_9703-2026_-_multa_cidadao-_impedimento_de_patrol.pdf",
+     "sha256": "66eedb34d2365c2f3f575842692b9ad8a1cbcd57d3e34e08dec93f94c17d0efb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.703, DE 13 DE MAIO DE 2026 Dispõe sobre a aplicação de multa ao cidadão que impedir ou dificultar a passagem, o trânsito ou a operação de máquinas motoniveladoras (\"patrol\") ou qualquer outro equipamento utilizado para manutenção, patrolamento, alargamento ou reparos de vias públicas e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Será multado todo cidadão que impedir ou dificultar a passagem, o trânsito ou a operação de máquinas motoniveladoras (\"patrol\") ou qualquer outro equipamento utilizado para manutenção, patrolamento, alargamento ou reparos de vias públicas, tanto na zona urbana quanto na zona rural do Município de Divinópolis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os infratores desta Lei serão penalizados com multa correspondente ao valor de 10 (dez) UPFMDs (Unidade Padrão Fiscal do Município de Divinópolis), impondose a multa em dobro no caso de reincidência. Parágrafo único. Em se tratando de pessoa jurídica, além da multa, poderá haver interdição temporária, cassação de alvará de localização e funcionamento ou outras penalidades previstas na legislação municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As penalidades previstas nesta Lei serão aplicadas mediante auto de infração lavrado contra o infrator, contendo as seguintes informações:\nI - local, data e hora da lavratura;\nII - qualificação do autuado;\nIII - descrição do fato constitutivo da infração;\nIV - dispositivo legal infringido;\nV - identificação do agente autuante, com assinatura, cargo ou função e número da matrícula;\nVI - assinatura do autuado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O agente responsável pela autuação poderá solicitar, sempre que necessário, auxílio de força policial quando o infrator dificultar o cumprimento das medidas previstas no art. 3º desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica instituído canal oficial de denúncias, a ser regulamentado pelo Poder Executivo, podendo funcionar por meio de telefone, aplicativo móvel ou plataforma digital, com a possibilidade de envio de fotos, vídeos e localização geográfica.\nParágrafo único. A identidade do denunciante será preservada sempre que solicitado, nos termos da legislação vigente.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo poderá firmar parcerias com órgãos e entidades afins, bem como organizações não governamentais, para realização de campanhas educativas e de divulgação desta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Para conhecimento desta Lei e conscientização da população, o Poder Executivo dará ampla publicidade e divulgação ao seu conteúdo.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º As despesas decorrentes da implantação desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Caberá ao Poder Executivo estabelecer as normas complementares necessárias para garantir a plena execução desta Lei.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 13 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.703, de 13 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09702",
+   "short": "Lei 9702/2026",
+   "title": "Lei nº 9.702, de 13 de maio de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21978",
+   "first_law": "lei-2026-09702",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-15",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21978/lei_no_9702-2026_-_substituicao_sinais_sonoros_em_instituicoes_de_ensino.pdf",
+     "sha256": "0fdc0d1dd71f57db8102b59ba28d77d3b2fa4826e53884795e9d16ffa58d5df4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.702, DE 13 DE MAIO DE 2026 Dispõe sobre a permissão de substituição dos sinais sonoros convencionais por sinais musicais ou visuais adequados em instituições municipais de ensino e outros estabelecimentos, visando à inclusão de estudantes e pessoas com hipersensibilidade sensorial.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º No âmbito da política dos direitos da pessoa com deficiência no Município de Divinópolis, fica permitida a adequação dos ambientes escolares às características dos estudantes com deficiência, especialmente daqueles com hipersensibilidade sensorial, por meio da adoção de medidas individuais ou coletivas que favoreçam o acesso, a permanência, a participação e a aprendizagem desses estudantes nos estabelecimentos de ensino.\nParágrafo único. Os sinais sonoros utilizados nos estabelecimentos de educação básica públicos e privados, vinculados ao sistema municipal de educação, poderão ser substituídos por sinais musicais ou visuais adequados aos estudantes com transtorno do espectro autista ou com outras deficiências que acarretem a hipersensibilidade sensorial.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As medidas apresentadas nesta Lei podem ser incluídas na realização de eventos culturais, exposições, sessões de cinema e teatro, casas de espetáculos e demais espaços abertos à participação do público em geral, os quais se adaptarão às características de pessoas com transtorno do espectro autista ou de outras deficiências que acarretem hipersensibilidade sensorial.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo poderá fornecer orientações técnicas e pedagógicas, por meio da Secretaria Municipal de Educação e da Secretaria Municipal de Saúde, para apoiar as escolas e demais estabelecimentos no processo de adaptação do sinal sonoro mais indicado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 13 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.702, de 13 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09701",
+   "short": "Lei 9701/2026",
+   "title": "Lei nº 9.701, de 4 de maio de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21962",
+   "first_law": "lei-2026-09701",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21962/lei_no_9701-2026_-_selo_sabores_de_divinopolis_-_produtos_das_agroindustrias_familiares.pdf",
+     "sha256": "99d6db0535231de04f02617fab27993034198ce46fe04851292fc2695d803502",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.701, DE 04 DE MAIO DE 2026 Institui, no âmbito do Município de Divinópolis, o Selo Municipal \"Sabores de Divinópolis\" para produtos das agroindústrias familiares cadastradas no Município e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Divinópolis, o Selo Municipal \"Sabores de Divinópolis\", destinado a identificar e destacar os produtos oriundos da agroindústria familiar local, visando:\nI - valorizar a produção local e fortalecer a identidade cultural do Município;\nII - incentivar o consumo de produtos locais, agregando valor à agricultura familiar;\nIII - estimular práticas de produção sustentável e o desenvolvimento econômico regional;\nIV - promover a segurança alimentar e nutricional da população.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Selo \"Sabores de Divinópolis\" será concedido às agroindústrias familiares e produtores rurais que atendam aos seguintes critérios:\nI - serem sediadas e formalmente registradas no Município e obedecerem às normas de produção e comercialização vigentes;\nII - utilizarem, preferencialmente, insumos locais e adotarem práticas sustentáveis de produção;\nIII - respeitarem as legislações sanitárias e ambientais aplicáveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A concessão do Selo será realizada mediante solicitação formal do produtor ou da cooperativa, acompanhada da documentação que comprove o cumprimento dos requisitos estabelecidos em regulamento criado pela Secretaria responsável, a ser designada pelo Executivo Municipal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A fiscalização e a gestão do Selo caberão à Secretaria designada, que deverá:\nI - avaliar as solicitações com base nos critérios definidos;\nII - manter um cadastro atualizado dos produtos certificados;\nIII - realizar campanhas de divulgação para incentivar o consumo de produtos com o Selo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Selo poderá ser utilizado nas embalagens, nos materiais de divulgação e nos pontos de venda, garantindo maior visibilidade aos produtos.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo poderá regulamentar esta Lei, especificando os procedimentos para solicitação, concessão e fiscalização do uso do Selo, além da designação do órgão responsável.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 04 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.701, de 4 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09699",
+   "short": "Lei 9699/2026",
+   "title": "Lei nº 9.699, de 28 de abril de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21948",
+   "first_law": "lei-2026-09699",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-01",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21948/lei_no_9699-2026_-_altera_l_9313-2023.pdf",
+     "sha256": "a778507ddc10a43b9558c39e1e0174cb1248e26797afa3298f127903a35a2191",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.699, DE 28 DE ABRIL DE 2026 Altera a Lei nº 9.313, de 14 de dezembro de 2023, que autoriza a doação de imóvel de propriedade do Município ao SINVESD - Sindicato da Indústria e do Vestuário de Divinópolis.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 2º da Lei nº 9.313/23 passa a vigorar acrescido do § 3º, com a seguinte redação:\n\"Art. 2º (…)\n§ 3º Fica a donatária autorizada a celebrar parcerias com a finalidade de executar os encargos descritos nesta Lei, sem prejuízo da forma de uso do imóvel pelo Município, nos termos do inciso II do caput.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O inciso II do art. 3º da Lei nº 9.313/23 passa a vigorar com a seguinte redação:\n\"Art. 3º (…)\nII - não for concluída a edificação e dada à destinação prevista no art. 2º até 31 de dezembro de 2028;\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 28 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.699, de 28 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09697",
+   "short": "Lei 9697/2026",
+   "title": "Lei nº 9.697, de 15 de abril de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21922",
+   "first_law": "lei-2026-09697",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-20",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21922/lei_no_9697-2026_-_credito_adicional_semusa.pdf",
+     "sha256": "bf6008f575de90199f2febc8be9b85554cbeb863e7c6a2254974e8fc63a6b884",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.697, DE 15 DE ABRIL DE 2026 Autoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde o crédito adicional suplementar no montante de R$ 19.717.317,61 (dezenove milhões, setecentos e dezessete mil, trezentos e dezessete reais e sessenta e um centavos).\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a abrir na Secretaria Municipal de Saúde o crédito adicional suplementar no montante de R$ 19.717.317,61 (dezenove milhões, setecentos e dezessete mil, trezentos e dezessete reais e sessenta e um centavos), a fim de atender as seguintes despesas:\n02.15.02.10.122.2150.2810 - GESTÃO DA SECRETARIA MUNICIPAL DE SAÚDE 4.4.90.52.00 - F. 0923 - Fonte 2621 - Equipamentos e Material Permanente………………………………………………………………………………………...R$ 946.327,93 02.15.02.10.301.2150.2814 - IMPLEMENTAÇÃO DAS POLÍTICAS DA ATENÇÃO BÁSICA 3.3.90.30.00 - F. 0947 - Fonte 2621 - Material De Consumo………………..R$ 1.920.000,00 3.3.90.30.00 - F. 0947 - Fonte 2706 - Material De Consumo………………….R$ 303.176,41 3.3.90.36.00 - F. 0951 - Fonte 2621 - Outros Serviços de Terceiros - Pessoa Física…………………………………………………………………………………………………...R$ 150.000,00 3.3.90.39.00 - F. 0952 - Fonte 2621 - Outros Serviços De Terceiros - Pessoa Jurídica………………………………………………………………………………………………...R$ 612.567,07 3.3.90.40.00 - F. 0953 - Fonte 2621 - Serviços de Tecnologia da Informação e Comunicação……………………………………………………………………………………….R$ 600.000,00 4.4.90.52.00 - F. 0959 - Fonte 2621 - Equipamentos e Material Permanente………………………………………………………………………………………...R$ 118.651,35 02.15.02.10.301.2150.2817 - IMPLEMENTAÇÃO DAS POLÍTICAS DA ATENÇÃO BÁSICA - FONTE ESTADUAL - 621 3.1.90.04.00 - F. 1265 - Fonte 2621 - Contratação Por Tempo Determinado……………………………………………………………………………………….R$ 458.701,97 3.1.90.11.00 - F. 0963 - Fonte 2621 - Vencimentos e Vantagens Fixas - Pessoal Civil……………………………………………………………………………………………………..R$ 376.232,06 02.15.02.10.302.2150.2819 - IMPLEMENTAÇÃO DOS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA 3.3.90.39.00 - F. 0988 - Fonte 2621 - Outros Serviços de Terceiros - Pessoa Jurídica……………………………………………………………………………………………..R$ 1.290.556,86 Contratos………………………………………………………………………………………….R$ 1.106.194,73 4.4.70.41.00 - F. 1213 - Fonte 2621 - Contribuições…………………………….R$ 716.857,13 02.15.02.10.302.2150.2820 - IMPLEMENTAÇÃO DAS POLÍTICAS DA ATENÇÃO ESPECIALIZADA 3.3.90.39.00 - F. 1001 - Fonte 2621 - Outros Serviços de Terceiros - Pessoa Jurídica………………………………………………………………………………………………..R$ 519.849,63 4.4.90.52.00 - F. 1007 - Fonte 2621 - Equipamentos e Material Permanente R$ 527.000,00 02.15.02.10.302.2150.2821 - IMPLEMENTAÇÃO DAS POLÍTICAS DA ATENÇÃO ESPECIALIZADA - FONTE ESTADUAL - 621 3.1.90.11.00 - F. 1008 - Fonte 2621 - Vencimentos e Vantagens Fixas - Pessoal Civil……………………………………………………………………………………………………...R$ 252.840,30 02.15.02.10.302.2150.2822 - IMPLEMENTAÇÃO DA REDE DE ATENÇÃO PSICOSSOCIAL - RAPS 3.3.50.85.00 - F. 1014 - Fonte 2621 - Contratos De Gestão………………….R$ 134.500,00 3.3.90.39.00 - F. 1021 - Fonte 2621 - Outros Serviços de Terceiros - Pessoa Jurídica………………………………………………………………………………………………...R$ 384.099,65 3.3.90.93.00 - F. 1026 - Fonte 2659 - Indenizações e Restituições………...R$ 120.000,00 02.15.02.10.302.2150.2823 - IMPLEMENTAÇÃO DA REDE DE ATENÇÃO PSICOSSOCIAL - RAPS - FONTE ESTADUAL 621 3.1.90.04.00 - F. 1266 - Fonte 2621 - Contratação Por Tempo Determinado………………………………………………………………………………………….R$ 72.869,65 3.1.90.11.00 - F. 1028 - Fonte 2621 - Vencimentos E Vantagens Fixas - Pessoal Civil………………………………………………………………………………………………………..R$ 60.000,00 02.15.02.10.302.2150.2826 - IMPLEMENTAÇÃO DA ASSISTÊNCIA AMBULATORIAL E HOSPITALAR (TERCEIROS) 3.3.93.39.00 - F. 1042 - Fonte 2621 - Outros Serviços De Terceiros - Pessoa Jurídica……………………………………………………………………………………………..R$ 3.014.338,03 02.15.02.10.302.2150.2827 - PISO SALARIAL DOS PROFISSIONAIS DE ENFERMAGEM 3.1.90.04.00 - F. 1045 - Fonte 2605 - Contratação por Tempo Determinado……………………………………………………………………………………….R$ 257.000,00 3.1.90.11.00 - F. 1046 - Fonte 2605 - Vencimentos e Vantagens Fixas - Pessoal Civil……………………………………………………………………………………………………...R$ 470.000,00 3.3.50.92.00 - F. 1235 - Fonte 2605 - Despesas de Exercícios Anteriores………………………………………………………………………………………...R$ 1.455.548,66 Contratos……………………………………………………………………………………………..R$ 190.456,65 02.15.02.10.305.2150.2832 - SERVIÇO DE ATENÇÃO ESPECIALIZADA - SAE/CTA/CRIE 3.1.90.11.00 - F. 1085 - Fonte 2621 - Vencimentos e Vantagens Fixas - Pessoal Civil……………………………………………………………………………………………………...R$ 126.855,49 02.15.02.10.305.2150.2835 - VIGILÂNCIA EPIDEMIOLÓGICA, AMBIENTAL E SAÚDE DO TRABALHADOR 3.1.90.11.00 - F. 1103 - Fonte 2621 - Vencimentos e Vantagens Fixas - Pessoal Civil…………………………………………………………………………………………………..R$ 1.500.000,00 3.3.90.30.00 - F. 1108 - Fonte 2621 - Material de Consumo………………...R$ 300.000,00 3.3.90.32.00 - F. 1109 - Fonte 2621 - Material, Bem ou Serviço para Distribuição Gratuita……………………………………………………………………………………………….R$ 795.126,32 3.3.90.39.00 - F. 1112 - Fonte 2621 - Outros Serviços de Terceiros - Pessoa Jurídica………………………………………………………………………………………………...R$ 156.462,33 4.4.90.52.00 - F. 1118 - Fonte 2621 - Equipamentos e Material Permanente……………………………………………………………………………………………..R$ 7.754,32 02.15.02.10.305.2150.2838 - VIGILÂNCIA EPIDEMIOLÓGICA, AMBIENTAL E SAÚDE DO TRABALHADOR - RECURSO ESTADUAL - 621 3.1.90.04.00 - F. 1267 - Fonte 2621 - Contratação por Tempo Determinado……………………………………………………………………………………….R$ 773.351,07 Total…………………………………………………………………………………………………………………………..R$ 19.717.317,61\nParágrafo único. Nos termos do art. 43 da Lei Federal nº 4.320/64, para fazer face às despesas de que trata o caput, fica utilizado o superávit financeiro apurado pelas contas vinculadas do exercício anterior, sendo que o Grupo da Fonte e Destinação de Recursos é 2 (dois), de acordo com a Instrução Normativa nº 05/2011, anexo III do TCEMG.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Este crédito vigorará até 31 de dezembro de 2026.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nDivinópolis, 15 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.697, de 15 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-00251",
+   "short": "LC 251/2026",
+   "title": "Lei Complementar nº 251, de 13 de abril de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21897",
+   "first_law": "lc-2026-00251",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-24",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21897/lei_complementar_no_251-2026_retificada.pdf",
+     "sha256": "a3ba75611f5b375de3da896be68f36ad1bcf8bde008e81183b90bce368aafd1c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 251, DE 13 DE ABRIL DE 2026 (Retificada) Altera a Lei Complementar nº 126, de 26 de dezembro de 2006, que reestrutura a Previdência Municipal dos Servidores do Município de Divinópolis - DIVIPREV.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita Municipal, em seu nome, sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 83 da Lei Complementar nº 126/2006 passa a vigorar acrescido do § 4º, com a seguinte redação:\n\"Art. 83 (…)\n§ 4º Não pode ser membro do Conselho Administrativo e/ou do Conselho Fiscal pessoa em cargo de agente político, filiada a partido político ou integrante de diretoria sindical.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O art. 116 da Lei Complementar nº 126/2006 passa a vigorar com a seguinte redação:\n\"Art. 116. O Chefe do Executivo poderá consultar os Conselhos Fiscal e Administrativo, conforme o caso, para que, reunidos em sessão conjunta, opinem sobre projeto de lei que tenha por objeto a alteração de dispositivo desta Lei Complementar.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação, com aplicação imediata.\nDivinópolis, 13 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 251, de 13 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09696",
+   "short": "Lei 9696/2026",
+   "title": "Lei nº 9.696, de 7 de abril de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21878",
+   "first_law": "lei-2026-09696",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21878/extrato_de_publicacao-_lei_no_9696.pdf",
+     "sha256": "fbe9b8b2a42287b9a4de3928a837d2201b159511e215e09425060f8a14367859",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.696, DE 07 DE ABRIL DE 2026 Institui o Selo Empresa Amiga do Universitário no âmbito do Município de Divinópolis e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Divinópolis, o Selo Empresa Amiga do Universitário, a ser concedido às empresas, estabelecimentos comerciais e prestadores de serviços que adotem políticas de incentivo ao acesso de estudantes universitários a bens e serviços.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Poderão receber o Selo Empresa Amiga do Universitário as empresas que, comprovadamente, ofereçam benefícios direcionados a estudantes regularmente matriculados em instituições de ensino superior, públicas ou privadas, sediadas ou não no Município, tais como:\nI - descontos em produtos ou serviços;\nII - condições especiais de pagamento;\nIII - programas de fidelidade específicos para universitários;\nIV - outras formas de incentivo que promovam o acesso desse público ao consumo de bens e serviços essenciais ou culturais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A comprovação da condição de universitário dar-se-á mediante a apresentação de documento oficial emitido pela instituição de ensino, carteira estudantil ou outro meio idôneo definido em regulamento.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Selo Empresa Amiga do Universitário terá caráter exclusivamente honorífico, não gerando direito a benefícios fiscais, financeiros ou creditícios por parte do Município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As empresas certificadas poderão utilizar o Selo Empresa Amiga do Universitário em materiais publicitários, fachadas, mídias digitais e demais meios de divulgação, observadas as normas estabelecidas pelo Poder Executivo Municipal.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Caberá ao Poder Executivo regulamentar esta Lei no que couber, especialmente quanto aos seguintes aspectos:\nI - critérios para a concessão, manutenção e eventual revogação do Selo;\nII - órgão municipal responsável pela análise e certificação;\nIII - período de validade do Selo.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Poder Executivo poderá promover a divulgação das empresas certificadas, como forma de incentivar a adesão ao programa e fortalecer a relação entre o comércio local e a comunidade universitária.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 07 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.696, de 7 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09695",
+   "short": "Lei 9695/2026",
+   "title": "Lei nº 9.695, de 7 de abril de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21877",
+   "first_law": "lei-2026-09695",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21877/lei_no_9695-2026_-_faixa_prefeital.pdf",
+     "sha256": "2a8cd2aa7ae7dd2ff317f16d08649309b0411efb81b4e32a80b3cb38aee2314c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.695, DE 07 DE ABRIL DE 2026 Cria a Faixa Prefeital como distintivo do cargo de Prefeito do Município de Divinópolis.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criada a Faixa Prefeital como distintivo do cargo de Prefeito Municipal de Divinópolis, confeccionada em seda ou cetim, nas cores da Bandeira Municipal, ostentando o Brasão do Município.\nParágrafo único. O Prefeito usará a Faixa Prefeital, a tiracolo, da direita para a esquerda, na solenidade de posse e em outros eventos de grande importância para o Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Faixa Prefeital, criada por esta Lei, terá entre 1,7 metros e 2,1 metros de comprimento, 12 centímetros de largura, sendo 4 centímetros de largura para cada cor da Bandeira do Município, ostentando em sua face posterior o Brasão do Município bordado, com acabamento em franjas amarelas de 10 centímetros de comprimento, suportando, ainda, no ponto de cruzamento de suas extremidades, uma roseta nas cores verde e amarelo, representando a República Federativa do Brasil, e no centro uma medalha com a Bandeira do Estado de Minas Gerais, representando a unidade da federação à qual Divinópolis pertence.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Prefeito, no ato solene de sua posse, logo após o compromisso a que se refere a Lei Orgânica do Município, receberá a Faixa Prefeital das mãos do Presidente da Câmara Municipal ou, a critério dos Prefeitos, sucedidos e sucessores, das mãos daquele que se encontra deixando o cargo.\nParágrafo único. O Prefeito poderá transferir provisoriamente a Faixa Prefeital ao Vice-Prefeito, em suas licenças eventuais, retomando-a tão logo retorne ao exercício do cargo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 07 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.695, de 7 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09694",
+   "short": "Lei 9694/2026",
+   "title": "Lei nº 9.694, de 7 de abril de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21876",
+   "first_law": "lei-2026-09694",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21876/lei_no_9694-2026_-_semana_da_podologia.pdf",
+     "sha256": "609e84afb996200bc9118d071299c1e854469b46011c990fd189f8e6e3dff197",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.694, DE 07 DE ABRIL DE 2026 Institui a Semana Municipal da Podologia e o Dia Municipal do Podólogo no Município de Divinópolis e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída e incluída no Calendário Oficial do Município de Divinópolis a Semana Municipal da Podologia, a ser celebrada anualmente na primeira semana de dezembro.\nParágrafo único. Fica estabelecido o Dia Municipal do Podólogo no dia 4 de dezembro, compreendido nas comemorações da Semana Municipal da Podologia.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal da Podologia e o Dia Municipal do Podólogo têm por objetivos:\nI - valorizar e reconhecer a importância dos profissionais da podologia para a saúde preventiva da população;\nII - incentivar ações educativas, informativas e de conscientização sobre os cuidados com os pés;\nIII - promover eventos públicos, palestras, mutirões e demais atividades voltadas à promoção da saúde podológica.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo poderá, em parceria com entidades de classe, instituições de ensino, profissionais e empresas da área, promover eventos e atividades alusivas à podologia.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 07 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.694, de 7 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09693",
+   "short": "Lei 9693/2026",
+   "title": "Lei nº 9.693, de 1 de abril de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21864",
+   "first_law": "lei-2026-09693",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-07",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21864/lei_no_9693-2026_-denomina_jose_alves_-_rua_24_b._golden_sul.pdf",
+     "sha256": "a794301b7e557ba67baebd843585a342dbdef0b206e75254d9e14d048633220f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.693, DE 1º DE ABRIL DE 2026 Denomina \"José Alves Campos\" a Rua \"Vinte e Quatro\", localizada no Bairro Golden Sul, neste município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"José Alves Campos\" a Rua \"Vinte e Quatro\", localizada no Bairro Golden Sul, neste município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação aos órgãos e entidades competentes, especialmente à Empresa Brasileira de Correios e Telégrafos - ECT, à Companhia de Saneamento de Minas Gerais - COPASA, à Companhia Energética de Minas Gerais - CEMIG, às empresas de telefonia e aos Cartórios de Registro de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 1º de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.693, de 1 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09692",
+   "short": "Lei 9692/2026",
+   "title": "Lei nº 9.692, de 1 de abril de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21863",
+   "first_law": "lei-2026-09692",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-07",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21863/lei_no_9692-2026_-denomina_praca_no_b._n._senhora_conceicao_-_d._ivone.pdf",
+     "sha256": "7709924073af26968e09119a1ca20ed1004e14a4340c50fe6fb046f6ced5a11d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.692, DE 1º DE ABRIL DE 2026 Denomina \"Dona Ivone Morato\" a praça localizada na Rua Itutinga, entre as Ruas Profª. Diva e Ítalo Cônsoli, no Bairro Nossa Senhora da Conceição, neste município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Dona Ivone Morato\" a praça localizada na Rua Itutinga, entre as Ruas Profª. Diva e Ítalo Cônsoli, no Bairro Nossa Senhora da Conceição, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação aos órgãos e entidades competentes, especialmente à Empresa Brasileira de Correios e Telégrafos - ECT, à Companhia de Saneamento de Minas Gerais - COPASA, à Companhia Energética de Minas Gerais - CEMIG, às empresas de telefonia e aos Cartórios de Registro de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 1º de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.692, de 1 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09691",
+   "short": "Lei 9691/2026",
+   "title": "Lei nº 9.691, de 1 de abril de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21862",
+   "first_law": "lei-2026-09691",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-07",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21862/lei_no_9691-2026_-cardapio_impresso.pdf",
+     "sha256": "a89bbf61fff5c6938fa91dfdf458e1c95fd1e8ddbc475b24ad9f71e2aaef6ba3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.691, DE 1º DE ABRIL DE 2026 Dispõe sobre a obrigatoriedade de disponibilização de, pelo menos, uma unidade na versão impressa ou em tablet do cardápio em estabelecimentos comerciais no município de Divinópolis, quando optarem por oferecer aos consumidores cardápio na forma digital, e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os estabelecimentos comerciais que optarem por oferecer aos consumidores cardápio em formato digital ficam obrigados a disponibilizar, no mínimo, uma versão impressa do cardápio ou um dispositivo eletrônico (tablet) para consulta pelo cliente.\n§ 1º Consideram-se estabelecimentos comerciais, para os fins desta Lei, os restaurantes, pizzarias, churrascarias, bares, lanchonetes, hamburguerias, cafés e demais locais congêneres que ofertem alimentos ou bebidas ao público.\n§ 2º Os estabelecimentos que disponibilizarem apenas uma versão impressa ou apenas um tablet, conforme o caput, deverão assegurar acesso gratuito à internet (Wi-Fi) aos clientes, para garantir o uso efetivo do cardápio digital.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O descumprimento desta Lei sujeitará o infrator às penalidades previstas na legislação municipal aplicável, sem prejuízo das sanções civis e administrativas cabíveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 1º de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.691, de 1 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09690",
+   "short": "Lei 9690/2026",
+   "title": "Lei nº 9.690, de 1 de abril de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21861",
+   "first_law": "lei-2026-09690",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-07",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21861/lei_no_9690-2026_-local_de_entrega_de_mercadorias.pdf",
+     "sha256": "7d9145248253a03f4c1c599d50c78efcb76f9a810799b1565c8e3a9c1dfb6e76",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.690, DE 1º DE ABRIL DE 2026 Dispõe sobre a definição do local de entrega de mercadorias de pequeno porte, realizada por entregadores em condomínios residenciais e comerciais no município de Divinópolis.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica estabelecido que, no âmbito do município de Divinópolis, os entregadores de bens, produtos e mercadorias de pequeno porte, quando em serviço por meio de plataformas digitais, empresas de logística, restaurantes, farmácias, estabelecimentos comerciais e congêneres, não serão obrigados a adentrar nos espaços de uso comum em condomínios residenciais ou comerciais, nem subir até a porta da unidade, sendo vedado ao consumidor ou cliente exigir tal prestação de serviço para efetuar a entrega.\nParágrafo único. Entendem-se por mercadorias de pequeno porte: as de fast-food, medicamentos, refeições, entregas de supermercado ou pequenos objetos que possam ser facilmente manuseados por um único indivíduo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A encomenda de pequeno porte deverá ser entregue na portaria mais próxima do cliente ou em local apropriado previamente designado pela administração do condomínio, como primeiro ponto de contato direto entre o consumidor e o entregador, resguardadas as regras internas de segurança do condomínio.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Nos casos de pessoas idosas, com deficiência e pessoas com mobilidade reduzida, a entrega poderá ser feita sem custo adicional para o consumidor até a porta da unidade, desde que seja informado previamente no momento da compra.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica estabelecido que as plataformas, com o intuito de orientar e esclarecer aos consumidores, deverão notificar de forma fixa e explícita, por meio de seus aplicativos, sobre a não exigência de entrega na sua porta por parte dos profissionais, salvo o previsto no art. 3º.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os condomínios residenciais e comerciais deverão afixar, em local visível, comunicado aos condôminos informando sobre a regra estabelecida por esta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 1º de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.690, de 1 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09689",
+   "short": "Lei 9689/2026",
+   "title": "Lei nº 9.689, de 1 de abril de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21860",
+   "first_law": "lei-2026-09689",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-07",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21860/lei_no_9689-2026_-protecao_da_lotacao.pdf",
+     "sha256": "c097d771220214df983054a64789d2104242891c4fe7ce97e63e10bfd8d0483a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.689, DE 1º DE ABRIL DE 2026 Dispõe sobre a proteção da lotação ou setor de trabalho de servidoras públicas submetidas a medidas protetivas nos Portais de Transparência dos Poderes Executivo e Legislativo do Município de Divinópolis e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica vedada a divulgação da lotação ou setor de trabalho de servidoras públicas que estejam amparadas por medidas protetivas nos Portais de Transparência dos Poderes Executivo e Legislativo do Município de Divinópolis.\n§ 1º A proibição prevista no caput terá efeito em até 48 (quarenta e oito) horas a partir do protocolo formal do requerimento feito pela interessada, mediante apresentação da certidão que comprove a concessão da medida protetiva ao órgão ou unidade responsável pela gestão dos Portais de Transparência.\n§ 2º O gestor do Portal de Transparência deverá manter sigilo absoluto sobre as informações, sob pena de responsabilização administrativa, civil e criminal, nos termos da legislação vigente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O requerimento de sigilo terá validade de 12 (doze) meses, podendo ser renovado pela servidora interessada mediante apresentação de documentação que ateste a continuidade da medida protetiva.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 1º de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.689, de 1 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09687",
+   "short": "Lei 9687/2026",
+   "title": "Lei nº 9.687, de 30 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21847",
+   "first_law": "lei-2026-09687",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-31",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21847/lei_no_9687-2026_-credito_adicional_semusa.pdf",
+     "sha256": "050b7dda3278f90c5808131d56aa0579a647c5fff2d8cbdde10a543c87908380",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.687, DE 30 DE MARÇO DE 2026 Autoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde o crédito adicional suplementar no montante de R$ 4.397.007,09 (quatro milhões, trezentos e noventa e sete mil e sete reais e nove centavos).\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeita, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a abrir na Secretaria Municipal de Saúde, o crédito adicional suplementar no montante de R$ 4.397.007,09 (quatro milhões, trezentos e noventa e sete mil e sete reais e nove centavos), a fim de atender às seguintes despesas:\n02.15.02.10.302.2150.1811 - CONSTRUÇÃO, REFORMA E AMPLIAÇÃO DE UNIDADES DE ATENÇÃO ESPECIALIZADA 4.4.90.51.00 - F. 0966 - Fonte 1631 - Obras e Instalações.............………………...................R$ 4.397.007,09 Total...................................................................................................………………...............R$ 4.397.007,09\nParágrafo único. Para dar cobertura à abertura do crédito adicional suplementar mencionado no caput, serão utilizados recursos de excesso de arrecadação, conforme inciso II do art. 43 da Lei Federal nº 4.320/64, e demonstrado no cálculo de tendência de excesso de arrecadação das Fontes 1631 (Transferências do Governo Federal referentes a Convênios e Instrumentos Congêneres vinculados à Saúde).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Este crédito vigorará até 31 de dezembro de 2026.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 30 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.687, de 30 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09686",
+   "short": "Lei 9686/2026",
+   "title": "Lei nº 9.686, de 26 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21832",
+   "first_law": "lei-2026-09686",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-27",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21832/lei_no_9686-2026_-dia_dos_legendarios.pdf",
+     "sha256": "dc5d628eb9065be72340f94fa9728a6b72d24dc21c5a79dd3536b5fc458bee83",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.686, DE 26 DE MARÇO DE 2026 Institui e inclui no Calendário Oficial do Município de Divinópolis o Dia Municipal dos Legendários.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído e incluído no Calendário Oficial do Município de Divinópolis o Dia Municipal dos Legendários, a ser comemorado anualmente no dia 23 de julho.\nParágrafo único. O Município de Divinópolis registrará oficialmente a data, incluindo-a no calendário de comemorações da cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Dia Municipal dos Legendários será destinado à realização de ações informativas que promovam o reconhecimento, a divulgação e o fortalecimento do movimento em Divinópolis, ampliando o alcance de suas atividades e possibilitando que mais pessoas sejam impactadas por seus princípios e propósitos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data da sua publicação.\nDivinópolis, 26 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.686, de 26 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09685",
+   "short": "Lei 9685/2026",
+   "title": "Lei nº 9.685, de 26 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21831",
+   "first_law": "lei-2026-09685",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-27",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21831/lei_no_9685-2026_-_altera_l_5207-2001.pdf",
+     "sha256": "921e4653474e0a8b5698f790319a42cec4b25c0e283c104f1c47e9e0d92a79e0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.685, DE 26 DE MARÇO DE 2026 Altera a Lei nº 5.207, de 23 de novembro de 2001, que dispõe sobre a declaração de utilidade pública e dá outras providências, para estabelecer nova data de prestação de contas para as entidades declaradas de utilidade pública e acrescentar critérios para aquelas beneficiadas por emendas parlamentares.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 3º da Lei nº 5.207, de 23 de novembro de 2001, passa a vigorar com a seguinte redação:\n\"Art. 3º As entidades declaradas de utilidade pública ficam obrigadas a apresentar anualmente à Câmara Municipal, até o dia 30 de abril, relatório de suas atividades, dando destaque aos serviços prestados à comunidade no ano anterior, acompanhado do Balanço de Receita e Despesa, confeccionado em documento próprio da entidade, sendo assinado pelos seus representantes legais: Presidente, 1º Tesoureiro, 1º Secretário e membros do Conselho Fiscal Efetivo, que responderão pelas informações prestadas relativas ao período.\nParágrafo único. A entidade que, no exercício financeiro a que se refere o relatório, tiver recebido recursos provenientes de emendas parlamentares, deverá apresentar, em conjunto com a documentação prevista no caput, relatório específico referente à execução das respectivas emendas, acompanhado dos documentos comprobatórios correspondentes, contendo pelo menos as seguintes informações:\nI - detalhamento do objeto da emenda;\nII - detalhamento da execução da emenda;\nIII - relação dos procedimentos licitatórios e dos contratos celebrados que foram pagos com recursos de emenda parlamentar.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O parágrafo único do art. 5º da Lei nº 5.207, de 23 de novembro de 2001, passa a vigorar com a seguinte redação:\n\"Art. 5º (…)\nParágrafo único. A Mesa Diretora advertirá por escrito as entidades que não cumprirem o disposto no art. 3º até o dia 30 de abril, devendo tal advertência informar que a entidade terá mais trinta dias improrrogáveis para apresentar a referida documentação.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 26 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.685, de 26 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09684",
+   "short": "Lei 9684/2026",
+   "title": "Lei nº 9.684, de 23 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21822",
+   "first_law": "lei-2026-09684",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-25",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21822/lei_no_9684-2026_-_semana_da_fonoaudiologia.pdf",
+     "sha256": "8ad1ab0a2cbbf040bbce86a3f8709ddf024fcbc790c0b775713a9f273be34a2d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.684, DE 23 DE MARÇO DE 2026 Institui a Semana Municipal da Fonoaudiologia no Calendário Oficial do Município de Divinópolis e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no Calendário Oficial do Município de Divinópolis, a Semana Municipal da Fonoaudiologia, a ser realizada anualmente, na semana que compreender o dia 9 de dezembro, data alusiva ao Dia do Fonoaudiólogo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Durante a Semana Municipal da Fonoaudiologia, o Poder Público Municipal poderá promover, em parceria com entidades representativas da categoria, instituições de ensino, de saúde e de assistência social:\nI - ações de conscientização sobre a importância da fonoaudiologia para a qualidade de vida e o desenvolvimento humano;\nII - campanhas informativas em escolas, unidades de saúde e meios de comunicação;\nIII - oficinas, palestras, atendimentos preventivos e avaliações gratuitas; IV - eventos de divulgação do trabalho fonoaudiológico em diferentes áreas (voz, linguagem, audição, deglutição, entre outros).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As atividades previstas nesta Lei poderão ser organizadas com apoio de profissionais voluntários, instituições de ensino, entidades da sociedade civil, sindicatos e conselhos de classe.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 23 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.684, de 23 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09683",
+   "short": "Lei 9683/2026",
+   "title": "Lei nº 9.683, de 23 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21821",
+   "first_law": "lei-2026-09683",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-25",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21821/lei_no_9683-2026_-_semana_municipal_da_juventude_crista.pdf",
+     "sha256": "ff70579f06d2262a2f9d9e54fdb277b6c00414632e2c5317da64716d344d61a2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.683, DE 23 DE MARÇO DE 2026 Institui, no âmbito do Município de Divinópolis, a Semana Municipal da Juventude Cristã e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no âmbito do Município de Divinópolis, a Semana Municipal da Juventude Cristã, a ser realizada anualmente, com início na segunda-feira que antecede o terceiro domingo do mês de junho.\n§ 1º O encerramento se dará no terceiro domingo do referido mês.\n§ 2º A Semana tem como principal objetivo promover a identidade, espiritualidade, participação cidadã e valorização da juventude cristã, fortalecendo as relações sociais em prol do bem-estar coletivo, em especial valores de justiça, ética e fraternidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal da Juventude Cristã poderá incluir a realização de atividades de cunho social, artístico, cultural, educacional, esportivo e religioso, contemplando as seguintes ações:\nI - palestras, cursos, workshops, rodas de conversa, oficinas, seminários e debates;\nII - apresentações musicais, teatrais e demais manifestações culturais;\nIII - atividades esportivas, recreativas e de integração social;\nIV - celebrações religiosas e momentos ecumênicos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica autorizado o Poder Executivo a realizar parcerias com entidades religiosas, movimentos juvenis e organizações da sociedade civil, com o intuito de apoiar, incentivar, colaborar e realizar as atividades previstas nesta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Legislativo será convidado a participar ativamente da Semana Municipal da Juventude Cristã, através de apoio institucional e participação nas decisões das ações que serão realizadas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Semana Municipal da Juventude Cristã passa a integrar o Calendário Oficial do Município, podendo inclusive integrar as festividades do aniversário de Divinópolis.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 23 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.683, de 23 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09682",
+   "short": "Lei 9682/2026",
+   "title": "Lei nº 9.682, de 23 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21820",
+   "first_law": "lei-2026-09682",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-25",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21820/lei_no_9682-2026_-_programa_cuidando_de_quem_cuida_-_para_maes_e_familias_atipicas.pdf",
+     "sha256": "e7794c799946f3a0d1732656247ae8e423679b4b59fee175492d9596f6358c6f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.682, DE 23 DE MARÇO DE 2026 Autoriza o Município a instituir o Programa \"Cuidando de Quem Cuida\", visando promover ações de orientação e atenção às mães e famílias atípicas no Município de Divinópolis, e estabelece a Semana da Maternidade e Paternidade Atípica.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei dispõe sobre autorização para a criação de medidas voltadas ao reconhecimento e à conscientização acerca das condições peculiares das famílias atípicas, bem como para a promoção de ações de orientação e de atendimento a essas famílias, incluindo a oferta de atendimento psicossocial prioritário.\nParágrafo único. Para os fins desta Lei, considera-se mãe ou familiar atípico aquele responsável pela criação de filhos que necessitam de cuidados específicos em razão de deficiência, síndromes, doenças raras ou transtornos, tais como o Transtorno do Espectro Autista (TEA), a Síndrome de Down e o Transtorno do Déficit de Atenção e Hiperatividade (TDAH), dentre outros.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Município a instituir o Programa Municipal \"Cuidando de Quem Cuida\", com a finalidade de oferecer às mães e familiares atípicos orientação psicossocial e apoio por meio de serviços de acompanhamento psicológico e terapêutico, com atenção à saúde integral, bem como pela difusão de informações e oferta de formação para fins de fortalecimento e de valorização dessas pessoas na sociedade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica autorizada a instituição da Semana da Maternidade e Paternidade Atípica, a ser realizada anualmente, na 3ª (terceira) semana do mês de maio.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Na Semana da Maternidade e Paternidade Atípica, caso instituída, fica autorizada a realização de ações destinadas à promoção e valorização das mães, pais e cuidadores atípicos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Autoriza o Município a dar prioridade ao atendimento psicossocial no âmbito da rede do Sistema Único de Saúde municipal às mães e familiares que se dedicam integralmente ao cuidado de filhos com Transtorno do Espectro Autista (TEA) ou com deficiência.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 23 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.682, de 23 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09681",
+   "short": "Lei 9681/2026",
+   "title": "Lei nº 9.681, de 19 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21812",
+   "first_law": "lei-2026-09681",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-23",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21812/lei_no_9681-2026_-_denominacao_de_rua_-_mussula_apolinario.pdf",
+     "sha256": "88d67d802a24c309963bd0f2bbea71c35431810c861ffc06c8be2b69f2639602",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.681, DE 19 DE MARÇO DE 2026 Denomina \"Mussula Apolinário de Brito\" a Rua \"Treze\", localizada no Residencial São Frei Galvão e no Bairro Nova Suíça, neste Município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Mussula Apolinário de Brito\" a Rua \"Treze\", localizada no Residencial São Frei Galvão e no Bairro Nova Suíça, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, à Companhia de Saneamento de Minas Gerais - COPASA, à Companhia Energética de Minas Gerais - CEMIG, às empresas de telefonia e aos Cartórios de Registro de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 19 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.681, de 19 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09680",
+   "short": "Lei 9680/2026",
+   "title": "Lei nº 9.680, de 19 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21811",
+   "first_law": "lei-2026-09680",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-23",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21811/lei_no_9680-2026_-_junho_verde_-_educacao_ambiental.pdf",
+     "sha256": "4909af017eaf69fca2ba74dfe528fd0ec8f0f161c5abfdebbf3e26fb64adf6d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.680, DE 19 DE MARÇO DE 2026 Autoriza o Poder Executivo a instituir a Campanha \"Junho Verde\", no âmbito do Município de Divinópolis.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a instituir a Campanha \"Junho Verde\", no âmbito do Município de Divinópolis, a ser celebrada anualmente como parte das atividades da educação ambiental não formal.\nParágrafo único. Entende-se por educação ambiental não formal as ações e práticas educativas voltadas à sensibilização da coletividade sobre as questões ambientais e à necessidade de sua organização e participação na defesa da qualidade do meio ambiente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O objetivo da Campanha \"Junho Verde\" é desenvolver o entendimento da população acerca da importância da conservação dos ecossistemas naturais, de todos os seres vivos, do controle da poluição e da degradação dos recursos naturais e da necessidade de se promover ações diretas que visem à melhoria do ambiente, para as presentes e futuras gerações.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo poderá incentivar:\nI - a difusão, por intermédio dos meios de comunicação de massa, em espaços nobres, de programas e campanhas educativas e de informações acerca de temas relacionados ao meio ambiente;\nII - a ampla participação da escola, da universidade e de organizações não governamentais na formulação e execução de programas e atividades vinculadas à educação ambiental não formal;\nIII - a participação de empresas públicas e privadas no desenvolvimento de programas de educação ambiental em parceria com a escola, a universidade e as organizações não governamentais;\nIV - a sensibilização da sociedade para a importância das unidades de conservação;\nV - a sensibilização das populações tradicionais ligadas às unidades de conservação para a necessidade de seu envolvimento na conservação dessas unidades e do seu entorno;\nVI - a sensibilização dos agricultores para a importância de se conservar os ambientes naturais e de adotar práticas sustentáveis nas suas propriedades;\nVII - o ecoturismo, como forma de promoção de melhoria de renda com sustentabilidade socioambiental.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Campanha \"Junho Verde\" poderá ser promovida pelo Poder Executivo em parceria com escolas, universidades, empresas públicas e privadas, igrejas, comércio, entidades da sociedade civil, comunidades tradicionais e incluir ações voltadas para:\nI - divulgação de informações acerca do estado de conservação das florestas e biomas brasileiros, com ênfase na situação do Município de Divinópolis, e dos meios de participação ativa da sociedade para a sua salvaguarda;\nII - conservação, melhorias e uso adequado de espaços públicos urbanos por meio de atividades culturais e de educação ambiental;\nIII - conservação da biodiversidade local, plantio e uso de espécies vegetais nativas em áreas urbanas e rurais;\nIV - sensibilização acerca da redução de padrões de consumo, reutilização de materiais, separação de resíduos sólidos na origem e reciclagem;\nV - divulgação da legislação ambiental brasileira e dos princípios ecológicos que a regem;\nVI - debate sobre transição ecológica das cadeias produtivas, economia de baixo carbono e carbono neutro;\nVII - inovação ambiental por meio de projetos educacionais relacionados ao potencial da biodiversidade local;\nVIII - preservação da cultura dos povos tradicionais e indígenas que habitam biomas brasileiros, inseridos no contexto da proteção da biodiversidade do País;\nIX - debate sobre as mudanças climáticas e seus impactos nas cidades e no meio rural, com a participação dos poderes legislativos estadual, distrital e municipal;\nX - estímulo à formação da consciência ecológica cidadã a respeito de temas ambientais candentes, numa perspectiva transdisciplinar e social transformadora, pautada pela ética intergeracional;\nXI - debate, em todos os níveis e modalidades do processo educativo, sobre ecologia, conservação ambiental e cadeias produtivas;\nXII - fomento da conscientização ambiental em áreas turísticas, estimulando o turismo sustentável;\nXIII - divulgação e disponibilização de estudos científicos e de soluções tecnológicas adequadas às políticas públicas de proteção do meio ambiente;\nXIV - promoção de ações socioeducativas destinadas a diferentes públicos nas unidades de conservação da natureza em que a visitação pública é permitida;\nXV - debate, divulgação, sensibilização e práticas educativas atinentes às relações entre a degradação ambiental e o surgimento de endemias, epidemias e pandemias, bem como à necessidade de conservação adequada do meio ambiente para a sua prevenção;\nXVI - conscientização relativa ao uso racional da água, escassez hídrica, acesso a água potável e tecnologias disponíveis para melhoria da eficiência hídrica;\nXVII - conscientização dos agentes públicos e da população, em geral, sobre a importância da arborização urbana como patrimônio do Município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 19 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.680, de 19 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09679",
+   "short": "Lei 9679/2026",
+   "title": "Lei nº 9.679, de 19 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21810",
+   "first_law": "lei-2026-09679",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-23",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21810/lei_no_9679-2026_-_semana_de_conscientizacao_e_incentivo_a_amamentacao.pdf",
+     "sha256": "4e7d1ff77dd3e3f7e84fefbdb43ee501fec6c948cf651528f3b766a9a5cb3e76",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.679, DE 19 DE MARÇO DE 2026 Institui, no âmbito do Município de Divinópolis, a Semana de Conscientização e Incentivo à Amamentação e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída no âmbito do Município de Divinópolis a Semana de Conscientização e Incentivo à Amamentação, a ser realizada anualmente no mês de agosto, tendo início no dia 4 de agosto, Dia Municipal de Amamentação.\nParágrafo único. Durante a Semana de Conscientização e Incentivo à Amamentação, as instituições de saúde poderão promover estratégias diversas, com a finalidade de conscientizar as pessoas que amamentam sobre a importância da amamentação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para viabilizar as ações de incentivo à amamentação no período do mês de agosto, previstas nesta Lei, o Poder Público Municipal poderá realizar parcerias com outras entidades e órgãos públicos, organizações da sociedade civil, fundações de direito público ou privado e instituições de saúde.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 19 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.679, de 19 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09678",
+   "short": "Lei 9678/2026",
+   "title": "Lei nº 9.678, de 19 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21809",
+   "first_law": "lei-2026-09678",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-23",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21809/lei_no_9678-2026_-_declaracao_de_utilidade_publica_-_agencia_desenvolvimento_novo_oeste.pdf",
+     "sha256": "f7fc93b92d541bf0c803aaafbc44db04cef876edba18626d321921f986176c29",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.678, DE 19 DE MARÇO DE 2026 Declara de utilidade pública a Associação \"Agência de Desenvolvimento Novo Oeste\", com sede e foro no Município de Divinópolis.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada de utilidade pública a Associação \"Agência de Desenvolvimento Novo Oeste\", inscrita no CNPJ nº 48.981.982/0001-76, com sede e foro neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica a entidade declarada de utilidade pública no artigo anterior obrigada a remeter à Câmara Municipal de Divinópolis, anualmente, até o dia 30 de junho, relatório de suas atividades, dando destaque aos serviços prestados à comunidade no ano anterior, acompanhado do balanço de receitas e despesas, confeccionado em documento próprio da entidade, bem como cópia da ata da Diretoria em exercício, todos assinados pelos seus representantes legais: Presidente, 1º Tesoureiro, 1º Secretário e pelos membros do Conselho Fiscal Efetivo, que responderão pelas informações prestadas relativas ao período.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 19 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.678, de 19 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09677",
+   "short": "Lei 9677/2026",
+   "title": "Lei nº 9.677, de 19 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21819",
+   "first_law": "lei-2026-09677",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-25",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21819/lei_no_9677-2026_-_regulamenta_parametros_urbanisticos_lotes_207_e_237_no_centro.pdf",
+     "sha256": "89300bad2492b05b6bd64463faae6dfd8da8319ed21602fc3af9e512d9d77481",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.677, DE 19 DE MARÇO DE 2026 Regulamenta os parâmetros urbanísticos de uso e ocupação do solo dos lotes 207 e 237, da quadra 10, zona 17, situados no Centro deste Município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam atribuídos os parâmetros urbanísticos do zoneamento Zona Comercial 1 (ZC1) aos lotes 207 e 237, da quadra 10, zona 17, situados na Rua São Paulo, Centro, zona urbana deste Município, caracterizados como Zona de Ocupação Específica 1 (ZOE1), na forma da Lei nº 9.330, de 03 janeiro de 2024.\nParágrafo único. A categoria de uso permitida para os imóveis a que se refere o caput é \"Uso Coletivo de Bairro 1\" (UCB1).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para as situações não previstas por esta Lei, serão observadas, no que couber, as normas legais pertinentes, em especial, o contido na Lei nº 9.330, de 03 janeiro de 2024.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data da sua publicação.\nDivinópolis, 19 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.677, de 19 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09676",
+   "short": "Lei 9676/2026",
+   "title": "Lei nº 9.676, de 19 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21808",
+   "first_law": "lei-2026-09676",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-23",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21808/lei_no_9676-2026_-_desafeta_e_aliena_lote_b._santa_luzia_-_para_tranz_duarte.pdf",
+     "sha256": "3e2e1d7986b00049c91a74a4697482b5107c0b487d0bc71cd79c226c117f4aac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.676, DE 19 DE MARÇO DE 2026 Autoriza o Poder Executivo a desafetar e a alienar o imóvel público que especifica.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a desafetar da finalidade pública original e específica, bem como alienar à Tranz Duarte Ltda., CNPJ nº 18.707.745/0001-50, a área de 453,30 m² (quatrocentos e cinquenta e três metros quadrados e trinta centímetros quadrados), situada entre o lote nº 053, da quadra 064, e o lote nº 247, da quadra 057, ambos da zona 08, correspondente à parte do leito da Rua Cataguases, no cruzamento com a Rua Coronel Bragança, no Bairro Santa Luzia.\n§ 1º A alienação de que trata o caput dar-se-á mediante pagamento em favor do Município do preço de R$ 310.000,00 (trezentos e dez mil reais), conforme parecer emitido pela Comissão Municipal de Avaliação Imobiliária.\n§ 2º A alienação se dá em conformidade com o art. 16, III, da Lei Orgânica Municipal, por se tratar de área outrora integrada ao patrimônio municipal para fins de abertura de via pública, quando de execução de projeto de parcelamento de solo urbano, a qual, no entanto, não chegou a ser efetivamente implantada, não se vislumbrando viabilidade para tal, de modo a constituir área remanescente não aproveitável pelo próprio Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O produto decorrente da alienação constituirá receita de capital, vinculando-se a tal natureza, na forma da legislação incidente, devendo ser aplicado em melhorias no bairro Planalto.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas com escrituração e registro ocorrerão às expensas do adquirente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 19 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.676, de 19 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09675",
+   "short": "Lei 9675/2026",
+   "title": "Lei nº 9.675, de 12 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21788",
+   "first_law": "lei-2026-09675",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-16",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21788/lei_no_9675-2026_-_instituto_musa_de_divinopolis.pdf",
+     "sha256": "2391cd1692cbdccbb3c1dac574095dc2ad89aab12a7324a17d52704560b32a50",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.675, DE 12 DE MARÇO DE 2026 Declara de utilidade pública o Instituto Musa de Divinópolis, com sede e foro neste Município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado de utilidade pública o Instituto Musa de Divinópolis, inscrito no CNPJ nº 18.065.469/0001-74, com sede e foro neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica a entidade declarada de utilidade pública no artigo anterior obrigada a remeter à Câmara Municipal de Divinópolis, anualmente até o dia 30 de junho, relatório de suas atividades, dando destaque aos serviços prestados à comunidade no ano anterior, acompanhado do balanço de receitas e despesas, confeccionado em documento próprio da entidade, bem como cópia da ata da Diretoria em exercício, todos assinados pelos seus representantes legais: Presidente, 1º Tesoureiro, 1º Secretário e o Conselho Fiscal Efetivo, que responderão pelas informações prestadas relativas ao período.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 12 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.675, de 12 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09674",
+   "short": "Lei 9674/2026",
+   "title": "Lei nº 9.674, de 12 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21787",
+   "first_law": "lei-2026-09674",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-16",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21787/lei_no_9674-2026_-_declaracao_de_utilidade_publica_associacao_olhares.pdf",
+     "sha256": "f8646e7384794aca5a99cb076ff070184b7eb9d0e54d2ea1bd2953b4644665b4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.674, DE 12 DE MARÇO DE 2026 Declara de utilidade pública a Associação Olhares Notáveis de Apoio às Pessoas com Transtorno do Espectro Autista, com sede e foro no Município de Divinópolis.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada de utilidade pública a Associação Olhares Notáveis de Apoio às Pessoas com Transtorno do Espectro Autista, inscrita no CNPJ nº 58.559.703/0001- 34, com sede e foro neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica a entidade declarada de utilidade pública no artigo anterior obrigada a remeter à Câmara Municipal de Divinópolis, anualmente até o dia 30 de junho, relatório de suas atividades, dando destaque aos serviços prestados à comunidade no ano anterior, acompanhado do balanço de receitas e despesas, confeccionado em documento próprio da entidade, bem como cópia da ata da Diretoria em exercício, todos assinados pelos seus representantes legais: Presidente, 1º Tesoureiro, 1º Secretário e o Conselho Fiscal Efetivo, que responderão pelas informações prestadas relativas ao período.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 12 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.674, de 12 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09673",
+   "short": "Lei 9673/2026",
+   "title": "Lei nº 9.673, de 12 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21807",
+   "first_law": "lei-2026-09673",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-23",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21807/lei_no_9673-2026_-_pulseira_de_identificacao_pessoas_com_espectro_autista.pdf",
+     "sha256": "29a4d701c40199ca7822d3ff915b1e034399482dfea694cfd605d7aae7bc7b92",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.673, DE 12 DE MARÇO DE 2026 Dispõe sobre a utilização de pulseiras de identificação para pessoas com Transtorno do Espectro Autista (TEA) e com deficiências ocultas nas unidades públicas de saúde do Município de Divinópolis e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no âmbito das unidades públicas de saúde do Município de Divinópolis, a utilização facultativa de pulseiras de identificação com símbolos internacionalmente reconhecidos, destinada a promover o atendimento humanizado, inclusivo e respeitoso às pessoas com Transtorno do Espectro Autista (TEA) e às pessoas com deficiências ocultas.\n§ 1º As pulseiras de identificação poderão conter, entre outros símbolos internacionalmente reconhecidos:\nI - o símbolo do quebra-cabeça, representativo do Transtorno do Espectro Autista (TEA);\nII - o símbolo do girassol, representativo de deficiências ocultas, tais como Transtorno do Déficit de Atenção e Hiperatividade (TDAH), fibromialgia, epilepsia, entre outras condições correlatas.\n§ 2º A adesão ao uso das pulseiras será voluntária e dependerá de manifestação expressa da própria pessoa ou de seu responsável legal, sendo vedada qualquer forma de constrangimento, discriminação ou obrigatoriedade.\n§ 3º O uso da pulseira terá caráter exclusivamente identificativo, não substituindo documentos médicos, laudos ou outros meios formais de comprovação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As unidades públicas de saúde do Município deverão promover ações de orientação e sensibilização de seus profissionais quanto ao reconhecimento dos símbolos previstos nesta Lei e à adoção de condutas compatíveis com as necessidades específicas das pessoas identificadas.\nParágrafo único. As ações de que trata o caput deverão observar as diretrizes de humanização do atendimento, respeitando as particularidades comportamentais, comunicacionais e sensoriais dos usuários.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As instituições de saúde privadas localizadas no Município de Divinópolis poderão, de forma colaborativa, adotar as medidas previstas nesta Lei, inclusive promovendo a capacitação de seus profissionais para o adequado acolhimento de pessoas com Transtorno do Espectro Autista (TEA) e deficiências ocultas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 12 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.673, de 12 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09672",
+   "short": "Lei 9672/2026",
+   "title": "Lei nº 9.672, de 12 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21786",
+   "first_law": "lei-2026-09672",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-16",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21786/lei_no_9672-2026_-_denomina_praca_-_julio_maria_pinto.pdf",
+     "sha256": "74f3e9d3cc2cbef206220f9dec9f2cbe01a34ce470f1b302bfde971b5e728865",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.672, DE 12 DE MARÇO DE 2026 Denomina \"Júlio Maria Pinto\" a Praça localizada entre as Ruas Petrópolis, Pedro Pires, Orsini Gomides Campos e São Sebastião, no Bairro São Sebastião, neste Município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Júlio Maria Pinto\" a Praça localizada entre as Ruas Petrópolis, Pedro Pires, Orsini Gomides Campos e São Sebastião, no Bairro São Sebastião, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, à Companhia de Saneamento de Minas Gerais - COPASA, à Companhia Energética de Minas Gerais - CEMIG, às empresas de telefonia e aos Cartórios de Registro de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 12 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.672, de 12 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09670",
+   "short": "Lei 9670/2026",
+   "title": "Lei nº 9.670, de 12 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21784",
+   "first_law": "lei-2026-09670",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-16",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21784/lei_no_9670-2026_-_alvorada_de_santo_antonio_e_s._sebastiao_como_patrimonio_imaterial.pdf",
+     "sha256": "d6c0431ed3859a13daf0475629391974194cf5435f889ce45ba7a8131294b3ba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.670, DE 12 DE MARÇO DE 2026 Dispõe sobre o reconhecimento da Alvorada de Santo Antônio e São Sebastião, realizada em Santo Antônio dos Campos, como patrimônio cultural imaterial do Município de Divinópolis.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída e reconhecida a Alvorada de Santo Antônio e São Sebastião, realizada em Santo Antônio dos Campos, nos dias 12, 13 e 14 de junho de cada ano, como patrimônio cultural imaterial do Município de Divinópolis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Como patrimônio cultural imaterial, a Alvorada de Santo Antônio e São Sebastião, realizada em Santo Antônio dos Campos, poderá ser objeto de políticas públicas de preservação, promoção e divulgação por parte do Poder Executivo Municipal, em parceria com entidades civis, religiosas e culturais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica incluída no Calendário Oficial do Município de Divinópolis a Alvorada de Santo Antônio e São Sebastião, realizada nos dias 12, 13 e 14 de junho.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 12 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.670, de 12 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09669",
+   "short": "Lei 9669/2026",
+   "title": "Lei nº 9.669, de 11 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21776",
+   "first_law": "lei-2026-09669",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-12",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21776/lei_no_9669-2026_-_credito_adicional_setop.pdf",
+     "sha256": "3d1e0034bcb5e11940c84b0bd4093e4f169a1981cbb5870fe13183ad57eb0bc1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.669, DE 11 DE MARÇO DE 2026 Autoriza o Poder Executivo a abrir na Superintendência de Obras Públicas e Planejamento o crédito adicional suplementar no montante de R$ 17.924.838,38 (dezessete milhões, novecentos e vinte e quatro mil, oitocentos e trinta e oito reais e trinta e oito centavos).\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a abrir na Superintendência de Obras Públicas e Planejamento o crédito adicional suplementar no montante de R$ 17.924.838,38 (dezessete milhões, novecentos e vinte e quatro mil, oitocentos e trinta e oito reais e trinta e oito centavos), a fim de atender às seguintes despesas:\n02.09.02.15.451.2090.1505 - INFRAESTRUTURA PREDIAL EM EDIFICAÇÕES PÚBLICAS 4.4.90.51.00 - F. 0597 - Fonte 2710 - Obras e Instalações…………………….R$ 53.251,47 02.09.02.15.451.2090.1506 - CONSTRUÇÃO E REVITALIZAÇÃO DE ESPAÇOS PÚBLICOS E CONVIVÊNCIA 4.4.90.51.00 - F. 0599 - Fonte 2501 - Obras e Instalações……………….R$ 3.999.129,12 4.4.90.51.00 - F. 0599 - Fonte 2700 - Obras e Instalações………………….R$ 714.582,70 4.4.90.51.00 - F. 0599 - Fonte 2706 - Obras e Instalações………………….R$ 192.024,79 4.4.90.51.00 - F. 0599 - Fonte 2710 - Obras e Instalações…………………….R$ 81.705,01 02.09.03.15.451.2090.1511 - INFRAESTRUTURA VIÁRIA E MICRODRENAGEM URBANA E RURAL 4.4.90.51.00 - F. 0615 - Fonte 2501 - Obras e Instalações……………….R$ 6.268.107,24 4.4.90.51.00 - F. 0615 - Fonte 2700 - Obras e Instalações………………...R$ 484.556,92 4.4.90.51.00 - F. 0615 - Fonte 2706 - Obras e Instalações…………………….R$ 19.515,29 4.4.90.51.00 - F. 0615 - Fonte 2710 - Obras e Instalações………………R$ 1.491.389,98 02.09.03.17.512.2090.1512 - INFRAESTRUTURA DE SANEAMENTO, MACRODRENAGEM E CONTENÇÃO DE ENCOSTAS 4.4.90.51.00 - F. 0619 - Fonte 2759-005 - Obras e Instalações…………R$ 418.259,81 02.09.05.15.451.2090.1520 - INFRAESTRUTURA PREDIAL EM EDIFICAÇÕES PÚBLICAS 4.4.90.51.00 - F. 0638 - Fonte 2501 - Obras e Instalações……………….R$ 4.160.407,56 4.4.90.51.00 - F. 0638 - Fonte 2710 - Obras e Instalações…………………….R$ 41.908,49 Total……………………………………………………………………………………………….…………….R$ 17.924.838,38\nParágrafo único. Para fazer face às despesas de que trata o caput, fica utilizado o superávit financeiro apurado pelas contas vinculadas do exercício anterior, sendo que o Grupo da Fonte e Destinação de Recursos é 2 (dois), de acordo com a Instrução Normativa nº 05/2011, Anexo III, do TCEMG e nos termos do art. 43 da Lei Federal nº 4.320/64.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Este crédito vigorará até 31 de dezembro de 2026.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nDivinópolis, 11 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.669, de 11 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09668",
+   "short": "Lei 9668/2026",
+   "title": "Lei nº 9.668, de 10 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21775",
+   "first_law": "lei-2026-09668",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-12",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21775/lei_no_9668-2026_-_selo_empresa_sustentavel.pdf",
+     "sha256": "c2129f9a57a61dcb70ddf37d5f8374c38570a47a1c0a8ab9d6648ea48807a564",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.668, DE 10 DE MARÇO DE 2026 Cria o Selo \"Empresa Sustentável\" no Município de Divinópolis, destinado a reconhecer empresas que adotem boas práticas ambientais e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado, no âmbito do Município de Divinópolis, o Selo \"Empresa Sustentável\", a ser concedido a empresas que adotem práticas e políticas de responsabilidade ambiental, contribuindo para o desenvolvimento sustentável da cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Selo \"Empresa Sustentável\" terá caráter certificativo e honorífico, podendo ser utilizado pela empresa contemplada em materiais institucionais, comerciais e publicitários.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São critérios para a concessão do Selo \"Empresa Sustentável\", entre outros que venham a ser definidos em regulamentação própria:\nI - implantação de sistema de coleta seletiva de resíduos sólidos;\nII - adoção de práticas de reciclagem ou reutilização de materiais;\nIII - uso eficiente de energia, incluindo o aproveitamento de fontes renováveis;\nIV - captação e reuso de água da chuva ou outras formas de economia hídrica;\nV - adoção de medidas de logística reversa, conforme previsto na Política Nacional de Resíduos Sólidos;\nVI - promoção de ações de educação ambiental junto aos colaboradores e à comunidade local;\nVII - redução comprovada da emissão de poluentes ou da geração de resíduos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A certificação será concedida anualmente por comissão nomeada pelo Poder Executivo Municipal, composta por representantes da Secretaria de Meio Ambiente, da Secretaria de Desenvolvimento Econômico e de entidades da sociedade civil com atuação na área ambiental.\n§ 1º A empresa interessada deverá se inscrever junto à comissão organizadora, apresentando documentação comprobatória e plano de ações ambientais realizadas.\n§ 2º A avaliação poderá incluir visitas técnicas, relatórios ambientais, entrevistas com colaboradores e outras formas de verificação in loco.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As empresas certificadas com o Selo \"Empresa Sustentável\" poderão receber:\nI - reconhecimento público em eventos oficiais do município;\nII - divulgação em canais institucionais da Prefeitura.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo poderá regulamentar a presente Lei no que couber, especialmente sobre os critérios técnicos, a composição da comissão avaliadora e os procedimentos de inscrição, análise e renovação da certificação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 10 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.668, de 10 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09667",
+   "short": "Lei 9667/2026",
+   "title": "Lei nº 9.667, de 5 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21761",
+   "first_law": "lei-2026-09667",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-06",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21761/lei_no_9667-2026_-_festa_carro_de_boi_patrimonio_imaterial.pdf",
+     "sha256": "5bd0909e197bca13e24c082c5c8373eb0db5f9a06acea33cac7ccbf8a0c8ef72",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.667, DE 05 DE MARÇO DE 2026 Dispõe sobre o reconhecimento da Festa do Carro de Boi como patrimônio cultural imaterial do Município de Divinópolis.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecida como patrimônio cultural imaterial do Município de Divinópolis a Festa do Carro de Boi, realizada anualmente no segundo sábado de setembro em Santo Antônio dos Campos, em razão de sua relevância histórica, social e artística para a identidade e memória coletiva da cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Como patrimônio cultural imaterial, a Festa do Carro de Boi poderá ser objeto de políticas públicas de preservação, promoção e divulgação por parte do Poder Executivo Municipal, em parceria com entidades civis, religiosas e culturais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica instituída e incluída no Calendário Oficial do Município de Divinópolis a Festa do Carro de Boi, realizada anualmente no segundo sábado do mês de setembro.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 05 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.667, de 5 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09666",
+   "short": "Lei 9666/2026",
+   "title": "Lei nº 9.666, de 5 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21760",
+   "first_law": "lei-2026-09666",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-06",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21760/lei_no_9666-2026_-_declaracao_de_utilidade_publica_afam.pdf",
+     "sha256": "ee45e8ab73a5901bb6ed25fed39cd2906b78e83ea83a34286e7492585bdca485",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.666, DE 05 DE MARÇO DE 2026 Declara de utilidade pública a Associação de Formação de Atletas Mirins - AFAM, com sede e foro neste município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada de utilidade pública a Associação de Formação de Atletas Mirins - AFAM, inscrita no CNPJ com o número 40.063.732/0001-45, com sede e foro neste município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica a entidade declarada de utilidade pública no artigo anterior obrigada a remeter à Câmara Municipal de Divinópolis, anualmente até o dia 30 de junho, relatório de suas atividades, dando destaque aos serviços prestados à comunidade no ano anterior, acompanhado do balanço de receitas e despesas, confeccionado em documento próprio da entidade, bem como cópia da ata da Diretoria em exercício, todos assinados pelos seus representantes legais, Presidente, 1º Tesoureiro, 1º Secretário e o Conselho Fiscal Efetivo, que responderão pelas informações prestadas relativas ao período.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 05 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.666, de 5 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09665",
+   "short": "Lei 9665/2026",
+   "title": "Lei nº 9.665, de 3 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21753",
+   "first_law": "lei-2026-09665",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21753/lei_no_9665-2026_-_seresta_como_patrimonio_imaterial.pdf",
+     "sha256": "cdb7dfbdf28d7e0bf77458a36efb0bd3ce05ae4c21905277fbf1f734af6948a5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.665, DE 03 DE MARÇO DE 2026 Reconhece a Seresta como Patrimônio Cultural Imaterial do Município de Divinópolis e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecida a Seresta como Patrimônio Cultural Imaterial do Município de Divinópolis, em razão de sua relevância histórica, social e artística para a identidade e memória coletiva da cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo, por meio do órgão municipal competente da área da cultura, adotará medidas para:\nI - promover, apoiar e divulgar a prática da Seresta, incentivando a preservação de sua tradição;\nII - registrar e valorizar os grupos, músicos e cidadãos que mantêm viva a manifestação;\nIII - incluir a Seresta no calendário cultural oficial do Município, estimulando eventos, festivais e apresentações públicas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O reconhecimento de que trata esta Lei não implica criação de despesa obrigatória, cabendo ao Executivo regulamentar, quando necessário, as formas de fomento e preservação cultural, observada a disponibilidade orçamentária.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 03 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.665, de 3 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09664",
+   "short": "Lei 9664/2026",
+   "title": "Lei nº 9.664, de 3 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21754",
+   "first_law": "lei-2026-09664",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21754/lei_no_9664-2026_-_denomina_praca_esportes_b._jardim_betania_-_antonio_lino.pdf",
+     "sha256": "ff57e6d94d4d01a9b72832a1e8901008daae3044c19368a8e5f8b2e2a31783e3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.664, DE 03 DE MARÇO DE 2026 Denomina \"Antônio Lino de Azevedo\" a Praça de Esportes do Bairro Jardim Betânia, neste Município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Antônio Lino de Azevedo\" a Praça de Esportes do Bairro Jardim Betânia, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, à Companhia de Saneamento de Minas Gerais - COPASA, à Companhia Energética de Minas Gerais - CEMIG, à Empresa de Telefonia e aos Cartórios de Registros de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 03 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.664, de 3 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09663",
+   "short": "Lei 9663/2026",
+   "title": "Lei nº 9.663, de 3 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21756",
+   "first_law": "lei-2026-09663",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21756/lei_no_9663-2026_-_declaracao_utilidade_publica_-_associacao_roca_mae_danda.pdf",
+     "sha256": "d36746990a9812daae4774e692712b1cfa93313ae35f1c5a9a3c94faa2923b0f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.663, DE 03 DE MARÇO DE 2026 Declara de utilidade pública a \"Associação Cultural Roça Mãe Dandá\".\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada de utilidade pública a \"Associação Cultural Roça Mãe Dandá\", inscrita no CNPJ sob o nº 41.233.261/0001-39, com sede e foro neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica a entidade declarada de utilidade pública conforme o artigo anterior, obrigada a remeter à Câmara Municipal de Divinópolis, anualmente até o dia 30 de junho, relatório de suas atividades, dando destaque aos serviços prestados à comunidade no ano anterior, acompanhado do balanço de receita e despesas, confeccionado em documento próprio da entidade, bem como cópia da ata da Diretoria em exercício, sendo assinada pelos seus representantes legais, Presidente, 1º Tesoureiro, 1º Secretário e Conselho Fiscal Efetivo, que responderão pelas informações prestadas relativas ao período.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 03 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.663, de 3 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09662",
+   "short": "Lei 9662/2026",
+   "title": "Lei nº 9.662, de 3 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21755",
+   "first_law": "lei-2026-09662",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21755/lei_no_9662-2026_-_denomina_complexto_esportivo_b._belo_vale_-_leonardo_antonio.pdf",
+     "sha256": "185719bfc6f1f812be8f87e8a1af1947d73ed141d0df9d8162321b4c71eeff54",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.662, DE 03 DE MARÇO DE 2026 Denomina \"Leonardo Antônio dos Santos\" a praça localizada no Complexo Esportivo do Bairro Belo Vale.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Leonardo Antônio dos Santos\" a praça localizada no Complexo Esportivo do Bairro Belo Vale, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, à Companhia de Saneamento de Minas Gerais - COPASA, à Companhia Energética de Minas Gerais - CEMIG, à Empresa de Telefonia e aos Cartórios de Registros de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 03 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.662, de 3 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09661",
+   "short": "Lei 9661/2026",
+   "title": "Lei nº 9.661, de 3 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21752",
+   "first_law": "lei-2026-09661",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21752/lei_no_9661-2026_-_institui_o_dia_cidade_das_historias.pdf",
+     "sha256": "28c2e68d9e615ab933575a51099d7b2933fa4ca881e40e492735c117616659bc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.661, DE 03 DE MARÇO DE 2026 Institui o \"Dia Cidade das Histórias\".\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o \"Dia Cidade das Histórias\", na data de 20 de março, para a celebração do título recebido por Divinópolis em 2018.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 03 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.661, de 3 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09660",
+   "short": "Lei 9660/2026",
+   "title": "Lei nº 9.660, de 3 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21751",
+   "first_law": "lei-2026-09660",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21751/lei_no_9660-2026_-_cidadania_ativa_-_recompensa_denuncia_de_infracoes_patrimonio_publico.pdf",
+     "sha256": "c42c057462d7c23103c9dbc0ff87567cc641d1506d191350eaa28521dc9656ca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.660, DE 03 DE MARÇO DE 2026 Institui o Programa de Incentivo à Cidadania Ativa, no Município de Divinópolis, autorizando a concessão de recompensa, por denúncia que permita a identificação e responsabilização de autores de infrações contra o patrimônio público, o meio ambiente e a ordem pública.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído Programa de Incentivo à Cidadania Ativa, no Município de Divinópolis, com a finalidade de estimular a população a colaborar com a segurança, conservação urbana e proteção ambiental, mediante ativo exercício da cidadania, com finalidade de viabilizar a responsabilização de autores de ações degradantes, como:\nI - pichação ou grafite não autorizado;\nII - furto ou vandalismo de fiação elétrica, cabos, equipamentos públicos ou mobiliário urbano;\nIII - descarte irregular de resíduos sólidos em áreas públicas ou privadas;\nIV - depredação, destruição ou qualquer dano a bens públicos;\nV - queimadas de qualquer natureza, incluindo queimadas em lotes vagos, queimadas de vegetação nativa ou exótica, queimadas em áreas públicas ou privadas, queimadas em áreas de preservação ambiental, queimadas de lixo, queimadas realizadas em caçambas de entulho, queimadas de cabos ou fiações, bem como quaisquer outras queimadas passíveis de sanção administrativa;\nVI - lotes sujos;\nVII - maus-tratos, abuso, abandono, violência ou qualquer conduta que atente contra a integridade física dos animais, na forma da legislação vigente;\nVIII - descarte de resíduos sólidos domiciliares ou comerciais em dias ou horários diversos daqueles estabelecidos pelo serviço municipal de coleta;\nIX - outras atividades passíveis de sanção administrativa, na forma legal;\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A contribuição por parte do cidadão, em colaboração com o Poder Público, dar-se-á na forma de denúncia capaz de identificar o fato e o responsável pela ação.\n§ 1º A denúncia deverá ser encaminhada aos órgãos competentes do Município, por meio de canais oficiais a serem definidos em regulamentação desta Lei, e deverá conter elementos suficientes que possibilitem a apuração dos fatos e a identificação do(s) responsável(is) pelo ato denunciado.\n§ 2º Serão admitidas denúncias anônimas, mas a concessão da recompensa dependerá da identificação e cadastramento prévio do denunciante, garantido o sigilo de seus dados pessoais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Confirmada, por autoridade administrativa e/ou policial, a identificação do autor e aplicada a sanção cabível, no âmbito administrativo, o denunciante fará jus à recompensa financeira, na forma estabelecida em regulamentação, de até 20% do valor da multa aplicada.\n§ 1º A recompensa será paga uma única vez por ocorrência, independentemente do número de denunciantes ou denunciados.\n§ 2º O pagamento está condicionado à comprovação da efetiva responsabilização do infrator e será processado por meio de dotação orçamentária específica, nos termos do regulamento.\n§ 3º Na hipótese de múltiplas denúncias sobre a mesma ocorrência, o pagamento será devido ao denunciante que primeiro houver protocolado a comunicação válida, devidamente registrada no canal oficial e acompanhada de elementos suficientes que possibilitem a apuração e identificação do(s) responsável(is) pelo ato denunciado.\n§ 4º A recompensa financeira poderá ser concedida ao denunciante somente após o efetivo recolhimento da multa pelo infrator.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo regulamentará esta Lei, estabelecendo os procedimentos administrativos para o recebimento das denúncias, apuração dos fatos e o pagamento da recompensa financeira.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Programa de Incentivo à Cidadania Ativa será executado conforme regulamentação, até o limite dos valores previstos nas dotações próprias constantes do orçamento vigente em cada ano, podendo ser suplementadas, se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O denunciante que, dolosamente, utilizar recursos de inteligência artificial ou quaisquer outros meios automatizados para gerar, alterar ou manipular informações, com o intuito de formular denúncia falsa, simulada ou distorcida, visando prejudicar pessoa física ou jurídica, responderá civil, administrativa e penalmente, nos termos da legislação vigente, sem prejuízo da obrigação de ressarcir eventuais danos causados.\nParágrafo único. Na hipótese prevista no caput, o denunciante perderá o direito a qualquer recompensa prevista nesta Lei e poderá ser excluído, de forma definitiva, do Programa de Incentivo à Cidadania Ativa, além de assumir exclusiva responsabilidade perante terceiros.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Observadas as normas legais aplicáveis a licitações, fica o Poder Executivo autorizado a contratar empresa prestadora de serviços, para proceder à limpeza e/ou capina em lotes no perímetro urbano do Município, quando desatendida notificação emitida ao proprietário ou responsável.\nParágrafo único. As despesas para custeio do serviço na forma do caput deverão ser pagas pelo proprietário ou responsável pelo imóvel, mediante cobrança regular, inclusive, protesto e/ou inscrição em dívida ativa e ação judicial de execução fiscal.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A motivação para fiscalização de lotes e terrenos vagos, por agentes municipais, dar-se-á:\nI - por iniciativa de ofício, pelo setor competente;\nII - por força de denúncias, na forma do Programa de Incentivo à Cidadania Ativa, bem como por ligação telefônica, mensagem de texto, aplicativos ou documento formal, por quaisquer cidadãos;\nIII - por meio de encaminhamento ao setor de fiscalização municipal, de registro do Corpo de Bombeiros Militar de Minas Gerais - CBM-MG, através de fiscalização inerente a este órgão estadual.\nParágrafo único. Na hipótese de que trata o inciso III do caput, o encaminhamento do REDS lavrado pelo CBM-MG dispensa vistoria no local por agente municipal de fiscalização, sendo suficiente para originar o processo administrativo correspondente e, de conseguinte, gerar auto de fiscalização, notificação preliminar ou auto de infração, conforme o caso.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 03 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.660, de 3 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09659",
+   "short": "Lei 9659/2026",
+   "title": "Lei nº 9.659, de 3 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21750",
+   "first_law": "lei-2026-09659",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21750/lei_no_9659-2026_-_altera_l_6655-2007_-_gratificacao_coordenador_cras_e_creas.pdf",
+     "sha256": "c436858cb1e91106b2920592130f3f2a06dd8b09b27acfa943a6df67e578aa14",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.659, DE 03 DE MARÇO DE 2026 Altera a Lei 6.655, de 01 de novembro de 2007, que dispõe sobre o Plano de Cargos e Salários dos Servidores do Poder Executivo do Município de Divinópolis, para estabelecer as gratificação para os cargos de Coordenador de Centro de Referência de Assistência Social (CRAS) e Coordenador de Centro de Referência Especializado de Assistência Social (CREAS).\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 11 da Lei nº 6.655, de 1º de novembro de 2007, passa a vigorar acrescido do\n§ 10, com a seguinte redação:\n\"Art. 11. (...)\n§ 10. Para as funções de Coordenador de Centro de Referência de Assistência Social (CRAS) e Coordenador de Centro de Referência Especializado de Assistência Social (CREAS), privativas de servidor investido em cargo de provimento efetivo, serão pagas as gratificações fixadas no Anexo IX desta Lei, observando-se:\nI - o servidor deverá possuir formação de nível superior, bem como integrar equipe de referência do Sistema Único de Assistência Social (SUAS), em conformidade com a Norma Operacional Básica de Recursos Humanos do SUAS;\nII - uma vez designado para a função gratificada, o servidor deverá cumprir jornada de 40 (quarenta) horas semanais, independentemente da carga horária do cargo efetivo de origem;\nIII - caso o servidor ocupe mais de um cargo do quadro de pessoal efetivo, a gratificação vincular-se-á à matrícula funcional mais antiga;\nIV - fica vedada a percepção decorrente de horas extraordinárias de atividade.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Lei nº 6.655, de 1º de novembro de 2007, passa a vigorar acrescida do Anexo IX, com a seguinte redação:\nANEXO IX FUNÇÕES GRATIFICADAS - COORDENAÇÕES DO SUAS / CRAS / CREAS ATIVIDADE QUANTIDADE GRATIFICAÇÃO Coordenador de Centro de Referência de Assistência Social (CRAS) 21 UPFMD Coordenador de Centro de Referência Especializado de Assistência Social (CREAS) 21 UPFMD\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei ocorrerão por conta das dotações orçamentárias próprias, podendo utilizar recursos do cofinanciamento federal do Sistema Único de Assistência Social (SUAS), nos termos da legislação vigente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 03 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.659, de 3 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-09658",
+   "short": "Lei 9658/2026",
+   "title": "Lei nº 9.658, de 3 de março de 2026",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21749",
+   "first_law": "lei-2026-09658",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2026/21749/lei_no_9658-2026_-_altera_l_8601-2019.pdf",
+     "sha256": "79230cfd29ccabf547a97316622aedc3c1289c54b7689240a3c2e323c587691c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.658, DE 03 DE MARÇO DE 2026 Altera dispositivos da Lei nº 8.601, de 22 de maio de 2019, que dispõe sobre a aplicação de multa ao cidadão que for flagrado jogando lixo em logradouros públicos, aumentando o valor da penalidade e instituindo canal oficial para denúncias.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 2º da Lei nº 8.601, de 22 de maio de 2019, passa a vigorar com a seguinte redação:\n\"Art. 2º Os infratores desta Lei serão penalizados com multa correspondente ao valor de 10 (dez) UPFMDs (Unidades Padrão Fiscal do Município de Divinópolis), aplicando-se o dobro do valor em caso de reincidência específica.\nParágrafo único. Quando se tratar de estabelecimento comercial, além da penalidade pecuniária, poderão ser aplicadas, conforme o caso, as sanções de interdição do local ou cassação do alvará de localização e funcionamento.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O art. 5º da Lei nº 8.601/2019 passa a vigorar com a seguinte redação:\n\"Art. 5º Fica instituído canal oficial de denúncias, a ser regulamentado pelo Poder Executivo, podendo funcionar por meio de telefone, aplicativo móvel ou plataforma digital, com a possibilidade de envio de fotos, vídeos e localização geográfica.\nParágrafo único. A identidade do denunciante será preservada sempre que solicitado, nos termos da legislação vigente.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O art. 9º da Lei nº 8.601/2019 passa a vigorar com a seguinte redação:\n\"Art. 9º O Poder Executivo adotará todas as medidas necessárias para regulamentar a presente Lei, designando os órgãos responsáveis pela fiscalização e sua execução.\nParágrafo único. Entre as ações de regulamentação deverá haver a criação de um cadastro interno de controle das multas aplicadas e suas reincidências, observando os procedimentos previstos nesta Lei.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Lei nº 8.601/2019 passa a vigorar acrescida do art. 10, com a seguinte redação:\n\"Art. 10. Esta Lei entra em vigor na data de sua publicação.\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 03 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.658, de 3 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
