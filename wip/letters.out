@@ -1,1 +1,4 @@
-45 versions checked, 0 mismatches
+MISMATCH lc-2025-00245 2025-07-03: matched 267/714; next source: 'Art1ºOsubitem3301contidonoitem33daTABELAPARACOBRANÇADOISSQNinseridanoart43daLeiC'; unplaced: ['art-0001', 'art-0002']
+MISMATCH lei-2025-09539 2025-05-30: matched 335/3850; next source: 'Art1ºFicaoPoderExecutivoautorizadoaabrirnaSecretariaMunicipaldeSaúdeoCréditoAdic'; unplaced: ['art-0001', 'art-0002', 'art-0003']
+MISMATCH lei-2025-09530 2025-04-30: matched 6453/44938; next source: 'Art39BParaedificaçõesclassificadascomoPolosGeradoresdeViagensPGVsdeverseácalcula'; unplaced: ['art-0039-b', 'art-0049-b']
+45 versions checked, 3 mismatches
