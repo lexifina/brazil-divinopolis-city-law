@@ -1,0 +1,2380 @@
+{
+ "country": {
+  "code": "BR-MG-DIVINOPOLIS",
+  "name": "Divinópolis",
+  "slug": "brazil-divinopolis-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Divinópolis (SAPL)",
+   "email": "sapl@divinopolis.mg.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Divinópolis, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.divinopolis.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Divinópolis, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Divinópolis, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.divinopolis.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "36 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2024-09465": {
+   "label": "Lei nº 9.465, de 17 de outubro de 2024",
+   "title": "Denomina \"Francisco de Assis Veloso\" a Rua \"Dezesseis\", localizada no Bairro Prolongamento Eldorado, no Município de Divinópolis/MG e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-10-17",
+   "published": "2024-10-22",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20428",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09464": {
+   "label": "Lei nº 9.464, de 15 de outubro de 2024",
+   "title": "Disciplina o serviço de transporte individual de passageiros em veículos de aluguel, na modalidade Táxi, no Município de Divinópolis.",
+   "kind": "law",
+   "enacted": "2024-10-15",
+   "published": "2024-10-18",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20426",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09463": {
+   "label": "Lei nº 9.463, de 15 de outubro de 2024",
+   "title": "Altera o artigo 2º, o artigo 6º e o parágrafo único do artigo 6º da Lei Municipal 8.519 de 2018, que prevê a apreensão de animais de grande porte soltos nas via públicas, logradouros, espaços públicos ou terrenos baldios da zona urbana do Município de Divinópolis.",
+   "kind": "law",
+   "enacted": "2024-10-15",
+   "published": "2024-10-18",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20425",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09462": {
+   "label": "Lei nº 9.462, de 15 de outubro de 2024",
+   "title": "Autoriza o Poder Executivo a permutar imóvel do patrimônio do Município de Divinópolis com área de terreno de propriedade particular.",
+   "kind": "law",
+   "enacted": "2024-10-15",
+   "published": "2024-10-18",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20424",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-00241": {
+   "label": "Lei Complementar nº 241, de 15 de outubro de 2024",
+   "title": "Altera a Lei Complementar nº 126, de 26 de dezembro de 2006, que \"Reestrutura a Previdência Municipal dos Servidores do Município de Divinópolis - DIVIPREV e dá outras providências\".",
+   "kind": "law",
+   "enacted": "2024-10-15",
+   "published": "2024-10-18",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20423",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09461": {
+   "label": "Lei nº 9.461, de 14 de outubro de 2024",
+   "title": "Dispõe sobre a prática de cinoterapia, modalidade de terapia assistida por cães, no Município de Divinópolis.",
+   "kind": "law",
+   "enacted": "2024-10-14",
+   "published": "2024-10-16",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20415",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09460": {
+   "label": "Lei nº 9.460, de 10 de outubro de 2024",
+   "title": "Dispõe sobre a Política Municipal de Prevenção de Desastres Climáticos e Naturais e altera a Lei 4.256/97.",
+   "kind": "law",
+   "enacted": "2024-10-10",
+   "published": "2024-10-14",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20411",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09459": {
+   "label": "Lei nº 9.459, de 10 de outubro de 2024",
+   "title": "Altera a Lei 6.173, de 17 de maio de 2005, que institui na Secretaria Municipal de Esportes, Lazer e Turismo, o Fundo Municipal de Esportes, Lazer e Turismo, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-10-10",
+   "published": "2024-10-14",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20410",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09458": {
+   "label": "Lei nº 9.458, de 10 de outubro de 2024",
+   "title": "Altera a Lei 8.639/19, que institui no município de Divinópolis o Serviço de Acolhimento em Família Acolhedora, que visa propiciar o acolhimento familiar de crianças e adolescentes afastados do convívio familiar por decisão judicial.",
+   "kind": "law",
+   "enacted": "2024-10-10",
+   "published": "2024-10-14",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20409",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09457": {
+   "label": "Lei nº 9.457, de 10 de outubro de 2024",
+   "title": "Altera a Lei n° 8.781, de 09 de dezembro de 2020, que dispõe sobre as normas para a execução e aprovação de condomínio horizontal fechado industrial, comercial ou de prestação de serviços, não poluente.",
+   "kind": "law",
+   "enacted": "2024-10-10",
+   "published": "2024-10-14",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20408",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09456": {
+   "label": "Lei nº 9.456, de 10 de outubro de 2024",
+   "title": "Autoriza o Poder Executivo a permutar imóvel do patrimônio do Município de Divinópolis com área de terreno de propriedade particular.",
+   "kind": "law",
+   "enacted": "2024-10-10",
+   "published": "2024-10-14",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20407",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09455": {
+   "label": "Lei nº 9.455, de 10 de outubro de 2024",
+   "title": "Denomina \"Arizio Alves Azevedo\" a Rua \"Dois\", localizada no Residencial Alta Vista, neste município.",
+   "kind": "law",
+   "enacted": "2024-10-10",
+   "published": "2024-10-14",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20406",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-00240": {
+   "label": "Lei Complementar nº 240, de 2 de outubro de 2024",
+   "title": "Altera a Lei Complementar nº 168, de 20 de janeiro de 2014, que cria o Conselho Municipal Sobre Drogas e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-10-02",
+   "published": "2024-10-03",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20403",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09453": {
+   "label": "Lei nº 9.453, de 23 de setembro de 2024",
+   "title": "Autoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o crédito adicional suplementar no montante de R$2.491.121,11.",
+   "kind": "law",
+   "enacted": "2024-09-23",
+   "published": "2024-09-25",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20396",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09452": {
+   "label": "Lei nº 9.452, de 19 de setembro de 2024",
+   "title": "Autoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o Crédito Adicional Suplementar no montante de R$ 16.611.610,40.",
+   "kind": "law",
+   "enacted": "2024-09-19",
+   "published": "2024-09-20",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20388",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09450": {
+   "label": "Lei nº 9.450, de 18 de setembro de 2024",
+   "title": "Dispõe sobre a afetação da área pública que menciona, denominando-a como Praça Ricardo Moreira, no Bairro São Simão.",
+   "kind": "law",
+   "enacted": "2024-09-18",
+   "published": "2024-09-19",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20383",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09449": {
+   "label": "Lei nº 9.449, de 18 de setembro de 2024",
+   "title": "Institui a proteção aos direitos dos povos e das comunidades de matriz Africana e Afro-brasileiras, no âmbito municipal e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-09-18",
+   "published": "2024-09-19",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20382",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09448": {
+   "label": "Lei nº 9.448, de 18 de setembro de 2024",
+   "title": "Revoga a Lei nº 9.378, de 17 de abril de 2024, que estabelece normas para apresentação de projetos que gerem custos às pessoas naturais e/ou jurídicas no Município de Divinópolis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-09-18",
+   "published": "2024-09-19",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20381",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09447": {
+   "label": "Lei nº 9.447, de 18 de setembro de 2024",
+   "title": "Dispõe sobre medidas de fomento à atividade leiteira desenvolvida por pequenos produtores no Município de Divinópolis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-09-18",
+   "published": "2024-09-19",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20380",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09446": {
+   "label": "Lei nº 9.446, de 18 de setembro de 2024",
+   "title": "Denomina \"Benedito Moreira\" o Salão Comunitário do Bairro Jardim Candelária, neste Município e dá outras providencias.",
+   "kind": "law",
+   "enacted": "2024-09-18",
+   "published": "2024-09-19",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20379",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09445": {
+   "label": "Lei nº 9.445, de 18 de setembro de 2024",
+   "title": "Institui a \"Campanha de Sensibilização e Suporte às Servidoras\" no âmbito do Município de Divinópolis, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-09-18",
+   "published": "2024-09-19",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20378",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09451": {
+   "label": "Lei nº 9.451, de 17 de setembro de 2024",
+   "title": "Denomina \"Antônio José Oliveira\" a \"Rua G\", no Bairro Chácara Santa Mônica, neste Município.",
+   "kind": "law",
+   "enacted": "2024-09-17",
+   "published": "2024-09-20",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20387",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09444": {
+   "label": "Lei nº 9.444, de 2 de setembro de 2024",
+   "title": "Declara de utilidade pública a \"Associação Basquete Divinópolis\" da microrregião de Divinópolis, com sede e foro neste município.",
+   "kind": "law",
+   "enacted": "2024-09-02",
+   "published": "2024-09-03",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20352",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09443": {
+   "label": "Lei nº 9.443, de 2 de setembro de 2024",
+   "title": "Altera o artigo 3º da Lei 9.305/2023, que dispõe sobre medidas de combate à discriminação e injúria racial no município de Divinópolis/MG e dá outras providências",
+   "kind": "law",
+   "enacted": "2024-09-02",
+   "published": "2024-09-03",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20351",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09439": {
+   "label": "Lei nº 9.439, de 29 de agosto de 2024",
+   "title": "Regulamenta, no âmbito do município de Divinópolis, a Lei Federal nº 13.913, de 25/11/2019, que altera a Lei Federal nº 6.766, de 19 de dezembro de 1979, para assegurar o direito de permanência de edificações na faixa não edificável contígua às faixas de domínio público de rodovias e para possibilitar a redução da extensão dessa faixa não edificável por lei municipal ou distrital e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-08-29",
+   "published": "2024-09-03",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20347",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09434": {
+   "label": "Lei nº 9.434, de 20 de agosto de 2024",
+   "title": "Autoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o Crédito Adicional Suplementar no montante de R$ 24.799.702,64.",
+   "kind": "law",
+   "enacted": "2024-08-20",
+   "published": "2024-08-26",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20342",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09433": {
+   "label": "Lei nº 9.433, de 15 de agosto de 2024",
+   "title": "Autoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o crédito adicional suplementar no montante de R$ 10.821.184,73.",
+   "kind": "law",
+   "enacted": "2024-08-15",
+   "published": "2024-08-26",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20341",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09432": {
+   "label": "Lei nº 9.432, de 2 de agosto de 2024",
+   "title": "Denomina \"Nadir Alves Gontijo\", o Ponto de Apoio da Unidade de Atenção Primária à Saúde (UAPS) Dom Cristiano no Bairro Jardim Candelária neste Município e dá outras providencias.",
+   "kind": "law",
+   "enacted": "2024-08-02",
+   "published": "2024-08-07",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20287",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09430": {
+   "label": "Lei nº 9.430, de 8 de julho de 2024",
+   "title": "Disponibiliza orientação sobre a necessidade de socorrer animais atropelados no âmbito do Município de Divinópolis.",
+   "kind": "law",
+   "enacted": "2024-07-08",
+   "published": "2024-07-10",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20220",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09429": {
+   "label": "Lei nº 9.429, de 5 de julho de 2024",
+   "title": "Altera quantitativo de vagas constante no ANEXO III-II - ÁREA DA SAÚDE da Lei no 6.655/07, que \"dispõe sobre o Plano de Cargos e Salários dos Servidores do Município de Divinópolis\".",
+   "kind": "law",
+   "enacted": "2024-07-05",
+   "published": "2024-07-08",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20213",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09427": {
+   "label": "Lei nº 9.427, de 4 de julho de 2024",
+   "title": "Altera os arts. 1º e 11 e acrescenta o art. 12 à Lei nº 8.268/2017, que dispõe sobre a criação da \"Feira Cultural de Artes, Artesanato, Antiguidades, Gastronomia e Lazer no município de Divinópolis e dá outras providências\".",
+   "kind": "law",
+   "enacted": "2024-07-04",
+   "published": "2024-07-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20207",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09426": {
+   "label": "Lei nº 9.426, de 4 de julho de 2024",
+   "title": "Autoriza o Poder Executivo a abrir na Câmara Municipal de Divinópolis, o Crédito Adicional Suplementar no montante de R$ 3.588.000,00.",
+   "kind": "law",
+   "enacted": "2024-07-04",
+   "published": "2024-07-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20206",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09425": {
+   "label": "Lei nº 9.425, de 4 de julho de 2024",
+   "title": "Altera a Lei nº 9.327, de 29 de dezembro de 2023, que \"autoriza concessão de subvenções, auxílios financeiros e contribuições e contém outras providências\".",
+   "kind": "law",
+   "enacted": "2024-07-04",
+   "published": "2024-07-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20205",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09424": {
+   "label": "Lei nº 9.424, de 4 de julho de 2024",
+   "title": "Autoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o Crédito Adicional Suplementar no montante de R$ 5.565.460,00.",
+   "kind": "law",
+   "enacted": "2024-07-04",
+   "published": "2024-07-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20204",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09421": {
+   "label": "Lei nº 9.421, de 3 de julho de 2024",
+   "title": "Denomina \"Magno Miguel de Morais\" o Complexo Esportivo localizado no Bairro Dona Rosa, neste Município.",
+   "kind": "law",
+   "enacted": "2024-07-03",
+   "published": "2024-07-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20201",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-09419": {
+   "label": "Lei nº 9.419, de 24 de junho de 2024",
+   "title": "Dispõe sobre a denominação da Rua \"Um\", situada no Bairro Chácaras Samambaia, neste Município, com o nome de \"Vicentina de Castro Gonçalves\".",
+   "kind": "law",
+   "enacted": "2024-06-24",
+   "published": "2024-06-26",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20189",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2024-09465",
+   "short": "Lei 9465/2024",
+   "title": "Lei nº 9.465, de 17 de outubro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20428",
+   "first_law": "lei-2024-09465",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-22",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20428/lei_no_9465.2024_-_denominacao_de_rua_-_francisco_de_assis.pdf",
+     "sha256": "0507fd06dd120abf0f1844028e2b4a1b526b1d80285c4969d26c0ded3cf82b30",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.465, DE 17 DE OUTUBRO DE 2024.\nDenomina \"Francisco de Assis Veloso\" a Rua \"Dezesseis\", localizada no Bairro Prolongamento Eldorado, no Município de Divinópolis/MG e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Francisco de Assis Veloso\" a Rua \"Dezesseis\", localizada no Bairro Prolongamento Eldorado, neste Município de Divinópolis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal, providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, Companhia de Saneamento de Minas Gerais - COPASA, Companhia Energética de Minas Gerais - CEMIG, empresas de telefonia e Cartórios de Registro de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 17 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.465, de 17 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09464",
+   "short": "Lei 9464/2024",
+   "title": "Lei nº 9.464, de 15 de outubro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20426",
+   "first_law": "lei-2024-09464",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-18",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20426/lei9464_-_atualizada.pdf",
+     "sha256": "db97ed94e0bc8050ff65b89c4ec25de195822be7fcb0766063cd548d41e512e5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.464, DE 15 DE OUTUBRO DE 2024.\nDisciplina o serviço de transporte individual de passageiros em veículos de aluguel, na modalidade Táxi, no Município de O povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Transporte Individual de Passageiros por Táxi, no município de Divinópolis, é reconhecido como serviço de utilidade pública, em conformidade com o art. 12 da Lei Federal nº 12.587/13, que institui a Política Nacional de Mobilidade Urbana.\nParágrafo único. A prestação do serviço previsto no caput será delegada pelo Município, respeitando as diretrizes estabelecidas na Lei Federal nº 9.503/97 e demais regulamentos pertinentes, competindo ao Órgão Gestor planejar, organizar, dirigir, coordenar, executar, fiscalizar e supervisionar a prestação dos serviços.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os fins desta Lei, considera-se:\nI - Permissão: ato administrativo discricionário e unilateral pelo qual o Município de Divinópolis autoriza um terceiro a operar o serviço de Transporte Individual de Passageiros por Táxi;\nII - permissionário: pessoa física ou MEI detentora da Permissão;\nIII - permitente: Município de Divinópolis;\nIV - órgão gestor: entidade municipal responsável pela fiscalização e organização do serviço de táxi;\nV - condutor principal: motorista permissionário de atividade profissional, registrado no Cadastro de Condutores de Táxi do Órgão Gestor;\nVI - condutor auxiliar: motorista de atividade profissional, vinculado ao permissionário;\nVII - veículo: automóvel registrado no Cadastro de Táxi do Órgão Gestor;\nVIII - bandeira 1 e bandeira 2: modalidades de tarifas diferenciadas em dias e/ou horários específicos;\nIX - táxi convencional: automóvel de características originais de fábrica;\nX - táxi acessível: automóvel de características originais de fábrica, equipado conforme especificações do Órgão Gestor;\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA PERMISSÃO\nArt. 4º A outorga de permissão será concedida por intermédio de processo licitatório.\n§ 1º O COMUTRAN aprovará a realização de licitações para permissões de táxis, observando a proporção de 01 (um) veículo para cada 2.000 (dois mil) habitantes, limitado a 20% (vinte por cento) da frota existente no momento da licitação.\n§ 2º As condições de habilitação para a licitação serão definidas no edital correspondente.\n§ 3º O permissionário terá 45 (quarenta e cinco) dias, a partir do Termo de Permissão, para adequar o veículo de acordo com as condições estabelecidas nesta Lei, sob pena de rescisão automática da permissão, sem necessidade de notificação ou decisão adicional.\n§ 4º O prazo estipulado no § 3º poderá ser prorrogado por igual período, em casos de força maior, reconhecidos pela autoridade competente.\n§ 5º As permissões devolvidas, canceladas, cassadas ou expiradas serão revertidas ao Município e licitadas conforme decisão do Órgão Gestor.\n§ 6º O ex-permissionário deverá aguardar no mínimo 02 (dois) anos após a revogação da permissão antes de se candidatar a uma nova outorga.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Cada permissionário receberá apenas uma única permissão, sendo vedado o compartilhamento a outrem.\nParágrafo único. A permissão concedida ao permissionário permitirá o cadastro de um único veículo, com possibilidade de substituição.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O permissionário que desejar devolver sua permissão ao Órgão Gestor deverá apresentar pedido formal de cancelamento.\n§ 1º A devolução e cancelamento da permissão só serão efetivados após a exclusão dos registros, conforme o art. 25.\n§ 2º O cancelamento será irreversível, e a permissão retornará imediatamente ao Permitente.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A permissão será concedida para operar exclusivamente no município de\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Fica proibida a troca de permissões entre pontos de táxi, sendo vedada a emissão de autorizações com este propósito pelo Órgão Gestor.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DO SERVIÇO\nArt. 9º Os táxis serão operados pelo permissionário ou por seu(s) condutor(es) auxiliar(es) durante o exercício efetivo da atividade.\n§ 1º É responsabilidade primordial do permissionário a prestação direta do serviço, enquanto o condutor auxiliar complementa e mantém a continuidade do serviço prestado pelo permissionário.\n§ 2º Considera-se exercício efetivo da atividade a prestação direta e eficaz do serviço pelo permissionário, por no mínimo 20 (vinte) horas semanais, excetuando-se os casos de aposentadoria, doença, afastamento médico ou férias do permissionário, devidamente comprovados por documentação.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 Qualquer forma de arrendamento, subcontratação, sublocação ou acordos similares que descaracterizem a natureza pessoal da permissão são proibidos.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 A instalação de mobiliário urbano nos pontos de táxi requer autorização prévia do Órgão Gestor, sem prejuízo das demais permissões concedidas por demais órgãos públicos.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 O permissionário tem opção de solicitar Reserva de Permissão para interromper temporariamente o serviço, por até 180 (cento e oitenta) dias, nos casos de substituição, roubo, furto, acidente grave ou perda total do veículo.\n§ 1º As circunstâncias a que se fundamentar a solicitação na forma do caput deverão ser comprovadas documentalmente, de forma idônea e própria.\n§ 2º O prazo mencionado no caput poderá ser prorrogado pelo Órgão Gestor, motivadamente.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 O Órgão Gestor reserva o direito de suspender temporariamente a atividade a qualquer momento, por razões de segurança ou para garantir a qualidade do transporte, quando:\nI- o veículo for considerado inseguro ou inadequado para o serviço;\nII - ocorrerem irregularidades no cadastro;\nIII - houver variação que indique mudanças na saúde física ou mental do condutor.\n§ 1º A duração da suspensão será determinada pelo Órgão Gestor, de acordo com cada situação, motivadamente.\n§ 2º Na hipótese do inciso III do caput, o Órgão Gestor poderá solicitar laudo médico especializado, admitindo-se acompanhamento assistencial, quando indicado.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DO EXERCÍCIO DA ATIVIDADE\nArt. 14 A atuação como condutor de táxi, pelo permissionário ou pelo condutor auxiliar, está sujeita à ausência de condenação por crime contra a vida, a dignidade sexual, roubo, furto, estelionato, receptação, sequestro, extorsão, tráfico ilícito de drogas, posse ou comércio de armas de fogo e munição, bem como considerado hediondo, salvo se formalizada a reabilitação criminal.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15 Em caso de condenação que impeça o exercício da atividade de condutor de táxi, como descrito no artigo 14, durante a outorga de permissão de táxi, esta será suspensa, enquanto não ocorrer a reabilitação criminal, extinguindo-se a permissão com o termo final do prazo de outorga.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16 Durante o serviço, o táxi só pode ser dirigido pelo permissionário ou pelo condutor auxiliar devidamente registrado no Órgão Gestor.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17 É permitido ao permissionário atuar como condutor auxiliar de outro permissionário, conforme mencionado no artigo 10 desta Lei, mediante a obtenção prévia de autorização do Órgão Gestor, por prazo de até 90 (noventa) dias.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18 É proibido ao permissionário exercer atividades incompatíveis, incluindo o emprego público na administração direta ou indireta ou serviço militar.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "## CAPÍTULO V DO CADASTRAMENTO\nArt. 19 Como requisito mínimo para operar no sistema, o permissionário e o condutor auxiliar, bem como os veículos, devem ser cadastrados junto ao Órgão Gestor.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20 Cada permissionário pode cadastrar até 03 (três) condutores auxiliares.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21 Compete ao permissionário efetuar, manter atualizado e dar baixa em qualquer cadastro, inclusive nos de seus condutores auxiliares.\n§ 1º O permissionário deve comunicar ao Órgão Gestor, em até 48 (quarenta e oito) horas, a desvinculação do condutor auxiliar, devolvendo o respectivo crachá, para atualização de cadastro.\n§ 2º A qualquer momento, o condutor auxiliar pode solicitar a baixa de seu cadastro junto ao Órgão Gestor, sem a necessidade de autorização do permissionário.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22 Caso o condutor auxiliar deseje prestar serviços para outro permissionário, deverá solicitar a alteração de seu cadastro mediante pagamento da taxa correspondente a 1 (uma) UPFMD, limitada a três pedidos por período de renovação cadastral.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23 O cadastro de veículos e condutores para a obtenção das autorizações regulares será realizado pelo Órgão Gestor, com a renovação anual, agendada para o mês de agosto, com a apresentação dos seguintes documentos:\nI - para condutores:\na) cópia da Carteira Nacional de Habilitação - categoria mínima \"B\", com a observação \"Exerce Atividade Remunerada (EAR)\" ou observação equivalente;\nb) atestados médicos de sanidade física e de sanidade mental, emitidos por clínico geral ou médico especialista, renovados anualmente;\nc) cópia do comprovante de inscrição no INSS como taxista autônomo, conforme Lei Federal nº 12.468/11, ou Certificado de Microempreendedor Individual - MEI, com atividade principal de taxista;\nd) cópia da Declaração de Regularidade junto ao INSS;\ne) cópia da Inscrição como condutor autônomo no ISS quando for cadastro de pessoa física;\nf) certidão de regularidade fiscal junto à Fazenda Municipal;\ng) cópia do Certificado de aprovação em cursos de Relações Humanas, Direção Defensiva, Primeiros Socorros, Mecânica Básica e Elétrica Básica, conforme a Lei Federal nº 12.468/11, e Resolução do CONTRAN 456/13, renováveis a cada 5 (cinco) anos;\nh) cópia do Comprovação de endereço;\ni) uma foto 3x4 recente;\nj) certidão criminal que demonstra ausência de condenação em quaisquer dos crimes descritos no art. 14;\nk) certidão ou comprovante de consulta de pontuação nos últimos 12 (doze) meses, sem atingir a contagem prevista no § 1º do art. 261 da Lei Federal nº 9.503/97 - CTB;\nl) cópia da Apólice de Seguro ou Proteção Veicular, com cobertura para caso de sinistro envolvendo terceiro, contemplando danos físicos e materiais, no mínimo.\nII - para o veículo:\na) cópia do Certificado de Registro e Licenciamento do Veículo - CRLV, com seguro obrigatório quitado, em nome do permissionário;\nb) Laudo de Inspeção Veicular Anual emitido por empresa de inspeção veicular credenciada junto ao Inmetro e homologada pelo Denatran, atendendo às resoluções do Contran, Conama, portarias do Denatran, normas da ABNT e regulamentos técnicos do Inmetro;\nc) Certificado de Aferição do Taxímetro ou comprovante de troca de memória dos dados.\n§ 1º O Órgão Gestor pode, a seu critério, exigir a apresentação de outros documentos ou a revalidação dos já apresentados.\n§ 2º Os condutores acima de 60 (sessenta) anos devem apresentar os atestados de sanidade física e de sanidade mental atualizados semestralmente.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24 Após o cadastro ou renovação, a Autorização de Transporte e o crachá de identificação dos condutores serão emitidos e disponibilizados em formato digital pelo Órgão Gestor para confecção pelos próprios condutores e permissionários.\nParágrafo único. Sem prejuízo da multa prevista, o permissionário que deixar de renovar o cadastro ou não submeter o veículo à vistoria será suspenso por 60 (sessenta) dias a partir da data da constatação.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25 Na baixa definitiva dos cadastros, serão exigidos os seguintes procedimentos:\nI - para o permissionário: a) requerimento junto ao Órgão Gestor, devidamente assinado;\nb) devolução do crachá de identificação do condutor.\nII - para o veículo:\na) liquidação de todas as obrigações junto ao Órgão Gestor;\nb) saída do veículo.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DOS VEÍCULOS\nArt. 26 Os veículos dos permissionários devem estar licenciados no município de\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27 A inspeção dos veículos de táxi (automóveis) deve ser realizada por empresa de inspeção veicular credenciada junto ao Órgão Estadual de Trânsito, em conformidade com a lei e atos normativos pertinentes.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28 Para operar o serviço, os veículos devem possuir as seguintes características:\nI - modelos da espécie automóvel, com capacidade máxima de 7 (sete) passageiros, obrigatoriamente com 4 (quatro) portas;\nII - permanecer com as características originais de fábrica, em conformidade com o Código de Trânsito Brasileiro e legislação pertinente, considerando aspectos de segurança e conforto, conforme avaliação do Órgão Gestor.\n§ 1º A padronização da cor será determinada pelo Órgão Gestor ou por meio de decreto posterior aprovado pelo COMUTRAN.\n§ 1º Os veículos utilizados na prestação do serviço de táxi deverão possuir a cor prata como padrão principal, sendo admitida, de forma regulamentada, a cor branca como segunda opção oficial, mediante aprovação do Órgão Gestor e deliberação do COMUTRAN, observadas as demais exigências legais e regulamentares. (NR Lei nº 9.639, de 17/12/2025)\n§ 2º Veículos esportivos não são permitidos.\n§ 3º Para condutores portadores de deficiência física, veículos adaptados podem ser aceitos, desde que aprovados pelo Órgão Estadual de Trânsito.\n§ 4º A adoção da cor branca como segunda opção para os veículos de táxi deverá observar os padrões de identificação visual estabelecidos em regulamento próprio, podendo ser utilizados adesivos, faixas ou outros elementos padronizados que garantam a adequada identificação dos veículos. (AC Lei nº 9.639, de 17/12/2025)\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29 Sem prejuízo da documentação exigida, os veículos devem estar equipados com os seguintes itens:\nI - taxímetro aferido e lacrado pelo órgão competente;\nII - caixa luminosa com a legenda \"TÁXI\" sobre o teto;\nIII - selo de vistoria, se o veículo tiver mais de 2 (dois) anos de fabricação;\nIV - tabela oficial de tarifas vigente;\nV - autorização de transporte;\nVI - certificado de aferição do taxímetro ou comprovante de troca de memória dos dados.\n§ 1º O Órgão Gestor pode, a qualquer momento, determinar outros equipamentos de uso obrigatório, concedendo prazo para adequação pelos permissionários.\n§ 2º Os itens mencionados nos incisos IV e V devem estar visíveis no interior do veículo para fins de fiscalização ou consulta.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30 Os veículos com mais de 24 (vinte e quatro) meses da emissão da Nota Fiscal de fabricação, na renovação anual, devem passar por vistoria.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31 A identificação do veículo e do condutor deve seguir as diretrizes estabelecidas em ato normativo do Órgão Gestor.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32 Os permissionários podem explorar publicidade de empresas no vidro traseiro do veículo, em material em conformidade com a legislação de trânsito, vedada propaganda político-partidária; de cunho religioso; de cigarros, bebidas alcoólicas e outras substâncias que possam causar dependência física ou psíquica.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33 Para retirar o veículo de operação, o permissionário deve comunicar ao Órgão Gestor a baixa ou substituição.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34 A substituição deve ser realizada nos seguintes prazos:\nI - veículos convencionais: até 31 de Dezembro do ano em que completarem 12 (doze) anos de fabricação;\nII - veículos adaptados para pessoas com deficiência: até 31 de Dezembro do ano em que completarem 15 (quinze) anos de fabricação.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35 Em casos de acidentes que causem pequenas avarias no veículo, sem comprometer a dirigibilidade ou segurança, o permissionário deve informar ao Órgão Gestor as medidas adotadas e o prazo estimado para o reparo, sujeito a multa de 01 (uma) UPFMD.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DO SERVIÇO DE TÁXI ADAPTADO\nArt. 36 O serviço de táxi adaptado é destinado ao transporte especial de passageiros, atendendo às necessidades de deslocamento de pessoas com deficiência física, temporária ou permanente, necessidades especiais ou restrições de mobilidade, como idosos, gestantes e obesos.\nParágrafo único. O serviço na forma do caput não é exclusivo.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37 O serviço de táxi adaptado deve ser prestado por veículos equipados com rampa, fixador de cadeira de rodas, plataforma elevatória ou outra tecnologia regulamentada pelo Poder Executivo. Os veículos devem ser identificados com o símbolo internacional de acesso e ter capacidade para transportar, no mínimo, 2 (dois) acompanhantes, além do motorista.\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "Art. 38 O serviço de táxi adaptado é tarifado da mesma forma que o táxi convencional.\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "Art. 39 A permissão para o serviço de táxi adaptado não pode ser convertida em permissão para o táxi convencional, e vice-versa.\n"
+      },
+      "art-0040": {
+       "label": "Art. 40",
+       "kind": "article",
+       "text": "Art. 40 Os veículos licenciados para o serviço de táxi adaptado podem prestar o serviço de táxi convencional, priorizando o transporte de pessoas com deficiência ou mobilidade reduzida.\n"
+      },
+      "art-0041": {
+       "label": "Art. 41",
+       "kind": "article",
+       "text": "## CAPÍTULO VIII DOS PONTOS DE TÁXI\nArt. 41 Os pontos de táxi serão regulamentados pelo Órgão Gestor, levando em consideração o interesse público, a conveniência técnico-operacional e quaisquer condições especiais de operação, mediante determinação do número de vagas em cada ponto.\n§ 1º As especificações dos pontos de táxi podem ser alteradas sempre que necessário, em consonância com o interesse público e a conveniência técnico-operacional.\n§ 2º No caso de criação, desmembramento ou unificação de pontos de táxi, observar-se-á a distância mínima de 200 (duzentos) metros entre os pontos.\n"
+      },
+      "art-0042": {
+       "label": "Art. 42",
+       "kind": "article",
+       "text": "Art. 42 Os veículos em serviço podem aguardar passageiros somente nos pontos de táxi regulamentados pelo Órgão Gestor e em áreas de estacionamento permitido, seguindo a regulamentação municipal e o Código de Trânsito Brasileiro.\nParágrafo único. Táxis de outros municípios não podem utilizar os pontos de táxi regulamentados pelo Órgão Gestor do Município de Divinópolis.\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "Art. 43 Nos pontos de táxi, os veículos devem respeitar a ordem de chegada para atender aos usuários, exceto em caso de solicitações feitas por telefone ou aplicativo.\nParágrafo único. A pedido explícito do usuário no local da fila de espera, um veículo pode sair sem obedecer à ordem de chegada.\n"
+      },
+      "art-0044": {
+       "label": "Art. 44",
+       "kind": "article",
+       "text": "## CAPÍTULO IX DA UTILIZAÇÃO DE APLICATIVO\nArt. 44 A critério do Permitente, poderá ser autorizado o uso de aplicativo para solicitação de corridas de táxi, exclusivamente por permissionários e condutores de táxi autorizados pelo Poder Executivo.\nParágrafo único. A plataforma mencionada no caput será determinada pelo Órgão Gestor, que pode delegar a responsabilidade de definição ao Sindicato dos Condutores Autônomos ou a outra entidade representativa estabelecida, relativa à classe de permissionários.\n"
+      },
+      "art-0045": {
+       "label": "Art. 45",
+       "kind": "article",
+       "text": "Art. 45 A utilização de aplicativo para prestação de serviços de táxi visa a:\nI - oferecer alternativa adicional de mobilidade de forma segura, moderna e eficiente aos cidadãos;\nII - garantir transparência na prestação de serviços pelos taxistas aos usuários;\nIII - fomentar a competitividade no setor de táxi;\nIV - proporcionar melhores condições de trabalho aos taxistas.\n"
+      },
+      "art-0046": {
+       "label": "Art. 46",
+       "kind": "article",
+       "text": "Art. 46 As tarifas das corridas serão calculadas pelo taxímetro, e os condutores podem conceder descontos aos usuários, desde que devidamente registrados.\n§ 1º Para fins de estimativa do valor da corrida, as tabelas de tarifas prefixadas oficiais, definidas pelo Poder Público, devem ser utilizadas.\n§ 2º O pagamento pode ser efetuado em dinheiro, cartão de débito ou crédito, diretamente ao taxista.\n"
+      },
+      "art-0047": {
+       "label": "Art. 47",
+       "kind": "article",
+       "text": "Art. 47 A adesão de taxistas a aplicativos será opcional.\n"
+      },
+      "art-0048": {
+       "label": "Art. 48",
+       "kind": "article",
+       "text": "## CAPÍTULO X DA REMUNERAÇÃO DOS SERVIÇOS\nArt. 48 Será cobrada dos permissionários a remuneração pelos serviços listados abaixo, vertidas ao Fundo Municipal de Trânsito e Transportes, com valores equivalentes a:\nI - Certificado de Gestão de Operações: 05 (cinco) UPFMD ao ano por veículo;\nII - cadastro de condutor auxiliar: 0,5 (meia) UPFMD, quando a solicitação ocorrer em prazo inferior ao estabelecido no art. 22;\nIII - autorização para placa de aluguel: 0,5 (meia) UPFMD.\n"
+      },
+      "art-0049": {
+       "label": "Art. 49",
+       "kind": "article",
+       "text": "## CAPÍTULO XI DAS TARIFAS\nArt. 49 As tarifas cobradas dos usuários do sistema serão definidas e ajustadas anualmente no mês de Outubro pelo Órgão Gestor, visando garantir remuneração justa para os investimentos e os custos operacionais.\n"
+      },
+      "art-0050": {
+       "label": "Art. 50",
+       "kind": "article",
+       "text": "Art. 50 Não será aplicada tarifa adicional pelos equipamentos de locomoção de portadores de deficiência física ou com necessidades especiais.\n"
+      },
+      "art-0051": {
+       "label": "Art. 51",
+       "kind": "article",
+       "text": "Art. 51 Compete ao Prefeito Municipal ou seu delegatário a aprovação de:\nI - metodologia de cálculo das tarifas;\nII - planilha de coeficientes para atualização tarifária;\nIII - critérios de cobrança dos valores das tarifas.\nParágrafo único. A elaboração, confecção e distribuição das tabelas de tarifas são de competência exclusiva do Órgão Gestor, que pode, a seu critério, atribuir a uma das entidades representativas dos operadores a função de criar e distribuir essas tabelas.\n"
+      },
+      "art-0052": {
+       "label": "Art. 52",
+       "kind": "article",
+       "text": "Art. 52 A utilização da Bandeira 2 fica restrita aos seguintes horários:\nI - segunda a sexta-feira, das 22 h (vinte e duas horas) às 06 h (seis horas);\nII - sábados, das 12 h (doze horas) às 23h59 (vinte e três horas e cinquenta e nove minutos);\nIII - domingos e feriados, da 0 h (zero hora) às 06 h (seis horas) do dia subsequente.\nParágrafo único. Durante o mês de Dezembro é permitido aplicar a Bandeira 2 a qualquer momento.\n"
+      },
+      "art-0053": {
+       "label": "Art. 53",
+       "kind": "article",
+       "text": "Art. 53 Respeitando a legislação de trânsito e a capacidade do veículo, os taxistas são obrigados a transportar a bagagem dos passageiros, sem cobrança adicional.\n"
+      },
+      "art-0054": {
+       "label": "Art. 54",
+       "kind": "article",
+       "text": "## CAPÍTULO XII DA VISTORIA\nArt. 54 Os veículos devem passar por vistoria anual no mês de Agosto, realizada por empresa credenciada, nos termos desta Lei, objetivando-se verificar a segurança, conservação, conforto, higiene, equipamentos e características, conforme normas do CONTRAN e legislação aplicável.\nParágrafo único. A vistoria deve ser realizada durante o período de renovação cadastral, com laudo emitido com data não superior a 30 (trinta) dias, o qual fará parte da documentação apresentada necessária ao processo de renovação.\n"
+      },
+      "art-0055": {
+       "label": "Art. 55",
+       "kind": "article",
+       "text": "## CAPÍTULO XIII DA FISCALIZAÇÃO\nArt. 55 A fiscalização consiste na supervisão constante da operação do serviço, com o objetivo de garantir o cumprimento das disposições da legislação federal, estadual e municipal.\n"
+      },
+      "art-0056": {
+       "label": "Art. 56",
+       "kind": "article",
+       "text": "Art. 56 A fiscalização do serviço de táxi é realizada por Fiscais de Transportes designados pelo Órgão Gestor.\n"
+      },
+      "art-0057": {
+       "label": "Art. 57",
+       "kind": "article",
+       "text": "Art. 57 O Órgão Gestor tem competência para exercer o Poder de Polícia Administrativa, incluindo a apuração de infrações e a aplicação de penalidades, garantindo o direito de defesa.\n"
+      },
+      "art-0058": {
+       "label": "Art. 58",
+       "kind": "article",
+       "text": "## CAPÍTULO XIV DAS CONDUTAS, DEVERES E PROIBIÇÕES E DAS PENALIDADES\n## Seção I Das Condutas, Deveres e Proibições\nArt. 58 Constitui infração a ação ou omissão que resulte no não cumprimento das normas estabelecidas nesta lei e em outras normas e instruções complementares por parte dos permissionários ou condutores auxiliares.\n"
+      },
+      "art-0059": {
+       "label": "Art. 59",
+       "kind": "article",
+       "text": "Art. 59 Dependendo da natureza ou tipificação, as infrações podem ser identificadas pela fiscalização em campo, sistemas próprios e/ou nos registros do Órgão Gestor.\n"
+      },
+      "art-0060": {
+       "label": "Art. 60",
+       "kind": "article",
+       "text": "## Subseção I Dos Deveres dos Condutores\nArt. 60 Além das disposições do Código de Trânsito Brasileiro e legislação pertinente, sob pena de sanção em caso de descumprimento, os condutores, no exercício da prestação do serviço de táxi, devem observar os seguintes deveres:\nI - obedecer às regras de conduta, traje e higiene pessoal, conforme estabelecido na Portaria do Órgão Gestor;\nII - aguardar o usuário apenas nos limites do ponto de táxi ou em áreas de estacionamento permitido, respeitando a regulamentação;\nIII - renovar o atestado médico de sanidade física e mental quando exigido pelo Órgão Gestor, conforme o art. 13, III;\nIV - conduzir o passageiro até seu destino final, sem interrupção voluntária da viagem, exceto em situações de desrespeito ou risco ao condutor ou ao serviço;\nV - tratar passageiros e o público com urbanidade e polidez, evitando o uso de palavras ofensivas;\nVI - acomodar e transportar a bagagem do passageiro com segurança;\nVII - fornecer troco ao passageiro;\nVIII - aproximar o veículo da guia da calçada sempre que possível para embarque e desembarque de passageiros;\nIX- devolver objetos esquecidos no veículo ao Órgão Gestor em até 02 (dois) dias úteis, mediante recibo;\nX - facilitar a realização de atos de fiscalização pelo pessoal credenciado do Órgão Gestor;\nXI - manter comportamento moral e ético;\nXII - prestar atendimento personalizado, de acordo com o interesse do passageiro;\nXIII - abster-se de praticar atos que propaguem preconceito de raça, gênero, religião, partido, esporte ou qualquer outra natureza;\nXIV - manter o porta-malas limpo e com espaço mínimo para bagagem do passageiro;\nXV - assegurar que o interior do veículo esteja livre de odores que afetem o conforto do passageiro.\nParágrafo único. O descumprimento de qualquer dever a que se referem os incisos do caput implica a penalidade de multa no valor de 1,0 (uma) UPFMD.\n"
+      },
+      "art-0061": {
+       "label": "Art. 61",
+       "kind": "article",
+       "text": "## Subseção II Dos Deveres dos Permissionários\nArt. 61 Além das disposições do Código de Trânsito Brasileiro e legislação pertinente, sob pena de sanção em caso de descumprimento, os permissionários da prestação do serviço de táxi devem observar os seguintes deveres:\nI - manter e atualizar cadastros, incluindo os de condutores auxiliares, em até 15 (quinze) dias;\nII - apresentar ou renovar documentos conforme exigido nesta Lei;\nIII - comunicar sinistros de trânsito envolvendo o veículo em até 05 (cinco) dias úteis a partir da ocorrência;\nIV - portar os documentos exigidos conforme art. 29, incisos IV, V e VI;\nV - facilitar estudos e fiscalizações realizados pelo pessoal credenciado do Órgão Gestor;\nVI - equipar os veículos com os equipamentos especificados no art. 29, incisos I, II e III;\nVII - renovar cadastros e submeter veículos a vistorias, conforme determinado pelo Órgão Gestor, nos prazos estabelecidos, exceto por justificativa formal acatada.\nParágrafo único. O descumprimento dos deveres descritos nos incisos do caput acarreta multa na seguinte forma:\nI - nos casos dos incisos I, II, III e IV: multa no valor de 1,0 (uma) UPFMD;\nII - no caso do inciso V: multa no valor de 2,0 (duas) UPFMD;\nIII - nos casos dos incisos VI e VII: multa no valor de 4,0 (quatro) UPFMD, além da apreensão da autorização de tráfego pelo Permitente e suspensão da prestação do serviço.\n"
+      },
+      "art-0062": {
+       "label": "Art. 62",
+       "kind": "article",
+       "text": "## Subseção III Das Proibições\nArt. 62 Sem prejuízo do disposto no Código de Trânsito Brasileiro e legislação pertinente, os permissionários e condutores são proibidos de:\nI - colocar inscrições, legendas ou publicidade nas partes internas e externas do veículo sem prévia autorização do Órgão Gestor, exceto o previsto no art. 32;\nII - prestar serviço em condições precárias de higiene e conservação;\nIII - alterar as características do veículo determinadas na regulamentação municipal;\nIV - trocar veículos sem prévia autorização do Órgão Gestor;\nV - permitir que condutores não autorizados dirijam o veículo em serviço;\nVI - circular com veículo com vida útil vencida, exceto em casos previstos nesta Lei;\nVII - prestar serviço com veículo em condições inadequadas de funcionamento e segurança;\nVIII - recusar atendimento a passageiros, incluindo pessoas com deficiência ou necessidades especiais;\nIX - recusar passageiros, exceto em casos de embriaguez, uso de substâncias entorpecentes ou que ofereçam riscos ao veículo ou ao motorista;\nX - dirigir em situações que coloquem a segurança de passageiros ou terceiros em risco;\nXI - cobrar tarifa superior à fixada na tabela;\nXII - seguir itinerário mais longo ou desnecessário, exceto com autorização do passageiro ou por interrupções no trânsito;\nXIII - prestar serviço sem utilizar o taxímetro, exceto em situações em que o deslocamento do táxi seja maior que a corrida com passageiro;\nXIV - utilizar a Bandeira 2 de maneira indevida.\nParágrafo único: O descumprimento dos deveres descritos nos incisos do caput acarreta multa na seguinte forma:\nI - nos casos dos incisos I e II: advertência e multa no valor de 1,0 (uma) UPFMD, além da apreensão da autorização de transporte;\nII - no caso do inciso III: multa no valor de 2,0 (duas) UPFMD e apreensão da autorização de tráfego;\nIII - nos casos dos incisos IV, V, VI e VII: multa no valor de 4,0 (quatro) UPFMD e apreensão da autorização de tráfego;\nIV - nos casos dos incisos VIII, IX, X, XI, XII, XIII e XIV: multa no valor de 4,0 (quatro) UPFMD, apreensão da autorização de tráfego e suspensão da prestação do serviço.\n"
+      },
+      "art-0063": {
+       "label": "Art. 63",
+       "kind": "article",
+       "text": "## Seção II Das Penalidades\nArt. 63 Ao constatar a infração, o Fiscal de Transportes lavrará a autuação, entregando a Notificação de Autuação de Infração de Transportes no momento da lavratura, salvo impossibilidade, hipótese em que a notificação será enviada via sistema ou meio digital.\n§ 1º O Órgão Gestor terá o prazo de 30 (trinta) dias para expedir a notificação ao infrator, sob pena de arquivamento do Auto de Infração.\n§ 2º Na hipótese de entrega da notificação pessoalmente pelo fiscal ao permissionário ou motorista auxiliar, eventual recusa em assinar ou receber o documento será assim consignada e não afetará os prazos para apresentação de recurso, nem impedirá a aplicação da penalidade.\n§ 3º Havendo necessidade, a notificação será publicada no Diário Oficial do Município, contendo o número da infração, a identificação do veículo, o código da infração cometida e o prazo para defesa ou recurso.\n"
+      },
+      "art-0064": {
+       "label": "Art. 64",
+       "kind": "article",
+       "text": "Art. 64 O auto de infração deverá conter:\nI - nome do permissionário autuado;\nII - dispositivo infringido;\nIII - data da autuação;\nIV - matrícula do fiscal;\nV - local, dia e horário da infração;\nVI - valor da multa.\nParágrafo único. Se houver abordagem, os dados do condutor devem ser registrados no auto de infração.\n"
+      },
+      "art-0065": {
+       "label": "Art. 65",
+       "kind": "article",
+       "text": "Art. 65 O permissionário é responsável pelo pagamento das multas aplicadas, inclusive, aquelas decorrentes das infrações cometidas por condutor auxiliar.\n"
+      },
+      "art-0066": {
+       "label": "Art. 66",
+       "kind": "article",
+       "text": "Art. 66 O valor das multas será calculado com base na UPFMD vigente à época do lançamento.\n§ 1º Em caso de reincidência de uma mesma infração no período de 01 (um) ano antes da última infração, o valor da multa será duplicado.\n§ 2º As multas são cumulativas, quando várias infrações forem cometidas simultaneamente.\n"
+      },
+      "art-0067": {
+       "label": "Art. 67",
+       "kind": "article",
+       "text": "## CAPÍTULO XV DOS RECURSOS\nArt. 67 A contar da notificação de autuação de infração, facultar-se-á ao interessado, permissionário ou condutor auxiliar apresentar defesa perante o Órgão Gestor, no prazo de até 30 (trinta) dias, mediante protocolo.\nParágrafo único. A defesa deverá ser apreciada em até 30 (trinta) dias, notificando-se o interessado quanto à respectiva decisão e eventual penalidade.\n"
+      },
+      "art-0068": {
+       "label": "Art. 68",
+       "kind": "article",
+       "text": "Art. 68 Caberá recurso à CADARIT contra a penalidade imposta pelo Órgão Gestor, mediante protocolo no prazo de até 30 (trinta) dias a partir da data da notificação válida.\nParágrafo único. Os recursos terão efeito suspensivo durante a análise do processo.\n"
+      },
+      "art-0069": {
+       "label": "Art. 69",
+       "kind": "article",
+       "text": "Art. 69 Para fins desta lei, na contagem de prazos observar-se-á o seguinte:\nI - os prazos serão contados excluindo o dia do começo e incluindo o dia do vencimento;\nII - os dias do começo e do vencimento do prazo serão protraídos para o primeiro dia útil seguinte, se coincidirem com dia sem expediente municipal.\n"
+      },
+      "art-0070": {
+       "label": "Art. 70",
+       "kind": "article",
+       "text": "## CAPÍTULO XV DA CASSAÇÃO\nArt. 70 A cassação do registro do condutor auxiliar e/ou da permissão ocorrerá se:\nI - exercer a atividade em estado de embriaguez ou sob efeito de substâncias entorpecentes ou alucinógenas;\nII - exercer a atividade proibida, conforme o art. 18;\nIII - prestar serviço estando suspenso;\nIV - expuser ou usar indevidamente arma de qualquer tipo durante o serviço;\nV - deixar exclusivamente o condutor auxiliar a prestação do serviço, no caso do permissionário, exceto em situações de impossibilidade do permissionário ou por decisão judicial.\nParágrafo único. Se o infrator não cumprir as determinações do Órgão Gestor para a cassação da permissão, o veículo será apreendido.\n"
+      },
+      "art-0071": {
+       "label": "Art. 71",
+       "kind": "article",
+       "text": "Art. 71 Para obter nova permissão, quando a cassação não for relacionada a infrações penais, o permissionário deve aguardar o período de 24 (vinte e quatro) meses.\n"
+      },
+      "art-0072": {
+       "label": "Art. 72",
+       "kind": "article",
+       "text": "Art. 72 A cassação das permissões e/ou registros de condutor será sempre precedida de processo administrativo correspondente.\n"
+      },
+      "art-0073": {
+       "label": "Art. 73",
+       "kind": "article",
+       "text": "## CAPÍTULO XVI DAS DISPOSIÇÕES FINAIS\nArt. 73 A existência de pendências junto ao Órgão Gestor impedirá a tramitação de quaisquer requerimentos.\n"
+      },
+      "art-0074": {
+       "label": "Art. 74",
+       "kind": "article",
+       "text": "Art. 74 Os casos omissos serão resolvidos pela autoridade máxima do Órgão Gestor, ouvido o COMUTRAN, mediante reunião com registo em ata própria.\n"
+      },
+      "art-0075": {
+       "label": "Art. 75",
+       "kind": "article",
+       "text": "Art. 75 Não é permitida a transferência da outorga do serviço de táxi a terceiro ou a sucessor do permissionário.\n"
+      },
+      "art-0076": {
+       "label": "Art. 76",
+       "kind": "article",
+       "text": "Art. 76 Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0077": {
+       "label": "Art. 77",
+       "kind": "article",
+       "text": "Art. 77 Fica revogada a Lei nº 3.955, de 1º de março de 1996.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.464, de 15 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09463",
+   "short": "Lei 9463/2024",
+   "title": "Lei nº 9.463, de 15 de outubro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20425",
+   "first_law": "lei-2024-09463",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-18",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20425/lei_no_9463.2024_-_altera_lei_8519.pdf",
+     "sha256": "f70bba2901c8dded066bc59728975324eff345c2718f440516024274c3c9a701",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.463, DE 15 DE OUTUBRO DE 2024.\nAltera o art. 2º, o art. 6º e o parágrafo único do art. 6º da Lei nº 8.519 de 2018, que prevê a apreensão de animais de grande porte soltos nas vias públicas, logradouros, espaços públicos ou terrenos baldios da zona urbana do Município de Divinópolis.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 2º da Lei nº 8.519 de 2018, passa a vigorar com a seguinte redação:\n\"Art. 2º A apreensão será feita por órgão próprio da Prefeitura de Divinópolis, ficando sob sua guarda e responsabilidade pelo prazo de 15 (quinze) dias, podendo-se nomear a quem se manifestar, como depositário fiel, até que se resolva a situação do animal apreendido, podendo o mesmo ser doado a esse mesmo depositário.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O art. 6º da Lei nº 8.519 de 2018, passa a vigorar com a seguinte redação:\n\"Art. 6º O prazo máximo de guarda do animal apreendido pela Prefeitura será de 07 (sete) dias, após o qual ficará sujeito a leilão, individual ou em lote, conforme dispuser edital específico e/ou destinação do animal para doação.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O parágrafo único do art. 6º da Lei 8.519 de 2018, passa a vigorar com a seguinte redação:\n\"Art. 6º (…)\nParágrafo único. Fica a administração autorizada a dar a destinação que julgar mais adequada ao respectivo animal, podendo-se fazer a doação do animal a pessoa idônea interessada, que tenha condição para mantê-lo e que não tenha sido indiciada ou processada por maus-tratos, ou para ONG ou associação devidamente cadastradas, desde que não importe em sua submissão a maus-tratos, condições degradantes ou sacrifício, ressalvadas neste último caso, as hipóteses de inafastável recomendação de médico veterinário, feita com base nas normas e regulamentos próprios para cada circunstância, ou no caso de animal de corte, quando a doação poderá ser realizada em favor de entidade filantrópica devidamente credenciada.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 15 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.463, de 15 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09462",
+   "short": "Lei 9462/2024",
+   "title": "Lei nº 9.462, de 15 de outubro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20424",
+   "first_law": "lei-2024-09462",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-18",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20424/lei_no_9462.2024_-_permuta_imoveis_-_abertura_av_rio_grande_do_sul.pdf",
+     "sha256": "7e4adc6e53c1ea0fe1fe60c8598ae066f7eb1e92c791735cb94cb549b48536d1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.462, DE 15 DE OUTUBRO DE 2024.\nAutoriza o Poder Executivo a permutar imóvel do patrimônio do Município de Divinópolis com área de terreno de propriedade particular.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a permutar imóvel pertencente ao patrimônio do Município de Divinópolis por área de terreno de propriedade particular, sob natureza indenizatória em virtude de ato expropriatório de área particular destinada à abertura de vias públicas, no perímetro urbano deste município.\n§ 1º O imóvel de propriedade do Município de Divinópolis objeto da permuta a que trata o caput corresponde ao lote nº 123, quadra 74, zona 015, com área de 480,00 m² (quatrocentos e oitenta metros quadrados), situado na Rua Olinda, Bairro Bom Pastor, nesta cidade, matrícula nº 134.570, livro 02, do Cartório de Registro de Imóveis local, avaliado em R$ 508.000,00 (quinhentos e oito reais), conforme laudo emitido pela Comissão Municipal de Avaliação Imobiliária.\n§ 2º O imóvel de propriedade particular objeto da permuta consiste no lote nº 033, quadra 005, zona 06, com área de 655,00m² (seiscentos e cinquenta e cinco metros quadrados) situado no cruzamento das ruas Rio Grande do Sul e Fortuna, Bairro Bom Pastor, nesta cidade, matrícula 1044 do livro 02 do Cartório de Registro de Imóveis local, avaliado em R$ 530.000,00 (quinhentos e trinta mil) conforme laudo emitido pela Comissão Municipal de Avaliação Imobiliária; pertencente a Antônio Marcos de Santos e sua esposa Maria de Lourdes Camargos.\n§ 3º A permuta a que trata o caput tem por finalidade a regularização jurídica pertinente às obras para abertura da Rua Fortuna e da Av. Rio Grande do Sul, no Bairro São Sebastião, nesta, ratificando-se a situação de fato consolidada no local e em conformidade com Termo de Compromisso de Permuta de Imóvel firmado entre o Município e particulares, titulares da propriedade do referido lote, para fins de promover a justa indenização devida pela desapropriação já consumada.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Não haverá torna entre as partes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas pertinentes à escrituração ocorrerão à conta do Município permutante, nos termos do item 3.2 do instrumento mencionado no § 3º do art. 1º, e não haverá a incidência de ITBI, em razão do interesse público e social no qual se funda a permuta.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 15 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.462, de 15 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-00241",
+   "short": "LC 241/2024",
+   "title": "Lei Complementar nº 241, de 15 de outubro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20423",
+   "first_law": "lc-2024-00241",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-18",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20423/lei_complementar_no_241_-_2024.pdf",
+     "sha256": "23382c33967a8a400b2884821f8a5e17e4618f0e6f37b84355f3595a452c78e6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 241, DE 15 OUTUBRO DE 2024.\nAltera a Lei Complementar nº 126, de 26 de dezembro de 2006, que \"reestrutura a Previdência Municipal dos Servidores do Município de Divinópolis - DIVIPREV e dá outras providências\".\nO Povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome, sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 106 da Lei Complementar nº 126/2006 passa a vigorar com a seguinte redação:\n\"Art. 106. A taxa de administração deverá observar os seguintes parâmetros:\nI - financiamento na forma prevista na legislação do RPPS;\nII - a vinculação dos recursos para pagamento das despesas correntes e de capital necessárias à organização, à administração e ao funcionamento do RPPS, observando-se que:\na) deverão ser administrados em contas bancárias e contábeis distintas das destinadas aos benefícios, formando reserva financeira administrativa para as finalidades previstas neste artigo;\nb) mantém-se a vinculação das sobras mensais de custeio administrativo e dos rendimentos por elas auferidas, exceto se aprovada, pelo conselho deliberativo, na totalidade ou em parte, a sua reversão para pagamento dos benefícios do RPPS, vedada sua devolução ao ente federativo ou aos segurados do RPPS;\nc) os valores arrecadados mensalmente com a taxa de administração, ainda que superiores aos limites anuais previstos no inciso II quando o seu financiamento se der por meio de alíquota incluída no plano de custeio definido na avaliação atuarial do RPPS, serão incorporados à reserva administrativa e poderão ser utilizados, inclusive com as sobras de custeio administrativo e os rendimentos auferidos, para as finalidades previstas neste artigo;\nd) poderão ser utilizadas para aquisição, construção, reforma ou melhorias de imóveis destinados a uso próprio da unidade gestora nas atividades de administração, gerenciamento e operacionalização do RPPS, bem como para reforma ou melhoria de bens destinados a investimentos, desde que seja garantido o retorno dos valores empregados, mediante verificação por meio de análise de viabilidade econômico-financeira.\nIII - limitação de gastos previstos em lei do ente federativo de 3% (três por cento) sobre o somatório da base de cálculo das contribuições dos servidores ativos vinculados ao regime próprio de previdência, apurados com base no exercício financeiro anterior, desde que devidamente financiados na forma dos incisos I e II;\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Lei Complementar nº 126/2006 passa a vigorar acrescida do art. 106-A, com a seguinte redação:\n\"Art. 106-A. Os recursos da taxa de administração utilizados em desconformidade com o previsto neste artigo deverão ser objeto de recomposição ao RPPS, sem prejuízo de adoção de medida para ressarcimento por parte dos responsáveis pela utilização indevida dos recursos previdenciários.\n§ 1º As despesas originadas pelas aplicações dos recursos do RPPS em ativos financeiros, inclusive as decorrentes dos tributos incidentes sobre os seus rendimentos, deverão ser suportadas pelas receitas geradas pelas respectivas aplicações, assegurada a transparência de sua rentabilidade líquida.\n§ 2º Em caso de insuficiência de recurso da taxa de administração, inclusive para pagamento de tributos ou de insumos materiais e tecnológicos indispensáveis para gestão do regime, deverão ser aportados recursos pelo ente federativo, desde que assegurada transparência ao custeio administrativo do RPPS.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficam revogados os §§ 1º ao 9º do art. 106 da Lei Complementar nº 126/2006.\nDivinópolis, 15 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 241, de 15 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09461",
+   "short": "Lei 9461/2024",
+   "title": "Lei nº 9.461, de 14 de outubro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20415",
+   "first_law": "lei-2024-09461",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-16",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20415/lei9461.pdf",
+     "sha256": "109a1f701a80a6cc76c4d52dd69722111a8696e9c8ee58cf92e4d57c7622c5fc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.461, DE 14 DE OUTUBRO DE 2024 Dispõe sobre a prática de cinoterapia, modalidade de terapia assistida por cães, no Município de Divinópolis.\nO Presidente em exercício da Câmara Municipal de Divinópolis, Vereador Israel da Farmácia, nos termos do § 7º do art. 51 da Lei Orgânica Municipal, promulga a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta lei dispõe sobre a prática de cinoterapia, modalidade de terapia assistida por cães, no município de Divinópolis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A cinoterapia consiste no tratamento de doenças ou de sofrimento psíquico com a assistência ou participação de cães adequadamente selecionados, treinados e certificados.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A seleção, o treinamento e a certificação de cães a serem utilizados na atividade de cinoterapia devem ser realizados por equipe multidisciplinar composta por médico veterinário, que atestará as condições de saúde do animal, por cinotécnico com comprovada formação específica na área, responsável pelo treinamento e pela seleção comportamental dos animais, além de outros profissionais que possuam habilitação adequada e compatível com o perfil do paciente a ser tratado, conforme regulamento.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os cães a serem utilizados na atividade de cinoterapia devem possuir aptidão para o trabalho de facilitação terapêutica, apresentando características adequadas, como serem domesticados, de índole pacífica e temperamento equilibrado, além de estarem em perfeito estado de saúde, conforme o regulamento.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os cães utilizados na atividade de cinoterapia devem receber tratamento adequado, de modo a não sofrerem maus-tratos, nem serem submetidos a condições de trabalho ou moradia prejudiciais ou inadequadas, devendo ser examinados, conforme a periodicidade definida pelo regulamento, por médico veterinário devidamente registrado no conselho de classe, que registrará os atendimentos em uma carteira eletrônica de saúde.\nParágrafo único. O médico veterinário que detectar sinais sugestivos de maus-tratos ou de condições que inviabilizem a participação do animal em sessões de cinoterapia deverá comunicar o fato ao órgão sanitário local e registrar seus achados na carteira eletrônica de saúde.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Fica assegurado ao cão facilitador de cinoterapia, qualquer que seja o seu porte, desde que preenchidos todos os requisitos desta lei e do regulamento, o livre acesso e trânsito em estabelecimentos públicos ou privados de todo gênero, desde que cumpridos os seguintes requisitos:\nI - estar no desempenho de suas funções terapêuticas;\nII - encontrar-se devidamente identificado por lenço ou colete onde conste o seu status de cão facilitador terapêutico;\nIII - permanecer na companhia do terapeuta e de um auxiliar, que deverá portar uma cópia do documento de recomendação do cão.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Fica facultado ao município celebrar convênios com entidades, obter patrocínios, manter parcerias com associações, hospitais veterinários, organizações não governamentais e estabelecimentos congêneres, visando dar cumprimento ao disposto nesta lei.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Executivo Municipal regulamentará esta lei no que couber, incluindo a criação de mecanismos de divulgação do projeto e o cadastramento de seus usuários que será disponibilizado no site oficial do município.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 14 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.461, de 14 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09460",
+   "short": "Lei 9460/2024",
+   "title": "Lei nº 9.460, de 10 de outubro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20411",
+   "first_law": "lei-2024-09460",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-14",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20411/lei_no_9460.2024_-_politica_de_prevencao_de_desastres_climaticos_e_altera_lei_4256.pdf",
+     "sha256": "dcf1f89d75ca47fef190afd45d59e4d36f874d098fe73b5cd57954f557c6d148",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.460, DE 10 DE OUTUBRO DE 2024.\nDispõe sobre a Política Municipal de Prevenção de Desastres Climáticos e Naturais e altera a Lei nº 4.256 de 1997, que institui o fundo para reparação de danos ao meio ambiente e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída no âmbito do município de Divinópolis a Política Municipal de Prevenção de Desastres Climáticos e Naturais, cujo objeto fundamental consistirá no levantamento de dados e informações, planejamento antecedente e execução de ações próprias à prevenção de desastres climáticos e naturais, de forma associada à permanente defesa do meio ambiente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Constituem finalidades da Política Municipal de Prevenção de Desastres Climáticos e Naturais:\nI - promover a conservação, preservação e recuperação dos recursos naturais do município;\nII - financiar programas, projetos e ações que visem à proteção ambiental e à prevenção de desastres climáticos e naturais;\nIII - incentivar a educação ambiental e a conscientização pública sobre a importância da preservação do meio ambiente;\nIV - apoiar ações de fiscalização ambiental e combate a infrações contra o meio ambiente;\nV - fortalecer a capacidade de resposta a desastres naturais, através de medidas de prevenção, mitigação e preparação;\nVI - estimular a participação da comunidade em ações ambientais e de prevenção de desastres.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Fundo para Reparação de Danos ao Meio Ambiente, instituído na forma da Lei nº 4.256 de 1997, passa a ser nominado Fundo Municipal de Meio Ambiente e Prevenção de Desastres Climáticos e Naturais, tem por objetivo criar condições financeiras e de gerência ao desenvolvimento das ações de meio ambiente, bem como prevenir e mitigar os impactos de desastres naturais no Município de Divinópolis.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O art. 1º da Lei nº 4.256 de 1997 passa a vigorar acrescido dos §§ 1º e 2º, com a seguinte redação:\n\"Art. 1º (…)\n§ 1º Dentre outras, as ações e programas a serem instituídos pelo Fundo Municipal de Meio Ambiente e Prevenção de Desastres Climáticos e Naturais incluem:\nI - programas de reflorestamento e recuperação de áreas degradadas;\nII - projetos de gestão sustentável dos recursos hídricos;\nIII - ações de limpeza e despoluição de rios, córregos, lagos e nascentes;\nIV - programas de reciclagem;\nV - projetos de urbanização sustentável e criação de áreas verdes urbanas, com respectiva manutenção;\nVI - ações de monitoramento e combate à poluição do ar, solo e água;\nVII - medidas de prevenção e preparação para desastres naturais, como sistemas de contenção, alerta e planos de evacuação;\nVIII - apoio a pesquisas e estudos sobre mudanças climáticas e seus impactos no município;\nIX - formação e capacitação de equipes de resposta a emergências ambientais e desastres naturais.\n§ 2º Poderão ser realizadas com os recursos do Fundo Municipal de Meio Ambiente e Prevenção de Desastres Climáticos e Naturais as seguintes despesas:\nI - custos de implementação e manutenção dos programas e ações previstos no § 1º;\nII - aquisição de materiais e equipamentos necessários à execução dos projetos e ações ambientais;\nIII - contratação de serviços técnicos e consultorias especializadas para a elaboração e implementação de projetos ambientais, de manutenção e/ou prevenção de desastres climáticos e naturais;\nIV - realização de eventos, campanhas e atividades educativas relacionadas à proteção ambiental e prevenção de desastres;\nV - financiamento de pesquisas e estudos ambientais;\nVI - despesas com treinamento e capacitação de pessoal envolvido em ações ambientais e de prevenção de desastres;\nVII - outras despesas diretamente relacionadas aos objetivos do Fundo, desde que devidamente justificadas e aprovadas pelo Conselho Gestor.\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O art. 2º da Lei nº 4.256 de 1997 passa a vigorar com a seguinte redação:\n\"Art. 2º O Fundo Municipal de Meio Ambiente e Prevenção de Desastres Climáticos e Naturais será gerido por um Conselho Gestor, nomeado pelo Chefe do Executivo Municipal e presidido pelo Secretário Municipal de Planejamento e Fiscalização Urbana e Meio Ambiente, competindo-lhe em especial:\nI - definir as diretrizes e prioridades de aplicação dos recursos do Fundo;\nII - aprovar os projetos e ações a serem financiados com os recursos do Fundo, em consonância com a lei orçamentária anual;\nIII - fiscalizar a aplicação dos recursos e avaliar os resultados dos projetos e ações implementados;\nIV - elaborar e aprovar o regulamento interno do Fundo.\n§ 1º O Conselho Gestor a que se refere o caput será composto na seguinte forma:\nI - Secretário(a) Municipal de Planejamento e Fiscalização Urbana e Meio Ambiente;\nII - Secretário(a) Municipal de Fiscalização de Obras Públicas e Planejamento;\nIII - Secretário(a) Municipal de Operações e Serviços Urbanos;\nIV - Secretário(a) Municipal de Fazenda;\nV - Coordenador de Defesa Civil.\n§ 2º Os membros do Conselho Gestor a que se refere o caput não receberão qualquer remuneração pelo exercício de suas funções, sendo considerado para todos os efeitos serviço de relevante interesse público.\"\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O caput do art. 5º da Lei nº 4.256 de 1997 passa a vigorar com a seguinte redação:\n\"Art. 5º Ao Secretário Municipal de Planejamento e Fiscalização Urbana e Meio Ambiente compete:\"\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta lei entra em vigor na data de sua publicação.\nDivinópolis, 10 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.460, de 10 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09459",
+   "short": "Lei 9459/2024",
+   "title": "Lei nº 9.459, de 10 de outubro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20410",
+   "first_law": "lei-2024-09459",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-14",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20410/lei_no_9459.2024_-_altera_l_6.173_1.pdf",
+     "sha256": "67e19f6a41ea032bba3a92cb7dc83649553e3853cf6631819ba80b9681a6c5d4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.459, DE 10 DE OUTUBRO DE 2024.\nAltera a Lei nº 6.173, de 17 de maio de 2005, que institui na Secretaria Municipal de Esportes, Lazer e Turismo, o Fundo Municipal de Esportes, Lazer e Turismo, e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Onde se lê \"Secretaria Municipal de Esportes, Lazer e Turismo\" leia-se \"Secretaria Municipal de Esporte e Juventude - SEMEJ\";\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O inciso VI do art. 2º da Lei nº 6.173 de 2005, passa a vigorar com a seguinte redação:\n\"Art. 2º (...)\nVI - os recursos de origem orçamentária da União, dos Estados e do Município, destinados a programas esportivos.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nDivinópolis, 10 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.459, de 10 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09458",
+   "short": "Lei 9458/2024",
+   "title": "Lei nº 9.458, de 10 de outubro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20409",
+   "first_law": "lei-2024-09458",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-14",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20409/lei_no_9458.2024_-_altera_l_8639.pdf",
+     "sha256": "aee8752fb7da76a3eac34135f3524554bea8bd1b6e9a54928a5bb55537fb3c5c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.458, DE 10 DE OUTUBRO DE 2024.\nAltera a Lei nº 8.639 de 2019, que institui no município de Divinópolis o Serviço de Acolhimento em Família Acolhedora, que visa propiciar o acolhimento familiar de crianças e adolescentes afastados do convívio familiar por decisão judicial.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O caput e o inciso VIII do art. 3º da Lei nº 8.639 de 2019, passam a vigorar com a seguinte redação:\n\"Art. 3º A gestão do Serviço de Acolhimento em Família Acolhedora fica vinculada à Secretaria Municipal de Assistência Social e sua execução será por meio de termo de parceria com organizações do terceiro setor, voltadas à assistência social, devidamente capacitadas, tendo como principais parceiros:\n...\nVIII - Diretoria de Habitação - SEMAS.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O caput e o § 2º do art. 14 da Lei nº 8.639 de 2019, passam a vigorar com a seguinte redação:\n\"Art. 14. Fica o Executivo Municipal autorizado a conceder às Famílias Acolhedoras, através do membro designado no Termo de Guarda e Responsabilidade, uma bolsa auxílio mensal no valor de um salário mínimo, do valor vigente, para cada criança ou adolescente acolhido, durante o período que perdurar o acolhimento, nos termos do regulamento.\n...\n§ 2° Em caso de acolhimento, pela mesma família, de grupo de irmãos ou adolescente com filho a partir do segundo, será acrescentado o pagamento de meio salário mínimo por criança ou adolescente.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O caput do art. 20 da Lei nº 8.639 de 2019, passa a vigorar com a seguinte redação:\n\"Art. 20. Fica o Município de Divinópolis autorizado a celebrar termos de parceria com entidades de direito público ou privado, a fim de desenvolver atividades complementares relativas ao Serviço de Acolhimento em Família Acolhedora e/ou subsidiar os custos do Serviço de Acolhimento em Família Acolhedora, bem como para a formação continuada das Equipes Técnicas do \"Serviço de Acolhimento em Família Acolhedora\".\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entra em vigor na data de sua publicação.\nDivinópolis, 10 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.458, de 10 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09457",
+   "short": "Lei 9457/2024",
+   "title": "Lei nº 9.457, de 10 de outubro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20408",
+   "first_law": "lei-2024-09457",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-14",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20408/lei_no_9457.2024_-_altera_l_8781.pdf",
+     "sha256": "3be80bca9f092d300b39c540204257b0968e696ef222c13a46748389c9c4f711",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.457, DE 10 DE OUTUBRO DE 2024.\nAltera a Lei n° 8.781, de 09 de dezembro de 2020, que dispõe sobre as normas para a execução e aprovação de condomínio horizontal fechado industrial, comercial ou de prestação de serviços, não poluente.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A ementa da Lei nº 8.781 de 2020, passa a vigorar com a seguinte redação:\n\"Dispõe sobre as normas para a execução e aprovação de condomínio horizontal fechado industrial, comercial ou de prestação de serviços\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O caput e o § 1º do art. 1º da Lei nº 8.781 de 2020, passam a vigorar com a seguinte redação:\n\"Art. 1º Esta lei estabelece normas para a execução e aprovação de projeto de condomínio horizontal fechado de uso industrial, comercial ou de prestação de serviços, observadas as demais disposições legais pertinentes.\n§ 1º Considera-se para fins desta lei, condomínio horizontal fechado industrial, comercial ou de prestação de serviços, a área ou gleba destinada à implantação de conjunto de edificações, associadas em uma ou mais propriedades individualizadas, caracterizando-se os espaços comuns como bens do condomínio.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O art. 5º da Lei nº 8.781 de 2020 passa a vigorar com a seguinte redação:\n\"Art. 5º O condomínio de que trata esta lei deverá ser dotado de fechamento adequado e regular na totalidade de seu perímetro, com muro, gradil fixo, tela ou outro tipo de material capaz de garantir a integridade e proteção de todos.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O parágrafo único do art. 6º da Lei nº 8.781 de 2020 passa a vigorar com a seguinte redação:\n\"Art. 6º (…)\nParágrafo único. A largura mínima das vias de circulação interna será de 12,00m (doze metros), com calçadas laterais mínimas de 1,5 m (um metro e meio), para cada lado; e largura mínima de 8,00 m (oito metros) para vias de pedestres.\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O art. 7º da Lei nº 8.781 de 2020 passa a vigorar com a seguinte redação:\n\"Art. 7º O sistema viário interno do condomínio horizontal fechado industrial, comercial ou de prestação de serviços, deverá articular-se com o sistema viário público existente ou projetado em até dois pontos ou locais, atendidas as condicionantes determinadas pela autoridade de trânsito competente.\"\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O art. 8º da Lei nº 8.781 de 2020 passa a vigorar com a seguinte redação:\n\"Art. 8º A área das unidades territoriais privativas será de no mínimo 500 m² (quinhentos metros quadrados), sendo a testada mínima de 15,00 m (quinze metros) para as vias de circulação interna, não se permitindo o sub-fracionamento das mesmas.\"\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O caput e § 1º do art. 9º da Lei nº 8.781 de 2020 passam a vigorar com a seguinte redação:\n\"Art. 9º Será obrigatória a execução por parte do proprietário da gleba destinada ao condomínio horizontal fechado industrial, comercial ou de prestação de serviços, as seguintes obras e equipamentos urbanos:\n§ 1º As obras previstas neste artigo deverão ser executadas e concluídas no prazo máximo de 03 (três) anos, contados a partir da data de aprovação do condomínio, devendo cada etapa ser executada dentro do respectivo prazo previsto no cronograma físico/financeiro que for aprovado pela administração municipal, sendo possível a prorrogação mediante requerimento fundamentado e prévia autorização expressa da autoridade municipal competente.\"\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O art. 10 da Lei nº 8.781 de 2020 passa a vigorar com a seguinte redação:\n\"Art. 10. No ato da aprovação do projeto, o condomínio horizontal fechado industrial, comercial ou de prestação de serviços, terá a área das respectivas unidades territoriais privativas e comuns definidas como ZI (Zona Industrial) ou ZUM (Zona de Uso Múltiplo), conforme as atividades a serem implementadas e de acordo com a Lei de Uso e Ocupação do Solo do Município vigente ou Plano Diretor.\"\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O caput do art. 11 da Lei nº 8.781 de 2020 passa a vigorar com a seguinte redação:\n\"Art. 11. Após a aprovação e constituição jurídica do condomínio horizontal fechado industrial, comercial ou de prestação de serviços, o mesmo tornar-se-á indissolúvel, ficando sob a sua exclusiva responsabilidade, com relação as suas áreas internas, os seguintes serviços:\"\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 O art. 12 da Lei nº 8.781 de 2020 passa a vigorar com a seguinte redação:\n\"Art. 12. Para aprovação do condomínio horizontal fechado industrial, comercial ou de prestação de serviços, serão observadas, no que couber, as normas legais aplicáveis à aprovação de projeto de parcelamento de solo.\"\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 O art. 13 da Lei nº 8.781 de 2020 passa a vigorar com a seguinte redação:\n\"Art. 13. O condomínio horizontal fechado industrial, comercial ou de prestação de serviços, constituído por unidades territoriais privativas, áreas de uso comum, equipamento urbano, área institucional, área verde e de preservação permanente, será sempre aprovado pela Prefeitura, simultaneamente com o licenciamento ambiental.\"\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 Esta lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 Fica revogado o art. 3º da Lei nº 8.781, de 09 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.457, de 10 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09456",
+   "short": "Lei 9456/2024",
+   "title": "Lei nº 9.456, de 10 de outubro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20407",
+   "first_law": "lei-2024-09456",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-14",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20407/lei_no_9456.2024_-_permuta_de_imoveis__-_para_prosseguimento_da_rua_omar_ferreira.pdf",
+     "sha256": "d1d9dc3e87cfede8408289f46b091a922a97ae6141606d3364d4c79f71d40976",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.456, DE 10 DE OUTUBRO DE 2024.\nAutoriza o Poder Executivo a permutar imóvel do patrimônio do Município de Divinópolis com área de terreno de propriedade particular.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a permutar imóvel pertencente ao patrimônio do Município de Divinópolis por área de terreno de propriedade particular, sob natureza indenizatória. Parágrafo único. A permuta a que se refere o caput tem por finalidade a regularização fundiária da área particular declarada de utilidade pública, para fins de prosseguimento da Rua Omar Ferreira de Souza, perímetro urbano deste município, ratificando-se situação de fato consolidada no local e em conformidade com acordo homologado na ação judicial sob tombo 502315517.2023.8.13.0223.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os imóveis objeto de permuta são os seguintes:\nI - de propriedade do Município de Divinópolis: lote 150, quadra 171, zona 024, com área de 235,00 m² (duzentos e trinta e cinco metros quadrados), situado na Rua São Simão, Bairro Mar e Terra, nesta cidade, matrícula nº 19.664, livro 02, do Cartório de Registro de Imóveis local, avaliado em R$ 110.000,00 (cento e dez mil reais), conforme laudo;\nII - de propriedade particular: lote 174, quadra 207, zona 07, sub lote 000, com área de 232,88 (duzentos e trinta e dois metros quadrados e oitenta e oito centímetros quadrados), situado na Rua Cecília Meireles, III Prolongamento do Bairro Exposições, nesta cidade, matrícula 36.912, livro 02, do Cartório de Registro de Imóveis local, avaliado em R$ 101.000,00 (cento e um mil reis), conforme laudo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Diante das avaliações constantes dos pareceres emitidos pela Comissão Municipal de Avaliação Imobiliária e respectivos laudos, a permuta será realizada com a torna no valor de R$ 9.000,00 (nove mil reais), em favor do Município de Divinópolis.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas pertinentes à escrituração ocorrerão à conta do Município permutante e não haverá a incidência de ITBI, em razão do interesse público e social no qual se funda a permuta, sob caráter indenizatório face à prévia declaração de utilidade pública, nos termos do Decreto 14.701/21.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 10 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.456, de 10 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09455",
+   "short": "Lei 9455/2024",
+   "title": "Lei nº 9.455, de 10 de outubro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20406",
+   "first_law": "lei-2024-09455",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-14",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20406/lei_no_9455.2024_-_denominacao_de_rua_-_arizio_alves.pdf",
+     "sha256": "e89cb490dbd04af8235ca041375e03010ba139cd213dcd6f98d3dadc38846cbb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.455, DE 10 DE OUTUBRO DE 2024.\nDenomina \"Arizio Alves Azevedo\" a Rua \"Dois\", localizada no Residencial Alta Vista, neste município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Arizio Alves Azevedo\" a Rua \"Dois\", localizada no Residencial Alta Vista, neste município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, Companhia de Saneamento de Minas Gerais - COPASA, Companhia Energética de Minas Gerais - CEMIG, empresas de telefonia e aos Cartórios de Registro de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entra em vigor na data de sua publicação.\nDivinópolis, 10 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.455, de 10 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-00240",
+   "short": "LC 240/2024",
+   "title": "Lei Complementar nº 240, de 2 de outubro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20403",
+   "first_law": "lc-2024-00240",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-10-03",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20403/lei_complementar_no_240_-_2024.pdf",
+     "sha256": "6b5dd39145779f50c3f10a54a484964586479360e529e9aed44ec2c3144a81ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 240, DE 02 OUTUBRO DE 2024.\nAltera a Lei Complementar nº 168, de 20 de janeiro de 2014, que cria o \"Conselho Municipal sobre Drogas\" e dá outras providências.\nO Povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome, sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O caput e os incisos I e II do parágrafo único do art. 3º da Lei Complementar nº 168 de 2014 passam a vigorar com a seguinte redação:\n\"Art. 3º Os membros do COMAD serão em número de 28 (vinte e oito), sendo 14 (quatorze) representantes da sociedade civil, eleitos em assembleia, com respectivos suplentes, e outros 14 (quatorze) sob indicação diretamente do Executivo Municipal, representantes de órgãos governamentais, das esferas federal, estadual e municipal, instalados neste município, com seus respectivos suplentes.\nParágrafo único. O COMAD - Conselho Municipal Sobre Drogas será composto dos seguintes membros:\nI - representantes da sociedade civil:\na) 08 (oito) representantes das entidades que trabalham com a tratamento de dependentes químicos, que ostentem título de utilidade pública municipal, inscritas no Conselho Municipal Sobre Drogas, divididas em:\n1. 04 (quatro) vagas para comunidades terapêuticas regulamentadas;\n2. 03 (três) vagas para grupos de autoajuda ou associações afins legalmente constituída;\n3. 01 (uma) vaga para clínica/instituição hospitalar de tratamento de álcool e outras drogas;\nb) 02 (dois) profissionais que atuem na área médica, de saúde mental, de assistência social ou de psicoterapia, devidamente inscritos em seus conselhos de classe;\nc) 02 (três) representantes de instituições de ensino superior;\nd) 02 (dois) representantes de grupos ou entidades que trabalham com recuperação.\nII - representantes de órgãos governamentais:\na) 03 (quatro) vagas para Secretaria Municipal de Saúde - SEMUSA, divididas em:\n1. 01 (uma) vaga para representante da Saúde Mental (CAPS-AD, CAPS III e CAPSi);\n2. 01 (uma) vaga para representante da UAA - Unidade de Atendimento Adulto;\n3. 01 (uma) vaga para representante da Atenção Primária;\nb) 01 (uma) vaga para Secretaria Municipal de Educação - SEMED;\nc) 03 (vagas) da Secretaria Municipal de Assistência Social - SEMAS, subdivididas em:\n1. 01 (uma) vaga para representante da Políticas sobre Drogas;\n2. 01 (uma) vaga para representante da Proteção Básica;\n3. 01 (uma) vaga para representante da Proteção Especial;\nd) 01 (uma) vaga para Secretaria Municipal de Cultura- SEMC;\ne) 01 (uma) vaga para Secretaria Municipal de Governo - SEGOV;\nf) 01 (uma) vaga para Secretaria Municipal de Desenvolvimento Econômico Sustentável e Turismo - SEMDES;\ng) 01 (uma) vaga para Secretaria Municipal de Esportes e Juventude - SEMEJ;\nh) 01 (uma) vaga para Secretaria Municipal de Segurança Pública e Mobilidade Urbana - SETTRANS;\ni) 01 (uma) vaga para representantes da Segurança Pública (Polícia Militar do Estado de Minas Gerais - PMMG e Polícia Civil do Estado de Minas Gerais - PCMG);\nj) 01 (uma) vaga para o Serviço de Atendimento Móvel de Urgência - SAMU.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nDivinópolis, 02 de outubro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 240, de 2 de outubro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09453",
+   "short": "Lei 9453/2024",
+   "title": "Lei nº 9.453, de 23 de setembro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20396",
+   "first_law": "lei-2024-09453",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-25",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20396/lei_no_9453.2024_-_credito_adicional_semusa.pdf",
+     "sha256": "5d550b23d1c37ca8d8f781d620b9dc5ecd4b75eee1689dcfac63f489b0d35b4a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.453, DE 23 DE SETEMBRO DE 2024.\nAutoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o crédito adicional suplementar no montante de R$ 2.491.121,11.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a abrir na Secretaria Municipal de Saúde, o crédito adicional suplementar no montante de R$ 2.491.121,11 (dois milhões, quatrocentos e noventa e um mil, cento e vinte e um reais e onze centavos), a fim de atender as seguintes despesas:\n02.12.02.10.301.0007.2819 - IMPLANTAÇÃO E MANUTENÇÃO DOS PROGRAMAS DA ATENÇÃO PRIMÁRIA 3.3.90.30.00 - F. 1260 - Fonte 1500-901 - Material de Consumo .................................. R$ 441.780,27 02.12.02.10.302.0007.2808 - IMPLANTAÇÃO E MANUTENÇÃO DOS SERVIÇOS ESPECIALIZADOS 3.3.90.30.00 - F. 1104 - Fonte 1500-901 - Material de Consumo .................................. R$ 100.000,00 4.4.90.51.00 - F. 1117 - Fonte 1500-901 - Obras e Instalações ....................................... R$ 35.000,00 02.12.02.10.302.0007.2811 - MANUTENÇÃO DAS ATIVIDADES DE ASSISTÊNCIA AMBULATORIAL E HOSPITALAR (TERCEIROS) 3.3.50.41.00 - F. 1125 - Fonte 1500-901 - Contribuições .............................................. R$ 424.780,27 3.3.70.41.00 - F. 1126 - Fonte 1500-901 - Contribuições .............................................. R$ 989.560,57 4.4.70.41.00 - F. 1134 - Fonte 1500-901 - Contribuições. ............................................. R$ 500.000,00 Total ................................................................................................................... R$ 2.491.121,11\nParágrafo único: São os seguintes os recursos necessários à abertura do crédito adicional suplementar mencionado no artigo anterior:\n02.12.01.10.241.0007.2822 - MANUTENÇÃO DAS ATIVIDADES DE ASSISTÊNCIA À SAÚDE (TERCEIROS) 3.3.50.41.00 - F. 1027 - Fonte 1500-901 - Contribuições ...............................................R$229.780,27 02.12.02.10.242.0007.2817 - ASSISTÊNCIA AO PORTADOR DE DEFICIÊNCIAS 3.3.90.34.00 - F. 1226 - Fonte 1500-901 - Outras despesas decorrentes de contratos de terceirização....................................................................................................................R$ 10.000,00 02.12.02.10.301.0007.1800 - REFORMA/CONSTRUÇÃO DE UNIDADES DESTINADAS A ATENÇÃO PRIMÁRIA E PROGRAMAS ESTRATÉGIA SAÚDE DA FAMÍLIA.\n4.4.90.51.00 - F. 1049 - Fonte 1500-901 - Obras e Instalações ..................................... R$ 606.780,27 02.12.02.10.302.0007.2807 - IMPLANTAÇÃO E MANUTENÇÃO DOS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA 4.4.90.52.00 - F. 1095 - Fonte 1500-901 - Equipamentos e Material Permanente ....... R$ 400.000,00 02.12.02.10.302.0007.2808 - IMPLANTAÇÃO E MANUTENÇÃO DOS SERVIÇOS ESPECIALIZADOS 3.1.91.13.00 - F. 1100 - Fonte 1500-901 - Obrigações Patronais. ................................... R$ 50.000,00 3.3.50.85.00 - F. 1101 - Fonte 1500-901 - Contrato de Gestão ..................................... R$ 205.000,00 4.4.90.52.00 - F. 1118 - Fonte 1500-901 - Equipamentos e Material Permanente ......... R$ 50.000,00 02.12.02.10.302.0007.2810 - CONTRATO DE RATEIO CONSÓRCIO INTERMUNICIPAL DA SAÚDE DA REGIÃO DO VALE DO ITAPECERICA - CISVI 3.1.71.70.00 - F. 1122 - Fonte 1500-901 - Rateio pela Participação em Consórcio..........R$ 639.560,57 02.12.02.10.302.0007.2811 - MANUTENÇÃO DAS ATIVIDADES DE ASSISTÊNCIA AMBULATORIAL E HOSPITALAR (TERCEIROS) 3.3.90.39.00 - F. 1129 - Fonte 1500-901 - Outros Serviços de Terceiros - Pessoa Jurídica..........................................................................................................................R$ 300.000,00 Total ................................................................................................................... R$ 2.491.121,11\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Este crédito vigorará até 31/12/2024.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nDivinópolis, 23 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.453, de 23 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09452",
+   "short": "Lei 9452/2024",
+   "title": "Lei nº 9.452, de 19 de setembro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20388",
+   "first_law": "lei-2024-09452",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-20",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20388/lei_no_9452.2024_-_credito_adicional_semusa.pdf",
+     "sha256": "9e6f631edac41f41c75a74f89e80757a90f80c056d7a4d63d99bd3e89c929a18",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.452, DE 19 DE SETEMBRO DE 2024.\nAutoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o crédito adicional suplementar no montante de R$ 16.611.610,40 (dezesseis milhões, seiscentos e onze mil, seiscentos e dez reais e quarenta centavos).\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a abrir na Secretaria Municipal de Saúde, o Crédito Adicional Suplementar no montante de R$ 16.611.610,40 (dezesseis milhões, seiscentos e onze mil, seiscentos e dez reais e quarenta centavos), a fim de atender as seguintes despesas:\n02.12.01.10.241.0007.2822 - MANUTENÇÃO DAS ATIVIDADES DE ASSISTÊNCIA À SAÚDE (TERCEIROS) 3.3.50.41.00 - F. 1027 - Fonte 1500 - Contribuições ...................................................... R$ 121.000,00 02.12.02.10.122.0002.2802 - MANUTENÇÃO DOS SERVIÇOS ADMINISTRATIVOS E GESTÃO DO FUNDO MUNICIPAL DE SAÚDE 3.3.90.39.00 - F. 1040 - Fonte 1500 - Outros Serviços de Terceiros - Pessoa Jurídica .. R$ 450.000,00 3.3.90.40.00 - F. 1041 - Fonte 1500 - Serviços de Tecnologia da Informação e Comunicação...................................................................................................................R$ 40.000,00 4.4.90.52.00 - F. 1046 - Fonte 1621 - Equipamentos e Material Permanente ................ R$ 90.000,00 02.12.02.10.302.0007.2808 - IMPLANTAÇÃO E MANUTENÇÃO DOS SERVIÇOS ESPECIALIZADOS 3.3.90.30.00 - F. 1104 - Fonte 1501 - Material de Consumo ........................................... R$ 22.610,40 3.3.90.39.00 - F. 1110 - Fonte 1621 - Outros Serviços de Terceiros- Pessoa Jurídica.......R$ 300.000,00 02.12.02.10.302.0007.2811 - MANUTENÇÃO DAS ATIVIDADES DE ASSISTÊNCIA AMBULATORIAL E HOSPITALAR (TERCEIROS) 3.3.50.41.00 - F. 1125 - Fonte 1621 - Contribuições ................................................. R$ 10.300.000,00 3.3.90.39.00 - F. 1129 - Fonte 1500 - Outros Serviços de Terceiros - Pessoa Jurídica......R$ 200.000,00 3.3.90.39.00 - F. 1129 - Fonte 1600 - Outros Serviços de Terceiros- Pessoa Jurídica....R$ 4.800.000,00 4.4.50.41.00 - F. 1133 - Fonte 1621 - Contribuições ...................................................... R$ 168.000,00 02.12.02.10.303.0007.2812 - MANUTENÇÃO DO PROGRAMA DE ASSISTÊNCIA FARMACÊUTICA 3.3.90.36.00 - F. 1146 - Fonte 1621 - Outros Serviços de Terceiros - Pessoa Física ........ R$ 15.000,00 3.3.90.39.00 - F. 1147 - Fonte 1621 - Outros Serviços de Terceiros- Pessoa Jurídica ..... R$ 80.000,00 3.3.90.40.00 - F. 1148 - Fonte 1621 - Serviços De Tecnologia da Informação e Comunicação...................................................................................................................R$ 25.000,00 Total ................................................................................................................. R$ 16.611.610,40\nParágrafo único: São os seguintes os recursos necessários à abertura do crédito adicional suplementar mencionado no caput:\n02.05.02.08.243.0012.2321 - PROGRAMA DE INCLUSÃO PRODUTIVA 3.3.90.39.00 - F. 0490 - Fonte 1501 - Outros Serviços De Terceiros - Pessoa Jurídica.......R$ 22.610,40 02.12.01.10.122.0002.2802 - MANUTENÇÃO DOS SERVIÇOS ADMINISTRATIVOS E GESTÃO DO FUNDO MUNICIPAL DE SAÚDE 3.3.50.41.00 - F. 1019 - Fonte 1500 - Contribuições ........................................................ R$ 50.000,00 3.3.90.39.00 - F. 1020 - Fonte 1500 - Outros Serviços de Terceiros - Pessoa Jurídica .... R$ 50.000,00 3.3.90.92.00 - F. 1021 - Fonte 1500 - Despesas de Exercícios Anteriores ....................... R$ 50.000,00 02.12.01.28.846.0003.0003 - PAGAMENTO DE ACRÉSCIMOS LEGAIS, IMPOSTOS E CONTRIBUIÇÕES PARAFISCAIS 3.3.91.39.00 - F. 1025 - Fonte 1500 - Outros Serviços de Terceiros - Pessoa Jurídica.....R$ 100.000,00 02.12.02.10.122.0002.2802 - MANUTENÇÃO DOS SERVIÇOS ADMINISTRATIVOS E GESTÃO DO FUNDO MUNICIPAL DE SAÚDE 3.3.90.34.00 - F. 1037 - Fonte 1500 - Outras Despesas Decorrentes de Contratos de Terceirização................................................................................................................. R$ 200.000,00 02.12.02.10.242.0007.2817 - ASSISTÊNCIA AO PORTADOR DE DEFICIÊNCIAS 3.3.90.92.00 - F. 1231 - Fonte 1621 - Despesas de Exercícios Anteriores ....................... R$ 50.000,00 02.12.02.10.301.0007.1800 - REFORMA/CONSTRUÇÃO DE UNIDADES DESTINADAS A ATENÇÃO PRIMÁRIA E PROGRAMAS ESTRATÉGIA SAÚDE DA FAMÍLIA.\n3.3.90.39.00 - F. 1048 - Fonte 1500 - Outros Serviços de Terceiros - Pessoa Jurídica .... R$ 50.000,00 4.4.90.51.00 - F. 1049 - Fonte 1500 - Obras e Instalações ............................................. R$ 261.000,00 4.4.90.51.00 - F. 1049 - Fonte 1621 - Obras e Instalações ..................... ....................R$ 8.250.000,00 02.12.02.10.301.0007.2819 - IMPLANTAÇÃO E MANUTENÇÃO DOS PROGRAMAS DA ATENÇÃO PRIMÁRIA 3.3.90.93.00 - F. 1272 - Fonte 1621 - Indenizações e Restituições ................................ R$ 300.000,00 02.12.02.10.302.0007.1801 - REFORMA/CONSTRUÇÃO DE UNIDADES DESTINADAS A MÉDIA E ALTA COMPLEXIDADE 3.3.90.34.00 - F. 1050 - Fonte 1621 - Outras Despesas Decorrentes de Contratos de Terceirização................................................................................................................. R$ 100.000,00 3.3.90.39.00 - F. 1051 - Fonte 1500 - Outros Serviços de Terceiros - Pessoa Jurídica .... R$ 50.000,00 3.3.90.39.00 - F. 1051 - Fonte 1621 - Outros Serviços de Terceiros - Pessoa Jurídica......R$ 100.000,00 02.12.02.10.302.0007.2807 - IMPLANTAÇÃO E MANUTENÇÃO DOS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA 3.3.50.85.00 - F. 1079 - Fonte 1600 - Contrato de Gestão ......................................... R$ 2.000.000,00 3.3.90.30.00 - F. 1082 - Fonte 1621 - Material de Consumo ......................................... R$ 150.000,00 3.3.90.34.00 - F. 1085 - Fonte 1600 - Outras Despesas Decorrentes de Contratos de Terceirização..................................................................................................................R$ 100.000,00 3.3.90.93.00 - F. 1094 - Fonte 1621 - Indenizações e Restituições .................................. R$ 50.000,00 02.12.02.10.302.0007.2808 - IMPLANTAÇÃO E MANUTENÇÃO DOS SERVIÇOS ESPECIALIZADOS 3.1.90.11.00 - F. 1096 - Fonte 1600 - Vencimentos e Vantagens Fixas-Pessoal Civil....R$ 2.000.000,00 02.12.02.10.302.0007.2811 - MANUTENÇÃO DAS ATIVIDADES DE ASSISTÊNCIA AMBULATORIAL E HOSPITALAR (TERCEIROS) 3.3.90.39.00 - F. 1129 - Fonte 1621 - Outros Serviços de Terceiros- Pessoa Jurídica....R$ 1.278.000,00 3.3.90.93.00 - F. 1132 - Fonte 1621 - Indenizações e Restituições ................................ R$ 500.000,00 4.4.50.41.00 - F. 1133 - Fonte 1600 - Contribuições ...................................................... R$ 500.000,00 4.4.70.41.00 - F. 1134 - Fonte 1600 - CONTRIBUIÇÕES. ................................................ R$ 200.000,00 02.12.02.10.303.0007.2812 - MANUTENÇÃO DO PROGRAMA DE ASSISTÊNCIA FARMACÊUTICA 3.3.90.93.00 - F. 1153 - Fonte 1621 - Indenizações e Restituições ................................ R$ 200.000,00 Total ................................................................................................................. R$ 16.611.610,40\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Este crédito vigorará até 31/12/2024.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nDivinópolis, 19 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.452, de 19 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09450",
+   "short": "Lei 9450/2024",
+   "title": "Lei nº 9.450, de 18 de setembro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20383",
+   "first_law": "lei-2024-09450",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-19",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20383/lei_no_9450.2024_-_afetacao_area_publica_e_denomina_praca_ricardo_moreira.pdf",
+     "sha256": "7fd3c0847ddd982b14989d460afb4b792fe2e0b12001c640c458890b2cfdc83a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.450, DE 18 DE SETEMBRO DE 2024.\nDispõe sobre a afetação da área pública que menciona, denominando-a como \"Praça Ricardo Moreira\", no Bairro São Simão.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica afetada para a finalidade uso comum do povo, como praça de lazer, a área pública constituída pelos lotes nº 26, 124, 161, 173 e 185, todos da quadra 277, zona 43, havidos nas matrículas de nº 50333, 50329, 50330, 50331, 50332, respectivamente, do Cartório de Registro de Imóveis local, localizados no Bairro São Simão, zona urbana deste município.\nParágrafo único. A finalidade pública e originária da praça de lazer descrita no caput é proporcionar espaço adequado à população para o convívio social, prática de atividades físicas, recreação, contato com a natureza e entretenimento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica denominada \"Ricardo Moreira\" a praça de lazer mencionada no art.\n1º. Parágrafo único. Deverá ser providenciada a fixação de placa indicativa no local, com adoção das demais medidas pertinentes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Constitui parte integrante desta lei a respectiva justificativa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entra em vigor na data de sua publicação.\nDivinópolis, 18 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.450, de 18 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09449",
+   "short": "Lei 9449/2024",
+   "title": "Lei nº 9.449, de 18 de setembro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20382",
+   "first_law": "lei-2024-09449",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-19",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20382/lei_no_9449.2024_-_protecao_povos_de_matriz_africana_e_afro_brasileira.pdf",
+     "sha256": "62a882ca269fa06c6b6944e5d29f65d1ad7b4430fb1fb094675defea9165a429",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.449, DE 18 DE SETEMBRO DE 2024.\nInstitui a proteção dos direitos dos povos e das comunidades de matriz africana e afro-brasileira no âmbito municipal, e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a política municipal de proteção dos direitos dos povos e comunidades tradicionais de matriz africana e afro-brasileira.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Por cultura de matriz africana e afro-brasileira entende-se o conjunto de referências culturais, tais como saberes, formas de expressão, lugares, celebrações, entre outras práticas culturais afro-diaspóricas e negras, ou seja, as diversas manifestações culturais que receberam influência ou se originaram da cultura africana no Brasil, desde os tempos coloniais até a atualidade, contribuindo para a conformação da identidade cultural.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Denominam-se detentores desse direito as pessoas que integram comunidades, grupos, segmentos e coletividades que possuem relação direta com a dinâmica de produção e reprodução de determinado bem cultural imaterial, por ser expressão da história e da vida de uma comunidade, bem como parte constituinte da memória e da identidade.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficam eleitos como grupo prioritário os povos tradicionais de matriz africana para atividades de fomento e proteção.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As ações de inventário, tombamento e registro serão prioritariamente executadas junto aos povos tradicionais supracitados.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As atividades de educação patrimonial devem incluir temas relativos à cultura afro, em especial, à diáspora africana.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As ações de desenvolvimento econômico devem ser potencializadas nas comunidades de matriz africana, considerando suas aptidões criativas na economia.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta lei entra em vigor na data de sua publicação.\nDivinópolis, 18 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.449, de 18 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09448",
+   "short": "Lei 9448/2024",
+   "title": "Lei nº 9.448, de 18 de setembro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20381",
+   "first_law": "lei-2024-09448",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-19",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20381/lei_no_9448.2024_-_revoga_lei_9378-2024.pdf",
+     "sha256": "9eaf321448627cd51904f0339477992dd23ab63c6c8d6e32526b4744642f24bb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.448, DE 18 DE SETEMBRO DE 2024.\nRevoga a Lei nº 9.378, de 17 de abril de 2024, que estabelece normas para apresentação de projetos que gerem custos às pessoas naturais e/ou jurídicas no Município de Divinópolis e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica revogada a Lei nº 9.378, de 17 de abril de 2024, que estabelece normas para apresentação de projetos que gerem custos às pessoas naturais e/ou jurídicas no Município de Divinópolis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 18 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.448, de 18 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09447",
+   "short": "Lei 9447/2024",
+   "title": "Lei nº 9.447, de 18 de setembro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20380",
+   "first_law": "lei-2024-09447",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-19",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20380/lei_no_9447.2024_-_fomento_a_atividade_leiteira.pdf",
+     "sha256": "7a958ad71acb53e764b0ae502a26b659712d4d9b12818d0d78a1abb18834125c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.447, DE 18 DE SETEMBRO DE 2024.\nDispõe sobre medidas de fomento à atividade leiteira desenvolvida por pequenos produtores no Município de Divinópolis e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta lei estabelece medidas de apoio aos pequenos produtores de leite do Município de Divinópolis, com o objetivo de promover a sustentabilidade, a inovação e o desenvolvimento da cadeia produtiva do leite.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para fins desta lei, considera-se pequeno produtor de leite o agricultor familiar que se dedica à produção leiteira de acordo com os critérios estabelecidos pela Política Nacional de Agricultura Familiar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo Municipal fica autorizado a implementar, no âmbito do Município de Divinópolis, as seguintes medidas de apoio aos pequenos produtores de leite:\nI - Promover parcerias com instituições públicas e privadas para oferecer assistência técnica e extensão rural, focada em práticas de manejo sustentável, aumento da produtividade e melhoria da qualidade do leite;\nII - Articular, junto aos órgãos competentes a criação de incentivos fiscais e linhas de crédito especiais para aquisição de insumos e equipamentos modernos, de acordo com a legislação pertinente;\nIII - Fomentar a comercialização dos produtos dos pequenos produtores de leite por meio do apoio à criação de feiras locais e da facilitação do acesso aos mercados institucionais, respeitando os princípios da livre concorrência e da isonomia;\nIV - Buscar parcerias com instituições de ensino, pesquisa e extensão rural para oferecer programas de capacitação e treinamento em gestão agropecuária, tecnologias sustentáveis e boas práticas de produção.\nParágrafo único. O Poder Executivo Municipal regulamentará os critérios e procedimentos para a execução das medidas de apoio aos pequenos produtores de leite, bem como definirá os órgãos e entidades responsáveis pela sua implementação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A execução das medidas previstas nesta lei poderá ser feita em articulação com as políticas estaduais e federais de apoio à agricultura familiar, buscando maximizar os recursos disponíveis e evitar sobreposições.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta lei entra em vigor na data de sua publicação.\nDivinópolis, 18 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.447, de 18 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09446",
+   "short": "Lei 9446/2024",
+   "title": "Lei nº 9.446, de 18 de setembro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20379",
+   "first_law": "lei-2024-09446",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-19",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20379/lei_no_9446.2024_-_denomina_salao_comunitario_b._candelaria_-_benedito_moreira.pdf",
+     "sha256": "8b1f0ce0efeeb5b104905138e79562e33f46831c7701ae01fe4d434d18391b79",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.446, DE 18 DE SETEMBRO DE 2024.\nDenomina \"Benedito Moreira\" o Salão Comunitário do Bairro Jardim Candelária, neste Município e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado \"Benedito Moreira\" o Salão Comunitário do Bairro Jardim Candelária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos (ECT), à Companhia de Saneamento de Minas Gerais (COPASA), à Companhia Energética de Minas Gerais (CEMIG), às empresas de telefonia e aos Cartórios de Registro de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entra em vigor na data de sua publicação.\nDivinópolis, 18 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.446, de 18 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09445",
+   "short": "Lei 9445/2024",
+   "title": "Lei nº 9.445, de 18 de setembro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20378",
+   "first_law": "lei-2024-09445",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-19",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20378/lei_no_9445.2024_-_campanha_de_sensibilizacao_e_suporte_as_servidoras.pdf",
+     "sha256": "58136ba8fd208adf6f851be0ddf09e1dea7679e4ec65fa3afb80d15ebf22ebfe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.445, DE 18 DE SETEMBRO DE 2024.\nInstitui a \"Campanha de Sensibilização e Suporte às Servidoras\" no âmbito do Município de Divinópolis, e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a \"Campanha de Sensibilização e Suporte às Servidoras\" no âmbito do Município de Divinópolis, com o objetivo de ampliar o suporte às servidoras municipais quando constatada a violação de direitos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A \"Campanha de Sensibilização e Suporte às Servidoras\" poderá ser desenvolvida em parceria com entidades e organizações que atuem na defesa dos direitos das mulheres.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São diretrizes da \"Campanha de Sensibilização e Suporte às Servidoras\":\nI - Sensibilizar os servidores e chefias quanto aos direitos das servidoras municipais;\nII - Promover palestras, workshops e treinamentos para servidores e chefias sobre os direitos das mulheres e formas de prevenção e combate à violência de gênero;\nIII - Criar canais de comunicação e atendimento para denúncias e suporte às servidoras que tenham seus direitos violados;\nIV - Estabelecer parcerias com órgãos e entidades que possam oferecer suporte jurídico, psicológico e assistencial às servidoras.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As ações previstas nesta lei serão coordenadas pela Secretaria Municipal de Assistência Social (SEMAS) em conjunto com a Secretaria Municipal de Administração, Orçamento, Informação, Ciência e Tecnologia (SEMAD) e a Comissão de Apoio às Servidoras na Prevenção e Combate ao Assédio, Violência e Violação no Ambiente de Trabalho (EVA).\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica o Poder Executivo autorizado a firmar convênios e parcerias com entidades como a OAB Mulher, o Conselho Municipal da Mulher, a Comissão EVA e outras organizações que possam contribuir para o desenvolvimento das ações previstas nesta lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta lei entra em vigor na data de sua publicação.\nDivinópolis, 18 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.445, de 18 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09451",
+   "short": "Lei 9451/2024",
+   "title": "Lei nº 9.451, de 17 de setembro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20387",
+   "first_law": "lei-2024-09451",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-20",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20387/lei_no_9451.2024_-_denominacao_de_rua_-_antonio_jose_de_oliveira.pdf",
+     "sha256": "fd0a11d0aca80ba9b4fafdff082b25376f6d436fd82f066e584efd6f1e3a0138",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.451, DE 18 DE SETEMBRO DE 2024.\nDenomina \"Antônio José Oliveira\" a Rua \"G\", localizada no Bairro Chácaras Santa Mônica, neste Município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Antônio José Oliveira\" a Rua \"G\", localizada no Bairro Chácaras Santa Mônica, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, à Companhia de Saneamento de Minas Gerais - COPASA, à Companhia Energética de Minas Gerais - CEMIG, às empresas de telefonia e aos Cartórios de Registro de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entra em vigor na data de sua publicação.\nDivinópolis, 18 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.451, de 17 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09444",
+   "short": "Lei 9444/2024",
+   "title": "Lei nº 9.444, de 2 de setembro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20352",
+   "first_law": "lei-2024-09444",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-03",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20352/lei_no_9444.2024_-_declara_de_utilidade_publica_a_associacao_basquete.pdf",
+     "sha256": "fda1650524f1b890a843ce06798e48d5e018eb454041c90de7d880993a646f78",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.444, DE 02 DE SETEMBRO DE 2024.\nDeclara de utilidade pública a \"Associação Basquete Divinópolis\", da microrregião de Divinópolis, com sede e foro neste município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada de utilidade pública a \"Associação Basquete Divinópolis\", inscrita no CNPJ com o número 23.066.314-0001/92, com sede e foro neste município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica a entidade declarada de utilidade pública no artigo anterior, obrigada remeter à Câmara Municipal de Divinópolis, anualmente até o dia 30 junho, relatório de suas atividades, dando destaque aos serviços prestado à comunidade no ano anterior, acompanhando do balanço de receita e despesas, confeccionado em documento próprio da entidade, bem como cópia da ata da Diretoria em exercício, sendo assinada pelos seus representantes legais, Presidente, 1º Tesoureiro, 1º Secretário e o Conselho Fiscal Efetivo, que responderão pelas informações prestadas relativas ao período.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 02 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.444, de 2 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09443",
+   "short": "Lei 9443/2024",
+   "title": "Lei nº 9.443, de 2 de setembro de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20351",
+   "first_law": "lei-2024-09443",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-03",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20351/lei_no_9443.2024_-_altera_o_artigo_3o_da_lei_no_9.305_de_2023.pdf",
+     "sha256": "97598cf3077d5b2c307ba7de42ada411d09717895e74b7ec500bce4d53a0b052",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.443, DE 02 DE SETEMBRO DE 2024.\nAltera o artigo 3º da Lei nº 9.305 de 2023, que dispõe sobre medidas de combate à discriminação e injúria racial no município de Divinópolis/MG e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 3º da Lei nº 9.305 de 2023, passa a vigorar com a seguinte redação:\n\"Art. 3º Ficam todas as instituições, órgãos públicos, escolas públicas e privadas, cursinhos da rede de ensino, clubes recreativos, estádios de futebol, campos de futebol, quadras poliesportivas, ônibus coletivo e demais locais públicos, obrigados a afixarem placas em locais visíveis, com tamanho mínimo de 30 cm x 42 cm, com os seguintes dizeres:\n\"DISCRIMINAÇÃO RACIAL É CRIME DENUNCIE DISQUE 100 Ou (37)3229.6596 - O denunciante não será identificado.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 02 de setembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.443, de 2 de setembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09439",
+   "short": "Lei 9439/2024",
+   "title": "Lei nº 9.439, de 29 de agosto de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20347",
+   "first_law": "lei-2024-09439",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-09-03",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20347/lei_no_9439.2024_-_regulamenta_lei_federal_13.913.pdf",
+     "sha256": "5c8cadc79d6724713ee7eacca1ffbcd411893b530d0087934d662182de400161",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.439, DE 29 DE AGOSTO DE 2024.\nRegulamenta, no âmbito do município de Divinópolis, a Lei Federal nº 13.913, de 25 de novembro de 2019, que altera a Lei Federal nº 6.766, de 19 de dezembro de 1979, para assegurar o direito de permanência de edificações na faixa não edificável contígua às faixas de domínio público de rodovias e para possibilitar a redução da extensão dessa faixa não edificável por lei municipal ou distrital e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Regulamenta, no Município de Divinópolis, a Lei Federal nº 13.913, de 25 de novembro de 2019, que altera a Lei Federal nº 6.766, de 19 de dezembro de 1979, para assegurar o direito de permanência de edificações na faixa não edificável contíguas às faixas de domínio público de rodovias e para possibilitar a redução da extensão dessa faixa não edificável por Lei Municipal ou distrital.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica alterada de, no mínimo 15 (quinze) metros de cada lado, para o limite de, no mínimo, 5 (cinco) metros de cada lado, a reserva de faixa não edificável ao longo das faixas de domínio público das rodovias, no Município de Divinópolis, consoante aos dispositivos do inciso III, do art. 4º, da Lei Federal nº 6.766, de 19 de dezembro de 1979, alterada pela Lei Federal n° 13.913, de 25 de novembro de 2019.\nParágrafo único. A reserva de faixa não edificável, contígua às faixas de domínio público das rodovias municipais e federais no Município de Divinópolis, prevista no caput deste artigo, aplica-se às áreas localizadas dentro dos limites do Perímetro Urbano Municipal e de Expansão Urbana definidos no Plano Diretor do Município, após estudo prévio do COMOB - Conselho de Mobilidade Urbana de Divinópolis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ao longo das águas correntes e dormentes, e da faixa de domínio das ferrovias, será obrigatória a reserva de área não edificável de, no mínimo, 15 (quinze) metros de cada lado, nos termos do inciso III-A do art. 4º da Lei Federal nº 6.766, de 19 de dezembro de 1979, conforme redação dada pela Lei Federal nº 13.913, de 25 de novembro de 2019.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Fica revogado o § 6º do art. 12 da Lei nº 2.429 de 1988.\nDivinópolis, 29 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.439, de 29 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09434",
+   "short": "Lei 9434/2024",
+   "title": "Lei nº 9.434, de 20 de agosto de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20342",
+   "first_law": "lei-2024-09434",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-26",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20342/lei_no_9434.2024_-_credito_adicional_semusa.pdf",
+     "sha256": "f09ad7ce32d57ccae4960c12ff160bac54dc7fb3d01e0e286cca6fd73ebbbdd9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.434, DE 20 DE AGOSTO DE 2024.\nAutoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o crédito adicional suplementar no montante de R$ 24.799.702,64 (vinte e quatro milhões, setecentos e noventa e nove mil, setecentos e dois reais e sessenta e quatro centavos).\nO povo do Município de Divinópolis, por seus representantes legais, aprova, e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a abrir na Secretaria Municipal de Saúde, o crédito adicional suplementar no montante de R$ 24.799.702,64 (vinte e quatro milhões, setecentos e noventa e nove mil, setecentos e dois reais e sessenta e quatro centavos), a fim de atender as seguintes despesas:\n02.12.02.10.301.0007.2819 - IMPLANTAÇÃO E MANUTENÇÃO DOS PROGRAMAS DA ATENÇÃO PRIMÁRIA 3.3.90.34.00 - F. 1263 - Fonte 1600 - Outras Despesas Decorrentes de Contratos de Terceirização...............................................................................................................R$ 500.000,00 3.3.90.35.00 - F. 1264 - Fonte 1600 - Serviços de Consultoria ............................... R$ 41.000,00 3.3.90.36.00 - F. 1265 - Fonte 1600 - Outros Serviços de Terceiros - Pessoa Física ..............................................................................................................................R$ 100.000,00 3.3.90.39.00 - F. 1266 - Fonte 1600 - Outros Serviços de Terceiros- Pessoa Jurídica ..............................................................................................................................R$ 640.000,00 3.3.90.92.00 - F.\n1271 - Fonte 1600 - Despesas de Exercícios Anteriores ..............................................................................................................................R$ 500.000,00 02.12.02.10.302.0007.2806 - TRATAMENTO FORA DE DOMICÍLIO - TFD 3.3.90.33.00 - F. 1067 - Fonte 1600 - Passagens e Despesas com Locomoção ................................................................................................................................R$ 20.000,00 3.3.93.39.00 - F. 1072 - Fonte 1600 - Outros Serviços de Terceiros - Pessoa Jurídica ..................................................................................................................................R$ 5.000,00 02.12.02.10.302.0007.2808 - IMPLANTAÇÃO E MANUTENÇÃO DOS SERVIÇOS ESPECIALIZADOS 3.3.90.36.00 - F. 1109 - Fonte 1600 - Outros Serviços de Terceiros - Pessoa Física ................................................................................................................................. R$ 77.000,00 02.12.02.10.302.0007.2811 - MANUTENÇÃO DAS ATIVIDADES DE ASSISTÊNCIA AMBULATORIAL E HOSPITALAR (TERCEIROS) 3.3.50.41.00 - F. 1125 - Fonte 1600 - Contribuições .......................................................................................................................... R$ 15.120.000,00 3.3.90.39.00 - F. 1129 - Fonte 1600 - Outros Serviços de Terceiros- Pessoa Jurídica.................................................................................................................R$ 7. 796.702,64 Total ...........................................................................................................R$ 24. 799.702,64\nParágrafo único: Para dar cobertura à abertura do crédito adicional suplementar mencionado no caput, serão utilizados recursos de excesso de arrecadação, conforme inciso II do art. 43 da Lei Federal nº 4.320/64, e conforme demonstrado no cálculo de tendência de excesso de arrecadação das Fontes 1600 (Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Federal - Bloco de Manutenção das Ações e Serviços Públicos de Saúde).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Este crédito vigorará até 31/12/2024.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nDivinópolis, 20 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.434, de 20 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09433",
+   "short": "Lei 9433/2024",
+   "title": "Lei nº 9.433, de 15 de agosto de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20341",
+   "first_law": "lei-2024-09433",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-26",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20341/lei_no_9433.2024_-_credito_adicional_semusa.pdf",
+     "sha256": "35a4f49d95f84c720ffba855ec5cca91256f9aeb2bd8c95d54ea81a1009dc0f2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.433, DE 15 DE AGOSTO DE 2024.\nAutoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o crédito adicional suplementar no montante de R$ 10.821.184,73 (dez milhões, oitocentos e vinte e um mil, cento e oitenta e quatro reais e setenta e três centavos).\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a abrir na Secretaria Municipal de Saúde, o crédito adicional suplementar no montante de R$ 10.821.184,73 (dez milhões, oitocentos e vinte e um mil, cento e oitenta e quatro reais e setenta e três centavos), a fim de atender as seguintes despesas:\n02.12.02.10.122.0002.2802 - MANUTENÇÃO DOS SERVIÇOS ADMINISTRATIVOS E GESTÃO DO FUNDO MUNICIPAL DE SAÚDE 3.1.90.11.00 - F. 1028 - Fonte 2621 - Vencimentos E Vantagens Fixas-Pessoal Civil...R$ 1.442.544,23 02.12.02.10.122.0007.2803 - MANUTENÇÃO DO CONSELHO MUNICIPAL DE SAÚDE 3.3.90.30.00 - F. 1055 - Fonte 2621 - Material de Consumo ........................................... R$ 14.690,00 3.3.90.39.00 - F. 1060 - Fonte 2621 - Outros Serviços de Terceiros - Pessoa Jurídica ...... R $8.736,97 02.12.02.10.301.0007.1800 - REFORMA/CONSTRUÇÃO DE UNIDADES DESTINADAS A ATENÇÃO PRIMÁRIA E PROGRAMAS ESTRATÉGIA SAÚDE DA FAMÍLIA.\n4.4.90.51.00 - F. 1049 - Fonte 2621 - Obras e Instalações .......................................... R$ 2.490.889,23 02.12.02.10.301.0007.2819 - IMPLANTAÇÃO E MANUTENÇÃO DOS PROGRAMAS DA ATENÇÃO PRIMÁRIA 3.1.90.11.00 - F. 1253 - Fonte 2621 - Vencimentos e Vantagens Fixas-Pessoal Civil...R$ 1.800.000,00 02.12.02.10.302.0007.1801 - REFORMA/CONSTRUÇÃO DE UNIDADES DESTINADAS A MÉDIA E ALTA COMPLEXIDADE 4.4.90.51.00 - F. 1052 - Fonte 2621 - Obras e Instalações ............................................. R$ 390.109,54 02.12.02.10.302.0007.2808 - IMPLANTAÇÃO E MANUTENÇÃO DOS SERVIÇOS ESPECIALIZADOS 3.1.90.11.00 - F. 1096 - Fonte 2621 - Vencimentos e Vantagens Fixas-Pessoal Civil....R$ 1.389.838,02 3.3.90.30.00 - F. 1104 - Fonte 2621 - Material de Consumo ...................................... R$ 1.197.078,29 3.3.90.30.00 - F. 1104 - Fonte 2659 - Material de Consumo ........................................... R$ 25.575,91 3.3.90.39.00 - F. 1110 - Fonte 2621 - Outros Serviços de Terceiros - Pessoa Jurídica....R$1.383.382,51 4.4.90.52.00 - F. 1118 - Fonte 2621 - Equipamentos e Material Permanente ................ R$ 19.424,28 02.12.02.10.305.0007.2815 - MANUTENÇÃO DAS ATIVIDADES DE VIGILÂNCIA AMBIENTAL E EPIDEMIOLÓGICA 3.1.90.11.00 - F. 1190 - Fonte 2621 - Vencimentos e Vantagens Fixas-Pessoal Civil ...... R$ 49.297,31 4.4.90.52.00 - F. 1209 - Fonte 2621 - Equipamentos e Material Permanente .............. R$ 609.618,44 Total ................................................................................................................. R$ 10.821.184,73\nParágrafo único: Para fazer face às despesas de que trata o caput, fica utilizado o superávit financeiro apurado pelas contas vinculadas do exercício anterior, sendo que o Grupo da Fonte e Destinação de Recursos é 2 (dois), de acordo com a Instrução Normativa nº 05/2011, Anexo III, do TCEMG e nos termos do art. 43 da Lei nº 4.320/64.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Este crédito vigorará até 31/12/2024.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nDivinópolis, 15 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.433, de 15 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09432",
+   "short": "Lei 9432/2024",
+   "title": "Lei nº 9.432, de 2 de agosto de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20287",
+   "first_law": "lei-2024-09432",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-07",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20287/lei_no_9432.2024_-_denomina_upas_dom_cristiano_-_nadir_alves.pdf",
+     "sha256": "f6de7154c402ba208041c50142a58fbabad7fc2f56382e444f3fabb2a09dfae7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.432, DE 02 DE AGOSTO DE 2024.\nDenomina \"Nadir Alves Gontijo\" o Ponto de Apoio da Unidade de Atenção Primária à Saúde (UAPS) Dom Cristiano, no Bairro Jardim Candelária, neste Município, e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado \"Nadir Alves Gontijo\" o Ponto de Apoio da Unidade de Atenção Primária à Saúde (UAPS) Dom Cristiano, no Bairro Jardim Candelária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, Companhia de Saneamento de Minas Gerais - COPASA, Companhia Energética de Minas Gerais - CEMIG, empresas de telefonia e Cartórios de Registros de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa de presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 02 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.432, de 2 de agosto de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09430",
+   "short": "Lei 9430/2024",
+   "title": "Lei nº 9.430, de 8 de julho de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20220",
+   "first_law": "lei-2024-09430",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-10",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20220/lei_9430.pdf",
+     "sha256": "b78ddd019e8bf7f30ec9a4cb01ef9a4928ba84a0289ed1c8e3c27a67f4312ff2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.430, DE 08 DE JULHO DE 2024 Disponibiliza orientação sobre a necessidade de socorrer animais atropelados no âmbito do Município de Divinópolis.\nO Presidente em exercício da Câmara Municipal de Divinópolis, Vereador Israel da Farmácia, nos termos do § 7º do art. 51 da Lei Orgânica Municipal, promulga a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei dispõe sobre a necessidade de orientação de prestar socorro aos animais atropelados no Município de Divinópolis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Poder Público do Município de Divinópolis encarregado de promover campanhas educativas esclarecendo a importância de prestar imediato socorro ao animal atropelado ou, não podendo fazê-lo diretamente, solicitar auxílio da autoridade pública.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 08 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.430, de 8 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09429",
+   "short": "Lei 9429/2024",
+   "title": "Lei nº 9.429, de 5 de julho de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20213",
+   "first_law": "lei-2024-09429",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-08",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20213/lei_no_9429.2024_-_altera_l_6655_-_altera_comportas_semusa.pdf",
+     "sha256": "38abd1f5a2774cc77a3d7d1945fea747383d79e6a2f84058aa0c62086ba67273",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.429, DE 05 DE JULHO DE 2024.\nAltera quantitativo de vagas constante no ANEXO III-II - ÁREA DA SAÚDE da Lei nº 6.655/07, que \"dispõe sobre o Plano de Cargos e Salários dos Servidores do Município de Divinópolis\".\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterado o quantitativo de vagas dos cargos abaixo relacionados, constantes no ANEXO III-II - ÁREA DA SAÚDE da Lei nº 6.655, de 01 de novembro de 2007, passando a vigorar com a seguinte redação:\nANEXO III-II ÁREA DA SAÚDE\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 05 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.429, de 5 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09427",
+   "short": "Lei 9427/2024",
+   "title": "Lei nº 9.427, de 4 de julho de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20207",
+   "first_law": "lei-2024-09427",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20207/lei_no_9427.2024_-_altera_l_8268_-_feira_de_artes_e_antiguidades.pdf",
+     "sha256": "189799490c9bcdf48190dfcb3437a6fd5c095c9a54286805b939956f58cf23ac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.427, DE 04 DE JULHO DE 2024.\nAltera os arts. 1º e 11 e acrescenta o art. 12 à Lei nº 8.268/2017, que dispõe sobre a criação da \"Feira Cultural de Artes, Artesanato, Antiguidades, Gastronomia e Lazer no município de Divinópolis e dá outras providências\".\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 1º da Lei nº 8.268/2017, passa a vigorar com a seguinte redação:\n\"Art. 1º Fica criada a \"Feira Cultural de Artes, Artesanato, Antiguidades, Gastronomia e Lazer\" do Município de Divinópolis, destinada a promover todas as manifestações culturais ligadas às artes, ao artesanato, às antiguidades, à gastronomia e ao lazer, objetivando a troca, venda ou exposição de objetos antigos e também trabalhos produzidos pelos artistas, artesãos e colecionadores locais.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Altera a redação do art. 11 da Lei nº 8.268/2017, que passa a vigorar com a seguinte redação:\n\"Art. 11. O Poder Executivo regulamentará por decreto a presente Lei, no que couber.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica acrescido o art. 12 à Lei nº 8.268/2017, com a seguinte redação:\n\"Art. 12. Esta Lei entra em vigor na data de sua publicação.\"\nDivinópolis, 04 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.427, de 4 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09426",
+   "short": "Lei 9426/2024",
+   "title": "Lei nº 9.426, de 4 de julho de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20206",
+   "first_law": "lei-2024-09426",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20206/lei_no_9426.2024_-_credito_adicional_camara.pdf",
+     "sha256": "0f2f6cf2a274be88272174a1e6f72d5319ed115d1abcd27e9e4969791e040b26",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.426, DE 04 DE JULHO DE 2024.\nAutoriza o Poder Executivo a abrir na Câmara Municipal de Divinópolis, o crédito adicional suplementar no montante de R$ 3.588.000,00 (três milhões, quinhentos e oitenta e oito mil reais).\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a abrir na Câmara Municipal de Divinópolis, o Crédito Adicional Suplementar no montante de R$ 3.588.000,00 (três milhões, quinhentos e oitenta e oito mil reais), a fim de atender as seguintes despesas:\n01.01.01.01.031.0001.1000 - MODERNIZAÇÃO DE INFRAESTRUTURA FÍSICA E DE EQUIPAMENTOS 4.4.90.51.00 - Fonte 1500 - Obras e Instalações ....................................................... R$ 2.400.000,00 01.01.01.01.031.0001.2001 - MANUTENÇÃO DAS ATIVIDADES COM GABINETES DOS VEREADORES 3.1.91.13.00 - F. 0017 - Fonte 1500 - Obrigações Patronais. ........................................... R$ 10.000,00 01.01.01.01.122.0001.2000 - MANUTENÇÃO DAS ATIVIDADES COM PARLAMENTARES.\n3.1.90.11.00 - F. 0009 - Fonte 1500 - Vencimentos e Vantagens Fixas-Pessoal Civil .... R$ 225.000,00 3.1.90.13.00 - F. 0010 - Fonte 1500 - Obrigações Patronais ............................................ R$ 13.000,00 3.1.91.13.00 - F. 0011 - Fonte 1500 - Obrigações Patronais. ............................................ R$60.000,00 01.01.01.01.122.0001.2002 - MANUTENÇÃO DAS ATIVIDADES ADMINISTRATIVAS 3.1.90.11.00 - F. 0019 - Fonte 1500 - Vencimentos e Vantagens Fixas-Pessoal Civil .... R$ 460.000,00 3.1.91.13.00 - F. 0021 - Fonte 1500 - Obrigações Patronais. ........................................... R$ 20.000,00 3.3.90.40.00 - F. 0029 - Fonte 1500 - Serviços De Tecnologia da Informação e Comunicação...................................................................................................................R$ 30.000,00 01.01.01.01.122.0001.2003 - MANUTENÇÃO DAS ATIVIDADES OPERACIONAIS 3.3.90.39.00 - F. 0028 - Fonte 1500 - Outros Serviços De Terceiros - Pessoa Jurídica........R$ 20.000,00 01.01.01.01.331.0001.2005 - MANUTENÇÃO DAS DESPESAS COM AUXILIOS 3.3.90.46.00 - F. 0032 - Fonte 1500 - Auxílio-Alimentação ............................................ R$ 350.000,00 Total ................................................................................................................... R$ 3.588.000,00\nParágrafo único: São os seguintes os recursos necessários à abertura do crédito adicional suplementar mencionado no caput 01.01.01.01.031.0001.1000 - MODERNIZAÇÃO DE INFRAESTRUTURA FÍSICA E DE EQUIPAMENTOS 4.4.90.52.00 - F. 0007 - Fonte 1500 - Equipamentos e Material Permanente .............. R$ 453.000,00 4.4.90.61.00 - F. 0008 - Fonte 1500 - Aquisição de Imóveis ....................................... R$ 3.000.000,00 01.01.01.01.122.0001.2002 - MANUTENÇÃO DAS ATIVIDADES ADMINISTRATIVAS 3.3.90.37.00 - F. 0027 - Fonte 1500 - Locação De Mão-de-Obra ..................................... R$ 60.000,00 01.01.01.01.122.0001.2003 - MANUTENÇÃO DAS ATIVIDADES OPERACIONAIS 3.3.90.92.00 - F. 0030 - Fonte 1500 - Despesas de Exercícios Anteriores ....................... R$ 15.000,00 01.01.01.01.131.0001.2004 - MANUTENÇÃO DAS ATIVIDADES DE COMUNICAÇÃO, IMPRENSA E PUBLICIDADE 3.3.90.39.00 - F. 0031 - Fonte 1500 - Outros Serviços de Terceiros - Pessoa Jurídica .... R$ 60.000,00 Total ................................................................................................................... R$ 3.588.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Este crédito vigorará até 31/12/2024.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nDivinópolis, 04 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.426, de 4 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09425",
+   "short": "Lei 9425/2024",
+   "title": "Lei nº 9.425, de 4 de julho de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20205",
+   "first_law": "lei-2024-09425",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20205/lei_no_9425.2024_-_altera_l_9327_-_subvencoes.pdf",
+     "sha256": "f8176569eb15b9f17f00a5e1e4c9eb420d4d79c8e4d03c76b90543abb90b9288",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.425, DE 04 DE JULHO DE 2024.\nAltera a Lei nº 9.327, de 29 de dezembro de 2023, que autoriza concessão de subvenções, auxílios financeiros e contribuições e contém outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O tópico \"Manutenção das Atividades de Assistência Ambulatorial e Hospitalar (Terceiros)\", a marcação referente ao \"Hospital São João de Deus\", e o valor total disposto no art. 1º da Lei 9.327/23 passam a vigorar com a seguinte redação:\n\"Art. 1º (...) Manutenção das Atividades de Assistência Ambulatorial e Hospitalar (Terceiros)..............................................................................44.873.140,76 (...) - Hospital São João de Deus......................................................1.910.560,53 (...) TOTAL..............................................................................R$ 81.554.292,11\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 04 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.425, de 4 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09424",
+   "short": "Lei 9424/2024",
+   "title": "Lei nº 9.424, de 4 de julho de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20204",
+   "first_law": "lei-2024-09424",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20204/lei_no_9424.2024_-_credito_adicional_semusa.pdf",
+     "sha256": "b7d55e0fb7f80d6fa6779cc44f716e38e5b9c63a591eae0385e944a71d98e541",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.424, DE 04 DE JULHO DE 2024.\nAutoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o crédito adicional suplementar no montante de R$ 5.565.460,00 (cinco milhões, quinhentos e sessenta e cinco mil, quatrocentos e sessenta reais).\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a abrir na Secretaria Municipal de Saúde, o Crédito Adicional Suplementar no montante de R$ 5.565.460,00 (cinco milhões, quinhentos e sessenta e cinco mil, quatrocentos e sessenta reais), a fim de atender as seguintes despesas 02.12.02.10.302.0007.2811 -MANUTENÇÃO DAS ATIVIDADES DE ASSISTÊNCIA AMBULATORIAL E HOSPITALAR (TERCEIROS) 3.3.90.39.00 - F. 1129 - Fonte 1600 - Outros Serviços de Terceiros - Pessoa Jurídica........................................................................................................................R$ 4.700.000,00 4.4.50.41.00 - F. 1133 - Fonte 1621 - Contribuições ...................................................... R$ 865.460,00 Total ................................................................................................................... R$ 5.565.460,00\nParágrafo único: São os seguintes os recursos necessários à abertura do crédito adicional suplementar mencionado no caput:\n02.12.02.10.302.0007.2811 -MANUTENÇÃO DAS ATIVIDADES DE ASSISTÊNCIA AMBULATORIAL E HOSPITALAR (TERCEIROS) 3.3.90.92.00 - F. 1131 - Fonte 1600 - Despesas de Exercícios Anteriores .................. R$ 4.700.000,00 3.3.90.92.00 - F. 1131 - Fonte 1621 - Despesas de Exercícios Anteriores ..................... R$ 865.460,00 Total ................................................................................................................... R$ 5.565.460,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Este crédito vigorará até 31/12/2024.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nDivinópolis, 04 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.424, de 4 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09421",
+   "short": "Lei 9421/2024",
+   "title": "Lei nº 9.421, de 3 de julho de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20201",
+   "first_law": "lei-2024-09421",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20201/lei_no_9421.2024_-_denominacao_de_rua_-_magno_morais.pdf",
+     "sha256": "cc9d1c94f8e6568b5b1105e638d80261ca7b124fbf59359de8ff8f5ee100ca4d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.421, DE 03 DE JULHO DE 2024.\nDenomina \"Magno Miguel de Morais\" o Complexo Esportivo localizado no Bairro Dona Rosa, neste Município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado \"Magno Miguel de Morais\" o Complexo Esportivo localizado no Bairro Dona Rosa, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, Companhia de Saneamento de Minas Gerais - COPASA, companhia Energética de Minas Gerais - CEMIG, empresas de telefonia e Cartórios de Registro de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 03 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.421, de 3 de julho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-09419",
+   "short": "Lei 9419/2024",
+   "title": "Lei nº 9.419, de 24 de junho de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20189",
+   "first_law": "lei-2024-09419",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-26",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20189/lei_no_9419.2024_-_denominacao_de_rua_-_vicentina_de_castro.pdf",
+     "sha256": "c9e897dd9edb41ca540b36b5f52e093b7697ac8ac9841ad4895c86623590dccd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.419, DE 24 DE JUNHO DE 2024.\nDispõe sobre a denominação da Rua \"Um\", situada no Bairro Chácaras Samambaia, neste município, com o nome de \"Vicentina de Castro Gonçalves\".\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Vicentina de Castro Gonçalves\" a Rua \"Um\", situada no Bairro Chácaras Samambaia, neste município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, Companhia de Saneamento de Minas Gerais - COPASA, companhia Energética de Minas Gerais - CEMIG, empresas de telefonia e Cartórios de Registro de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, de 24 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.419, de 24 de junho de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
