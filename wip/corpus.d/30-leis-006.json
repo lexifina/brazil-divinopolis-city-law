@@ -1,0 +1,2504 @@
+{
+ "country": {
+  "code": "BR-MG-DIVINOPOLIS",
+  "name": "Divinópolis",
+  "slug": "brazil-divinopolis-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Divinópolis (SAPL)",
+   "email": "sapl@divinopolis.mg.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Divinópolis, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.divinopolis.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Divinópolis, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Divinópolis, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.divinopolis.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "42 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2025-09562": {
+   "label": "Lei nº 9.562, de 8 de julho de 2025",
+   "title": "Altera a Lei nº 9.313, de 14 de dezembro de 2023, que \"Autoriza a doação de imóvel de propriedade do Município ao SINVESD - Sindicato da Indústria e do Vestuário de Divinópolis.\"",
+   "kind": "law",
+   "enacted": "2025-07-08",
+   "published": "2025-07-11",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21129",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09561": {
+   "label": "Lei nº 9.561, de 8 de julho de 2025",
+   "title": "Dispõe sobre a capina química, no município de Divinópolis.",
+   "kind": "law",
+   "enacted": "2025-07-08",
+   "published": "2025-07-11",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21128",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09560": {
+   "label": "Lei nº 9.560, de 3 de julho de 2025",
+   "title": "Dispõe sobre o uso da tecnologia de QR Code, instituindo o Programa QR Code Divino para fins informativos e publicitários do município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-07-03",
+   "published": "2025-07-07",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21104",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09559": {
+   "label": "Lei nº 9.559, de 3 de julho de 2025",
+   "title": "Denomina \"Jadir Marra da Silva\" o novo Centro de Atendimento Transitório Animal, localizado na rodovia Divinópolis - Carmo do Cajuru, km 6, estrada de acesso às Chácaras Beira Rio, sentido Getsêmani.",
+   "kind": "law",
+   "enacted": "2025-07-03",
+   "published": "2025-07-07",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21103",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09558": {
+   "label": "Lei nº 9.558, de 3 de julho de 2025",
+   "title": "Dispõe sobre a criação do Programa Municipal de Aquisição de Alimentos (PAA) no Município de Divinópolis/MG, em conformidade com a Lei Federal nº14.628/2023, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-07-03",
+   "published": "2025-07-07",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21102",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09557": {
+   "label": "Lei nº 9.557, de 3 de julho de 2025",
+   "title": "Dispõe sobre medidas de prevenção e combate ao assédio sexual nos meios de transporte coletivo no município de Divinópolis/MG.",
+   "kind": "law",
+   "enacted": "2025-07-03",
+   "published": "2025-07-07",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21101",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09556": {
+   "label": "Lei nº 9.556, de 3 de julho de 2025",
+   "title": "Institui e inclui no Calendário Oficial do Município de Divinópolis o \"Encontro Nacional de Motociclistas - Divina Motofest\", a ser realizado anualmente no mês de julho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-07-03",
+   "published": "2025-07-07",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21100",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09555": {
+   "label": "Lei nº 9.555, de 3 de julho de 2025",
+   "title": "Autoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o Crédito Adicional Suplementar no montante de R$ 16.278.368,30 (dezesseis milhões, duzentos e setenta e oito mil, trezentos e sessenta e oito reais e trinta centavos).",
+   "kind": "law",
+   "enacted": "2025-07-03",
+   "published": "2025-07-07",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21099",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09554": {
+   "label": "Lei nº 9.554, de 24 de junho de 2025",
+   "title": "Denomina \"Hendricus Antonius Walenkamp\" o \"Complexo Esportivo Nova Holanda\", situado no Bairro Nova Holanda.",
+   "kind": "law",
+   "enacted": "2025-06-24",
+   "published": "2025-06-27",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21078",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09553": {
+   "label": "Lei nº 9.553, de 24 de junho de 2025",
+   "title": "Denomina \"Hérico de Oliveira\" a Rua \"Dezoito\", localizada no Bairro Golden Sul, neste Município.",
+   "kind": "law",
+   "enacted": "2025-06-24",
+   "published": "2025-06-27",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21077",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09552": {
+   "label": "Lei nº 9.552, de 17 de junho de 2025",
+   "title": "Denomina \"Estevão Bechelane\" a Rua 21, no bairro Golden Sul, neste Município.",
+   "kind": "law",
+   "enacted": "2025-06-17",
+   "published": "2025-06-26",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21075",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09551": {
+   "label": "Lei nº 9.551, de 17 de junho de 2025",
+   "title": "Denomina Celso Corrêa de Souza o Complexo Esportivo Serra Verde, situado no Bairro Serra Verde",
+   "kind": "law",
+   "enacted": "2025-06-17",
+   "published": "2025-06-19",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21068",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09548": {
+   "label": "Lei nº 9.548, de 12 de junho de 2025",
+   "title": "Institui o Programa Municipal de Incentivo ao Emprego e à Reinserção Social de Dependentes Químicos.",
+   "kind": "law",
+   "enacted": "2025-06-12",
+   "published": "2025-06-13",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21057",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09547": {
+   "label": "Lei nº 9.547, de 10 de junho de 2025",
+   "title": "Dispõe sobre o procedimento de análise, avaliação e aprovação dos projetos físicos de estabelecimentos de saúde pelo órgão de Vigilância Sanitária do Município de Divinópolis.",
+   "kind": "law",
+   "enacted": "2025-06-10",
+   "published": "2025-06-11",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21050",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09546": {
+   "label": "Lei nº 9.546, de 9 de junho de 2025",
+   "title": "Dispõe sobre a doação de bens móveis de propriedade da Câmara Municipal de Divinópolis para a Prefeitura Municipal de Divinópolis.",
+   "kind": "law",
+   "enacted": "2025-06-09",
+   "published": "2025-06-11",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21047",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09545": {
+   "label": "Lei nº 9.545, de 9 de junho de 2025",
+   "title": "Autoriza o Município de Divinópolis a criar o calendário de manutenção preventiva e limpeza dos cemitérios do Município de Divinópolis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-06-09",
+   "published": "2025-06-11",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21046",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-00244": {
+   "label": "Lei Complementar nº 244, de 9 de junho de 2025",
+   "title": "Institui o Conselho Municipal de Segurança Pública de Divinópolis - COMSEP.",
+   "kind": "law",
+   "enacted": "2025-06-09",
+   "published": "2025-06-11",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21048",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09544": {
+   "label": "Lei nº 9.544, de 6 de junho de 2025",
+   "title": "Dispõe sobre a política municipal de incentivo ao livro e à cultura da leitura de autores, escritores e poetas divinopolitanos, estabelece as suas diretrizes e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-06-06",
+   "published": "2025-06-09",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21041",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09543": {
+   "label": "Lei nº 9.543, de 28 de maio de 2025",
+   "title": "Declara de utilidade pública a \"Lions Clube de Divinópolis Bike\", com sede e foro neste município.",
+   "kind": "law",
+   "enacted": "2025-05-28",
+   "published": "2025-05-29",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21021",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09542": {
+   "label": "Lei nº 9.542, de 28 de maio de 2025",
+   "title": "Revoga o parágrafo único do art. 5º da Lei nº 9.110, de 04 de outubro de 2022, que autoriza o Poder Executivo a criar o Programa de Apoio ao Esporte Amador no Município de Divinópolis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-05-28",
+   "published": "2025-05-29",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21020",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09541": {
+   "label": "Lei nº 9.541, de 28 de maio de 2025",
+   "title": "Autoriza o Poder Executivo a desafetar e a alienar o imóvel público que especifica.",
+   "kind": "law",
+   "enacted": "2025-05-28",
+   "published": "2025-06-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21034",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09540": {
+   "label": "Lei nº 9.540, de 27 de maio de 2025",
+   "title": "Denomina \"Iraci Gualberto Pereira \" a Praça situada entre as ruas Paraná, Guapé e Afrânio Peixoto no Bairro Morada Nova.",
+   "kind": "law",
+   "enacted": "2025-05-27",
+   "published": "2025-05-30",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21019",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09538": {
+   "label": "Lei nº 9.538, de 12 de maio de 2025",
+   "title": "Autoriza o Município de Divinópolis a criar o calendário de manutenção preventiva para as Estradas Rurais do Município de Divinópolis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-05-12",
+   "published": "2025-05-26",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21010",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09537": {
+   "label": "Lei nº 9.537, de 12 de maio de 2025",
+   "title": "Atribui zoneamento de uso e ocupação do solo aos lotes que menciona, localizados no Bairro Dona Ceci.",
+   "kind": "law",
+   "enacted": "2025-05-12",
+   "published": "2025-05-26",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21009",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09535": {
+   "label": "Lei nº 9.535, de 12 de maio de 2025",
+   "title": "Autoriza o Poder Executivo a celebrar parceria com empresas provedoras de internet para disponibilização gratuita de Wi-fi em praças públicas para uso do público, bem como, para uso em câmeras de segurança, mediante contrapartida publicitária, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-05-12",
+   "published": "2025-05-26",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21007",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09534": {
+   "label": "Lei nº 9.534, de 12 de maio de 2025",
+   "title": "Determina, no Município de Divinópolis, que as unidades de saúde credenciadas no Sistema Único de Saúde - SUS, bem como as da rede privada, ofereçam leito separado para as pessoas que gestaram natimorto e gestantes com óbito fetal.",
+   "kind": "law",
+   "enacted": "2025-05-12",
+   "published": "2025-05-23",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21006",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09533": {
+   "label": "Lei nº 9.533, de 6 de maio de 2025",
+   "title": "Dispõe sobre a instalação e o fornecimento gratuito de tomadas e/ou totens para o carregamento de celulares e e/ou dispositivos móveis e também o fornecimento de internet Wi-Fi tecnologia de rede sem fio no Terminal Rodoviário Joaquim Martins Lara podendo estender para outros órgão públicos do município.",
+   "kind": "law",
+   "enacted": "2025-05-06",
+   "published": "2025-05-12",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20964",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09532": {
+   "label": "Lei nº 9.532, de 6 de maio de 2025",
+   "title": "Autoriza a Criação da Casa de Apoio ao Terceiro Setor no Município de Divinópolis.",
+   "kind": "law",
+   "enacted": "2025-05-06",
+   "published": "2025-05-12",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20965",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09531": {
+   "label": "Lei nº 9.531, de 6 de maio de 2025",
+   "title": "Dispõe sobre a reversão do imóvel objeto da doação tratada na Lei nº 6.165, de 10 de maio de 2005, ao patrimônio imobiliário municipal.",
+   "kind": "law",
+   "enacted": "2025-05-06",
+   "published": "2025-05-12",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20966",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09529": {
+   "label": "Lei nº 9.529, de 28 de abril de 2025",
+   "title": "Autoriza o Poder Executivo Municipal a instituir o Serviço de Atendimento Especial de Transporte de Pacientes em tratamento dentro do município de Divinópolis, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-04-28",
+   "published": "2025-05-02",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20952",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09528": {
+   "label": "Lei nº 9.528, de 28 de abril de 2025",
+   "title": "Altera a Lei nº 8.265/2017, que dispõe sobre os eventos de incentivo e viabilização da realização de atividades de lazer, de cultura e esportivas no leito de vias públicas urbanas locais, por meio do estabelecimento de seus trechos denominados \"Ruas de Lazer\" e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-04-28",
+   "published": "2025-05-02",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20951",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09526": {
+   "label": "Lei nº 9.526, de 14 de abril de 2025",
+   "title": "Autoriza servidão administrativa de interesse público.",
+   "kind": "law",
+   "enacted": "2025-04-14",
+   "published": "2025-04-17",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20931",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09525": {
+   "label": "Lei nº 9.525, de 14 de abril de 2025",
+   "title": "Declara de utilidade pública a \"PROBAR - Instituto de Educação, Cultura e Pesquisa\", com sede e foro neste município.",
+   "kind": "law",
+   "enacted": "2025-04-14",
+   "published": "2025-04-17",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20930",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09524": {
+   "label": "Lei nº 9.524, de 11 de abril de 2025",
+   "title": "Institui o Projeto \"Meu Kit Escolar\", que consiste na distribuição anual de kits de material escolar às crianças que estão matriculadas nas escolas públicas municipais.",
+   "kind": "law",
+   "enacted": "2025-04-11",
+   "published": "2025-04-15",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20929",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09523": {
+   "label": "Lei nº 9.523, de 11 de abril de 2025",
+   "title": "Dispõe sobre a afetação da área pública que menciona.",
+   "kind": "law",
+   "enacted": "2025-04-11",
+   "published": "2025-04-15",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20928",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09522": {
+   "label": "Lei nº 9.522, de 1 de abril de 2025",
+   "title": "Altera a Lei 7.441, de 06 de dezembro de 2011, que autoriza o Poder Executivo a doar, com encargos, imóvel de propriedade do Município e transferir posse de outro imóvel, para a Mitra Diocesana de Divinópolis.",
+   "kind": "law",
+   "enacted": "2025-04-01",
+   "published": "2025-04-03",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20914",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09521": {
+   "label": "Lei nº 9.521, de 1 de abril de 2025",
+   "title": "Dispõe sobre a obrigatoriedade de autorização dos pais ou representantes legais para a realização de procedimentos abortivos em adolescentes nos hospitais e outros estabelecimentos da rede municipal de saúde e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-04-01",
+   "published": "2025-04-03",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20913",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09520": {
+   "label": "Lei nº 9.520, de 1 de abril de 2025",
+   "title": "Autoriza a intervenção em imóveis privados, para garantir a segurança em vias públicas.",
+   "kind": "law",
+   "enacted": "2025-04-01",
+   "published": "2025-04-03",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20912",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09519": {
+   "label": "Lei nº 9.519, de 1 de abril de 2025",
+   "title": "Denomina \"Antônio Clementino Pereira\", a Rua Um, entre a Rua João Evaristo da Silva e a Rua Dois, no Bairro Totonho Carvalho, neste Município.",
+   "kind": "law",
+   "enacted": "2025-04-01",
+   "published": "2025-04-03",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20911",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09518": {
+   "label": "Lei nº 9.518, de 24 de março de 2025",
+   "title": "Autoriza o Poder Executivo a implantar o Programa denominado \"Pit Stop Bike\" nas vias públicas do Município de Divinópolis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-03-24",
+   "published": "2025-03-28",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20910",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09517": {
+   "label": "Lei nº 9.517, de 24 de março de 2025",
+   "title": "Denomina \"João França de Oliveira\" a Rua Dois, entre a Rua Um e a Rua Pedro Ferreira de Morais, no Bairro Totonho Carvalho, neste Município.",
+   "kind": "law",
+   "enacted": "2025-03-24",
+   "published": "2025-03-28",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20909",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-09516": {
+   "label": "Lei nº 9.516, de 20 de março de 2025",
+   "title": "Autoriza o Município de Divinópolis a criar o calendário de manutenção preventiva para os espaços públicos voltados ao Esporte e Lazer e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-03-20",
+   "published": "2025-03-24",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20865",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-09562",
+   "short": "Lei 9562/2025",
+   "title": "Lei nº 9.562, de 8 de julho de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21129",
+   "first_law": "lei-2025-09562",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-11",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21129/lei_no_9562.2025_-_altera_l_9313-23_doacao_imovel_sinvesd_1.pdf",
+     "sha256": "8f5d8b5b6c12b3f680355b4a9a44e272101d125cf847b638655fddcebf34fd75",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.562, DE 08 DE JULHO DE 2025 Altera a Lei nº 9.313, de 14 de dezembro de 2023, que autoriza a doação de imóvel de propriedade do Município ao Sindicato da Indústria do Vestuário de Divinópolis - SINVESD.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 1º da Lei nº 9.313/2023, passa a vigorar com a seguinte redação:\n\"Art. 1º Fica o Poder Executivo autorizado a doar imóvel constituído pelo lote 135, quadra 046, zona 19, com área de 3.192,80 m², situado na Rua Rio Abaixo, Bairro Santa Clara, zona urbana desta cidade, havido da matrícula nº 87.088, livro nº 2, do Cartório de Registro de Imóveis local, ao Sindicato da Indústria e do Vestuário de Divinópolis - SINVESD, CNPJ 23.769.185/0001-07.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O inciso II do art. 2º da Lei nº 9.313/2023, passa a vigorar com a seguinte redação:\n\"Art. 2º (...)\nII - destinação da edificação mencionada no inciso I para atendimento das atividades próprias do donatário, para funcionamento de sua sede, visando à oferta de formação profissional e atividades de fomento ao setor confeccionista, com reserva do 2º e do 3º pavimentos, assegurada a necessária implantação de mecanismos próprios à acessibilidade, como elevador, dentre outros, ao uso exclusivo e permanente do doador, Município de Divinópolis, de forma não onerosa, para funcionamento de equipamentos públicos de interesse da Administração Municipal, como sede de biblioteca pública, centro/sala de apoio ao turista, planejamento e atividades para fomento do empreendedorismo, dentre outros;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O inciso II do art. 3º da Lei nº 9.313/2023, passa a vigorar com a seguinte redação:\n\"Art. 3º (…)\nII - não for concluída a edificação e dada à destinação prevista no art. 2º até o dia 31 de dezembro de 2026;\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Ficam revogados os §§ 1º e 2º do art. 1º da Lei nº 9.313/2023.\nDivinópolis, 08 de julho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.562, de 8 de julho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09561",
+   "short": "Lei 9561/2025",
+   "title": "Lei nº 9.561, de 8 de julho de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21128",
+   "first_law": "lei-2025-09561",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-11",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21128/lei_no_9561.2025_-_capina_quimica_1.pdf",
+     "sha256": "b18ef1ad540f05a66d873722320f9fa2c3d4da48aa06e51083d5c450e7c7489b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.561, DE 08 DE JULHO DE 2025 Dispõe sobre a capina química no Município de Divinópolis.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizada a utilização de herbicidas para fins de capina química pelo serviço público competente da Prefeitura Municipal de Divinópolis ou por particulares.\nParágrafo único. O herbicida, para uso nos termos do caput, deverá conter registro perante o IBAMA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A aplicação de herbicida, nos termos desta Lei, condiciona-se ao necessário isolamento da área, pelo tempo recomendado pelo fabricante, adotando-se as medidas que garantam condições ideais de segurança, inclusive quanto ao uso de EPIs.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Será admitida a aplicação de herbicida em terrenos baldios, ou seja, onde não houver habitação, nas vias públicas e em locais públicos com controle de acesso, sendo vedada em praças públicas.\nParágrafo único. A aplicação de que trata o caput será permitida, com exclusividade, à Secretaria Municipal responsável pela manutenção urbana no município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica vedado o uso de herbicida, para os fins de que trata esta Lei, no período compreendido entre os meses de novembro a março do ano subsequente, devendo-se observar, em todo caso, a aplicação em prazo não inferior a duas horas antes de precipitações pluviométricas, mediante consulta a previsões meteorológicas pertinentes, durante o planejamento adequado.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nDivinópolis, 08 de julho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.561, de 8 de julho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09560",
+   "short": "Lei 9560/2025",
+   "title": "Lei nº 9.560, de 3 de julho de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21104",
+   "first_law": "lei-2025-09560",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-07",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21104/lei_no_9560.2025_-_programa_qr_code_divino.pdf",
+     "sha256": "829584a357cd0dd44be4cf11bbe1c323eda4eeef5cbb0b4ecba27571bb7a79c6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.560, DE 03 DE JULHO DE 2025 Dispõe sobre o uso da tecnologia de QR Code, institui o \"Programa QR Code Divino\" para fins informativos e publicitários do Município e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Município de Divinópolis autorizado a instituir o Programa QR Code Divino, com o objetivo de facilitar o acesso à informação aos cidadãos, por meio da utilização de códigos QR (QR Codes) que direcionem a conteúdos informativos com linguagem acessível, disponibilizando informações sobre temas turísticos, culturais, ambientais, de saúde, educacionais, relativos a obras públicas e ao uso de recursos públicos, e a outros temas relevantes, em observância ao princípio constitucional da transparência.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Compete ao Poder Executivo, por intermédio dos órgãos competentes, disponibilizar nas páginas eletrônicas vinculadas ao QR Code, informações verídicas e atualizadas, com linguagem clara e com o máximo uso de recursos audiovisuais disponíveis para aumentar a experiência do usuário no acesso à informação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Município fica autorizado a promover a instalação de placas ou adesivos resistentes à água, contendo códigos QR, vinculados a páginas informativas relacionadas ao respectivo local, sendo fixados preferencialmente em:\nI - pontos turísticos urbanos e rurais;\nII - bens de relevante valor histórico, incluindo imóveis tombados;\nIII - locais com informações de educação ambiental;\nIV - praças, prédios públicos, unidades de saúde, hospitais, unidades escolares e outras edificações públicas;\nV - placas indicativas com nomes de ruas;\nVI - placas de obras públicas;\nVII - pontos de ônibus com itinerário e outras informações relacionadas;\nVIII - demais locais considerados de interesse público para fins de difusão de informações aos munícipes e turistas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O QR Code estará disponível nos pontos de informação elencados no art.\n3º, garantindo amplo acesso aos dados por parte dos moradores e visitantes. O mesmo deverá ser instalado em local de fácil visualização e acesso, possibilitando a leitura por meio de dispositivos como celulares, tablets e iPads com câmera, os quais direcionarão o usuário a uma página eletrônica contendo todas as informações relevantes sobre o local, evento, datas, horários, trajetos, contexto histórico, região, entre outros dados, se necessários.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Município poderá utilizar a página eletrônica oficial da Prefeitura Municipal de Divinópolis para hospedar páginas ou subpáginas com os conteúdos vinculados ao Programa QR Code Divino ou, alternativamente, instituir página eletrônica própria e exclusiva para o referido programa.\nParágrafo único. Para fins de divulgação de rotas e percursos relacionados a pontos turísticos, equipamentos públicos e demais locais de interesse, será adotado preferencialmente o serviço Google Maps, por sua ampla utilização e gratuidade, garantindo, assim, maior acessibilidade à população.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Em situações específicas, fica autorizado o Poder Executivo a confeccionar placas rígidas para fixação dos QR Codes nos locais indicados, quando inexistente outro meio adequado de afixação, podendo, ainda, utilizar adesivos de alta visibilidade, em conformidade com os princípios da economicidade e da celeridade administrativa.\nParágrafo único. Os materiais utilizados deverão conter, abaixo do código QR, a inscrição: \"Programa QR Code Divino\", de forma clara e legível ao público, a fim de diferenciar os referidos QR Codes de outros de uso particular.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As despesas decorrentes com a presente Lei correrão por conta de verbas próprias do orçamento vigente, suplementadas, se necessário, ou ainda por meio de parcerias com o setor privado.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 03 de julho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.560, de 3 de julho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09559",
+   "short": "Lei 9559/2025",
+   "title": "Lei nº 9.559, de 3 de julho de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21103",
+   "first_law": "lei-2025-09559",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-07",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21103/lei_no_9559.2025_-_denomina_centro_atendimento_animal_-_jadir_marra.pdf",
+     "sha256": "7fe04795dda4930fa81d74081178415554b3309bab24f74057d907094eaa7e28",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.559, DE 03 DE JULHO DE 2025 Denomina \"Jadir Marra da Silva\" o novo Centro de Atendimento Transitório Animal, localizado na rodovia Divinópolis - Carmo do Cajuru, km 6, estrada de acesso às Chácaras Beira Rio, sentido Getsêmani.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado \"Jadir Marra da Silva\" o novo Centro de Atendimento Transitório Animal localizado na rodovia Divinópolis - Carmo do Cajuru, km 6, estrada de acesso às Chácaras Beira Rio, sentido Getsêmani.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, Companhia de Saneamento de Minas Gerais - COPASA, Companhia Energética de Minas Gerais - CEMIG, empresas de telefonia e Cartórios de Registro de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 03 de julho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.559, de 3 de julho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09558",
+   "short": "Lei 9558/2025",
+   "title": "Lei nº 9.558, de 3 de julho de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21102",
+   "first_law": "lei-2025-09558",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-07",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21102/lei9558_-_atualizada.pdf",
+     "sha256": "2a35b6e1fb00ae2c860700d4a169024c43713e6539c572686f38ea5bdfe41b8b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.558, DE 03 DE JULHO DE 2025 Dispõe sobre a criação do Programa Municipal de Aquisição de Alimentos - PAA no Município de Divinópolis/MG, em conformidade com a Lei Federal nº 14.628/2023, e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa Municipal de Aquisição de Alimentos - PAA no município de Divinópolis/MG, em conformidade com a Lei Federal nº 14.628/2023, com o objetivo de incentivar a agricultura familiar e garantir segurança alimentar e nutricional para a população em situação de vulnerabilidade social.\nParágrafo único. O Programa Municipal de Aquisição de Alimentos de que trata o caput pode ser igualmente denominado Programa de Aquisição de Alimentos da Agricultura Familiar de Divinópolis - PAA-DIV, executado prioritariamente na modalidade de compra com doação simultânea, nos termos da Lei Federal nº 14.628, de 20 de julho de 2023. (AC Lei nº 9.775, de 24/09/2026)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa terá como base os seguintes princípios:\nI - fomento à produção e comercialização de produtos oriundos da agricultura familiar;\nII - promoção do acesso à alimentação adequada e saudável;\nIII - fortalecimento da economia local por meio da geração de renda no meio rural;\nIV - redução do desperdício de alimentos;\nV - priorização da aquisição de produtos agroecológicos e sustentáveis, conforme previsto na Lei Federal nº 14.628/2023.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os alimentos serão adquiridos diretamente dos produtores rurais da agricultura familiar e suas organizações, conforme os critérios definidos pelo Programa, garantindo a destinação de, no mínimo, 30% das compras públicas de gêneros alimentícios para esse segmento, conforme determina a Lei Federal nº 14.628/2023.\n§ 1º Serão considerados beneficiários fornecedores os agricultores familiares e demais enquadrados na Lei Federal nº 11.326, de 24 de julho de 2006, detentores do Cadastro Nacional da Agricultura Familiar (CAF) ou documento equivalente. (AC Lei nº 9.775, de 24/09/2026)\n§ 2º Fica assegurada a prioridade de aquisição dos agricultores familiares residentes e com produção no município de Divinópolis/MG, podendo a aquisição ser estendida a produtores dos municípios limítrofes e da região geográfica imediata caso a oferta local seja insuficiente para atender à demanda da rede municipal. (AC Lei nº 9.775, de 24/09/2026)\n§ 3º Na hipótese de aquisição de produtos orgânicos ou agroecológicos devidamente certificados, o Poder Executivo fica autorizado a conceder acréscimo de até 30% (trinta por cento) sobre o preço de referência praticado para os produtos convencionais, conforme metodologia e disponibilidade orçamentária. (AC Lei nº 9.775, de 24/09/2026)\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os alimentos adquiridos por meio do PAA serão destinados preferencialmente a:\nI - instituições públicas de ensino e creches municipais;\nII - hospitais e unidades de saúde do município;\nIII - núcleos de assistência social, como CRAS e albergues;\nIV - cozinhas solidárias e instituições de apoio à população em situação de insegurança alimentar;\nV - restaurante popular.\nVI - constituição de estoques públicos municipais destinados a ações de abastecimento social e segurança alimentar; (AC Lei nº 9.775, de 24/09/2026)\nVII - atendimento a populações atingidas por situações de emergência ou estado de calamidade pública. (AC Lei nº 9.775, de 24/09/2026)\nParágrafo único. A aquisição de alimentos no âmbito do PAA junto aos fornecedores mencionados no art. 3º, observada a disponibilidade orçamentária e financeira e os demais requisitos previstos em regulamentação própria, poderá ser objeto de dispensa de licitação na forma do art. 4º, da Lei Federal nº 14.628/2023.\n§1º A aquisição de alimentos no âmbito do PAA junto aos fornecedores mencionados no art.\n3º, observada a disponibilidade orçamentária e financeira e os demais requisitos previstos em regulamentação própria, poderá ser objeto de dispensa de licitação na forma do art. 4º, da Lei Federal nº 14.628/2023. (Parágrafo único renumerado pela Lei nº 9.775, de 24/09/2026)\n§ 2º As aquisições individuais por unidade familiar ficam sujeitas ao limite máximo de valor anual a ser estabelecido em regulamento, observados os tetos fixados pelo Grupo Gestor nacional do PAA. (AC Lei nº 9.775, de 24/09/2026)\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Em razão de sua caracterização como programa de segurança alimentar com objetivo de fomento à saúde pública, sua aplicação poderá ser financiada com recursos próprios do município oriundos de emendas individuais impositivas destinadas a ações e serviços públicos de saúde, emendas, convênios, termos de parceria, colaboração e fomento firmados com os governos Estadual e Federal, e parcerias firmadas com a iniciativa privada, respeitadas as diretrizes estabelecidas pela Lei Federal nº 14.628/2023.\nArt. 5º Em razão de sua caracterização como programa de segurança alimentar com objetivo de fomento à saúde pública, sua aplicação poderá ser financiada com recursos próprios do Município, inclusive oriundos de emendas individuais impositivas destinadas a ações e serviços públicos de saúde, convênios e parcerias como colaboração e fomento, dentre outros, firmados com os governos estadual e federal e com entidades privadas, respeitadas as diretrizes estabelecidas pela Lei Federal nº 14.628, de 20 de julho de 2023. (NR Lei nº 9.775, de 24/09/2026)\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A gestão do PAA será de responsabilidade dos órgãos competentes no âmbito da estrutura administrativa do Município, garantindo a transparência e controle social da execução do Programa.\nArt. 6º Fica criado o Grupo Gestor do PAA-DIV, órgão colegiado de caráter deliberativo e paritário, vinculado à Secretaria Municipal de Agronegócios, competente para gerir, acompanhar, fixar preços de referência, estabelecer critérios operacionais e fiscalizar a execução do Programa. (NR Lei nº 9.775, de 24/09/2026)\n§ 1º O Grupo Gestor será composto por representantes de órgãos públicos, bem como por representantes de entidades da sociedade civil organizada e da agricultura familiar. (AC Lei nº 9.775, de 24/09/2026)\n§ 2º A composição específica, o funcionamento e as atribuições detalhadas do Grupo Gestor serão objeto de regulamentação mediante decreto executivo. (AC Lei nº 9.775, de 24/09/2026)\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Enquanto não promovida a regulamentação do PAA no âmbito municipal, serão observados os termos da regulamentação dada à Lei Federal nº 14.628/2023 pelo Decreto nº 11.802/2023.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 03 de julho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.558, de 3 de julho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09557",
+   "short": "Lei 9557/2025",
+   "title": "Lei nº 9.557, de 3 de julho de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21101",
+   "first_law": "lei-2025-09557",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-07",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21101/lei_no_9557.2025_-_prevencao_assedio_transporte_coletivo_e_individual.pdf",
+     "sha256": "8b00db3ab24b65f6cfb64652813fee8ef4f28af7692c15303a59ec3fee0a6df9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.557, DE 03 DE JULHO DE 2025 Dispõe sobre medidas de prevenção ao assédio sexual nos meios de transportes coletivo e individual de passageiros no Município de Divinópolis/MG.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei estabelece medidas de prevenção e combate ao assédio sexual nos meios de transporte coletivo e individual de passageiros no município de Divinópolis, visando garantir a segurança e o respeito a todas as pessoas que utilizam esses serviços.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para fins desta Lei, considera-se assédio sexual qualquer conduta de natureza sexual não consentida que cause constrangimento, intimidação ou ofensa à dignidade da vítima, praticada nos meios de transporte coletivo e individual de passageiros.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São medidas de prevenção ao assédio sexual nos meios de transporte coletivo e individual de passageiros:\nI - realização de campanhas educativas e informativas sobre o tema, com divulgação de informações sobre os tipos de assédio, como denunciar e os canais de atendimento disponíveis;\nII - treinamento e capacitação dos profissionais que atuam nos meios de transporte coletivo, para que saibam identificar e lidar com situações de assédio;\nIII - disponibilização de canais de denúncia acessíveis e eficientes, como telefones, aplicativos e formulários online.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O município de Divinópolis poderá firmar parcerias com outras instituições, como organizações não governamentais e universidades, para desenvolver e implementar ações de combate ao assédio sexual nos meios de transporte coletivo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 03 de julho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.557, de 3 de julho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09556",
+   "short": "Lei 9556/2025",
+   "title": "Lei nº 9.556, de 3 de julho de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21100",
+   "first_law": "lei-2025-09556",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-07",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21100/lei_no_9556.2025_-_encontro_motocicilista_divina_motofest.pdf",
+     "sha256": "b317c0cd90c3a75163e73710ba61544486aea52be3188e4d47bb6a34122451c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.556, DE 03 DE JULHO DE 2025 Institui e inclui no Calendário Oficial do Município de Divinópolis o \"Encontro Nacional de Motociclistas - Divina Motofest\", a ser realizado anualmente no mês de julho, e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído e incluído no Calendário Oficial o \"Encontro Nacional de Motociclistas - Divina Motofest\", devendo ser realizado anualmente no mês de julho, de acordo com a disponibilidade e a programação de eventos do município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O \"Divina Motofest\" é um evento que deverá promover a cultura motociclista, proporcionando entretenimento, lazer e atividades relacionadas a motos, tais como exposições, passeios, shows e outras atrações, visando fomentar a economia local e proporcionar momentos de diversão para a população.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A realização do \"Divina Motofest\" contará com o apoio da União dos Moto Clubes de Divinópolis, com o propósito de realizar um Encontro Nacional de Motociclistas, movimentando o âmbito cultural e turístico do município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo poderá firmar parcerias com entidades privadas, patrocinadores e instituições culturais e turísticas para viabilizar a realização do \"Divina Motofest\", visando maximizar os recursos disponíveis e garantir a qualidade do evento.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 03 de julho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.556, de 3 de julho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09555",
+   "short": "Lei 9555/2025",
+   "title": "Lei nº 9.555, de 3 de julho de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21099",
+   "first_law": "lei-2025-09555",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-07",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21099/lei_no_9555.2025_-_credito_adicional_semusa.pdf",
+     "sha256": "c4e37424150a6c2e30710b994bbdf719a8056d810c3af28d0050f8ebe13d993f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.555, DE 03 DE JULHO DE 2025 Autoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o Crédito Adicional Suplementar no montante de R$ 16.278.368,30 (dezesseis milhões, duzentos e setenta e oito mil, trezentos e sessenta e oito reais e trinta centavos).\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a abrir na Secretaria Municipal de Saúde, o Crédito Adicional Suplementar no montante de R$ 16.278.368,30 (dezesseis milhões, duzentos e setenta e oito mil, trezentos e sessenta e oito reais e trinta centavos), a fim de atender as seguintes despesas:\n02.12.02.10.122.0002.2802 - MANUTENÇÃO DOS SERVIÇOS ADMINISTRATIVOS E GESTÃO DO FUNDO MUNICIPAL DE SAÚDE 3.1.90.11.00 - F. 1012 - Fonte 2621 - Vencimentos e Vantagens Fixas - Pessoal Civil………………………………...……………………..…………………………………………..R$ 443.949,62 3.3.90.30.00 - F. 1019 - Fonte 2621 - Material de Consumo…………..………..R$ 50.000,00 3.3.90.39.00 - F. 1024 - Fonte 2621 - Outros serviços de terceiros - Pessoa Jurídica………………………………………………………………………………………………..R$ 320.000,00 3.3.90.40.00 - F. 1025 - Fonte 2621 - Serviços de Tecnologia da Informação e Comunicação………………………………………………………………...………………….R$ 100.000,00 4.4.90.52.00 - F. 1030 - Fonte 2621 - Equipamentos e Material Permanente…………………………………………………………………………………….….R$ 100.000,00 02.12.02.10.301.0007.1800 - REFORMA/CONSTRUÇÃO DE UNIDADES DESTINADAS A ATENÇÃO PRIMÁRIA E PROGRAMAS ESTRATÉGIA SAÚDE DA FAMÍLIA 4.4.90.51.00 - F. 1072 - Fonte 2621 - Obras e Instalações………………...R$ 1.176.215,57 02.12.02.10.301.0007.2819 - IMPLANTAÇÃO E MANUTENÇÃO DOS PROGRAMAS DA ATENÇÃO PRIMÁRIA 3.3.90.30.00 - F. 1080 - Fonte 2621 - Material de Consumo…………………..R$ 558.347,35 4.4.90.52.00 - F. 1093 - Fonte 2621 - Equipamentos e Material Permanente……………………………………………………………………………………...R$ 782.537,02 02.12.02.10.302.0007.2807 - IMPLANTAÇÃO E MANUTENÇÃO DOS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA 3.3.93.34.00 - F. 1128 - Fonte 2621 - Outras Desp. de Pessoal Decorrentes de Contratos……………………………………………………………………………..………….R$ 1.109.275,67 02.12.02.10.302.0007.2808 - IMPLANTAÇÃO E MANUTENÇÃO DOS SERVIÇOS ESPECIALIZADOS 3.3.90.30.00 - F. 1139 - Fonte 2621 - Material de Consumo…………………R$ 230.967,84 3.3.90.39.00 - F. 1145 - Fonte 2621 - Outros serviços de terceiros - Pessoa Jurídica……………………………………………………………………………………………...R$ 158.833,69 3.3.90.93.00 - F. 1151 - Fonte 2621 - Indenizações e Restituições………..R$ 572.090,49 4.4.90.52.00 - F. 1152 - Fonte 2621 - Equipamentos e Material Permanente…………………………………………………………………………………...R$ 1.999.555,56 02.12.02.10.302.0007.2811 - MANUTENÇÃO DAS ATIVIDADES DE ASSISTÊNCIA AMBULATORIAL E HOSPITALAR (TERCEIROS) 3.3.50.41.00 - F. 1159 - Fonte 2621 - Contribuições…………………………………….R$ 372,41 3.3.90.39.00 - F. 1163 - Fonte 2621 - Outros Serviços de Terceiros - Pessoa Jurídica……………………………………………………………………..…………………..…R$ 2.140.821,82 3.3.90.92.00 - F. 1165 - Fonte 2621 - Despesas de Exercícios Anteriores…………………………………………………………………………………………..R$ 274.481,68 3.3.93.39.00 - F. 1167 - Fonte 2621 - Outros Serviços de Terceiros - Pessoa Jurídica……..…………………………………………………………………..…………………R$ 2.556.344,99 02.12.02.10.303.0007.1803 - CONSTRUÇÃO E REFORMA DE UNIDADES DE ASSISTÊNCIA FARMACÊUTICA 3.3.90.32.00 - F. 1182 - Fonte 2621 - Material, Bem Ou Serviço Para Distrib.\nGratuita………………………………………………………………………………..………….…R$ 930.044,78 02.12.02.10.304.0007.2813 - MANUTENÇÃO DAS ATIVIDADES DA VIGILÂNCIA SANITÁRIA 3.3.90.30.00 - F. 1201 - Fonte 2621 - Material de Consumo…………………..R$ 293.791,80 3.3.90.39.00 - F. 1205 - Fonte 2621 - Outros Serviços de Terceiros - Pessoa Jurídica………………………………………………………………………………………………R$ 210.000,00 4.4.90.52.00 - F. 1212 - Fonte 2621 - Equipamentos e Material Permanente…………………………………………………………………………………….….R$ 100.000,00 02.12.02.10.305.0007.2815 - MANUTENÇÃO DAS ATIVIDADES DE VIGILÂNCIA AMBIENTAL E EPIDEMIOLÓGICA 3.1.90.11.00 - F. 1232 - Fonte 2621 - Vencimentos e Vantagens Fixas - Pessoal Civil……………………………………………………………………………………………………..R$ 622.277,79 3.3.90.30.00 - F. 1238 - Fonte 2621 - Material de Consumo…..…………...R$ 100.000,00 3.3.90.39.00 - F. 1244 - Fonte 2621 - Outros Serviços de Terceiros - Pessoa Jurídica…………………………………………………………………………………………..…..R$ 816.000,00 4.4.90.52.00 - F. 1251 - Fonte 2621 - Equipamentos e Material Permanente………………………………………………………………………………………..R$ 632.460,22 Total………………………………………………………………………………………….R$ 16.278.368,30\nParágrafo único: Nos termos do art. 43 da Lei 4.320/64, para fazer face às despesas de que trata o caput, fica utilizado o superávit financeiro apurado pelas contas vinculadas do exercício anterior, sendo que o Grupo da Fonte e Destinação de Recursos é 2 (dois), de acordo com a Instrução Normativa nº 05/2011, Anexo III do TCEMG.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Este crédito vigorará até 31/12/2025.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nDivinópolis, 03 de julho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.555, de 3 de julho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09554",
+   "short": "Lei 9554/2025",
+   "title": "Lei nº 9.554, de 24 de junho de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21078",
+   "first_law": "lei-2025-09554",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-27",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21078/lei_no_9554.2025_-_denominacao_complexo_esportivo_b_nova_holanda_-_hendricus_antonius_1.pdf",
+     "sha256": "c0d9ce680b8a4a2dea97cc7f2cd47563b7535139b52d0b0c90b7a57261ce4796",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.554, DE 24 DE JUNHO DE 2025 Denomina \"Hendricus Antonius Walenkamp\" o Complexo Esportivo, situado no Bairro Nova Holanda.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado \"Hendricus Antonius Walenkamp\" o Complexo Esportivo, situado no Bairro Nova Holanda neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, à Companhia de Saneamento de Minas Gerais - COPASA, à Companhia Energética de Minas Gerais - CEMIG, às empresas de telefonia e aos Cartórios de Registro de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Essa Lei entra em vigor na data de sua publicação.\nDivinópolis, 24 de junho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.554, de 24 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09553",
+   "short": "Lei 9553/2025",
+   "title": "Lei nº 9.553, de 24 de junho de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21077",
+   "first_law": "lei-2025-09553",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-27",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21077/lei_no_9553.2025_-_denominacao_de_rua_-_herico_de_oliveira.pdf",
+     "sha256": "1dfb7eb0c419ed919587bcfe374ed57e0d0c8f36e9580cb23fa84e9b0de60daf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.553, DE 24 DE JUNHO DE 2025 Denomina \"Hérico de Oliveira\" a Rua \"Dezoito\", localizada no Bairro Golden Sul, neste Município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Hérico de Oliveira\" a Rua \"Dezoito\", localizada no Bairro Golden Sul, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, à Companhia de Saneamento de Minas Gerais - COPASA, à Companhia Energética de Minas Gerais - CEMIG, às empresas de telefonia e aos Cartórios de Registro de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Essa Lei entra em vigor na data de sua publicação.\nDivinópolis, 24 de junho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.553, de 24 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09552",
+   "short": "Lei 9552/2025",
+   "title": "Lei nº 9.552, de 17 de junho de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21075",
+   "first_law": "lei-2025-09552",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-26",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21075/lei_no_9552.2025_-_denominacao_de_rua_-_estevao_bechelane.pdf",
+     "sha256": "a7be13c337b59dbb92f461cd9ff2e7c0ae2ead842e7e64a58d51fef0abe3a538",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.552, DE 17 DE JUNHO DE 2025 Denomina \"Estevão Bechelane\" a Rua 21, no bairro Golden Sul, neste Município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Estevão Bechelane\", a Rua 21, no bairro Golden Sul, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, à Companhia de Saneamento de Minas Gerais - COPASA, à Companhia Energética de Minas Gerais - CEMIG, às empresas de telefonia e aos Cartórios de Registro de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Essa Lei entra em vigor na data de sua publicação.\nDivinópolis, 17 de junho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.552, de 17 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09551",
+   "short": "Lei 9551/2025",
+   "title": "Lei nº 9.551, de 17 de junho de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21068",
+   "first_law": "lei-2025-09551",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-19",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21068/lei_no_9551.2025_-_denominacao_complexo_esportivo_no_serra_verde_-_celso_correa_de_souza.pdf",
+     "sha256": "445e25efdf2a43309efcc2aea649e90dbb1adde873236026cf1d1cb252c9b5ac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.551, DE 17 DE JUNHO DE 2025 Denomina \"Celso Corrêa de Souza\", o complexo esportivo situado no Bairro Serra Verde.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado \"Celso Corrêa de Souza\", o complexo esportivo situado no Bairro Serra Verde, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, à Companhia de Saneamento de Minas Gerais - COPASA, à Companhia Energética de Minas Gerais - CEMIG, às empresas de telefonia e aos Cartórios de Registro de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Essa Lei entra em vigor na data de sua publicação.\nDivinópolis, 17 de junho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.551, de 17 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09548",
+   "short": "Lei 9548/2025",
+   "title": "Lei nº 9.548, de 12 de junho de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21057",
+   "first_law": "lei-2025-09548",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-13",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21057/lei9548.pdf",
+     "sha256": "af403d899e5aecda1ad2daeb4159f3e598a0788c75dbcb119b4ab9ed1f0ba87c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.548, DE 12 DE JUNHO DE 2025 Institui o Programa Municipal de Incentivo ao Emprego e à Reinserção Social de Dependentes Químicos.\nO Presidente da Câmara Municipal de Divinópolis, Vereador Israel da Farmácia, nos termos do § 7º do art. 51 da Lei Orgânica Municipal, promulga a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa Municipal de Incentivo ao Emprego e à Reinserção Social de Dependentes Químicos, visando estimular o emprego e a reinserção social de indivíduos em processo de recuperação da dependência química.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos do Programa:\nI - promover a reinserção social de dependentes químicos;\nII - promover a inserção no mercado de trabalho de dependentes químicos com quadro clínico estável;\nIII - promover campanhas institucionais de divulgação do Programa;\nIV - promover a articulação entre comunidades terapêuticas, organizações da sociedade civil e os órgãos públicos municipais, visando o combate, a recuperação e a prevenção da dependência química;\nV - promover a realização de seminários, palestras, encontros e programas de divulgação para a prevenção do uso de drogas, alertando sobre seus malefícios;\nVI - incentivar a realização de cursos e projetos de formação para qualificação profissional de dependentes químicos, em conjunto com diversos segmentos da sociedade, por meio de parcerias entre o Poder Público e a iniciativa privada.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para fins desta Lei, são considerados beneficiários do Programa aqueles que:\nI - comprovem, por meio de laudo médico ou atestado de instituição de tratamento, estarem em quadro clínico estável;\nII - estejam cadastrados em programas sociais ou em instituições de apoio à recuperação de dependentes químicos;\nIII - sejam residentes do Município de Divinópolis há pelo menos 1 (um) ano.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As empresas que aderirem ao Programa poderão receber incentivos fiscais e benefícios administrativos, tais como:\nI - prioridade em processos de licitação do município, nos termos da legislação vigente;\nII - redução ou isenção de tributos municipais, conforme regulamentação específica.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Para atingir os objetivos da presente Lei, o Executivo Municipal poderá promover outras ações que fomentem o Programa, incluindo o oferecimento de vagas de emprego em empresas públicas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo regulamentará esta Lei em todos os aspectos necessários para sua efetiva aplicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° Esta Lei entra em vigor na data da sua publicação.\nDivinópolis, 12 de junho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.548, de 12 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09547",
+   "short": "Lei 9547/2025",
+   "title": "Lei nº 9.547, de 10 de junho de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21050",
+   "first_law": "lei-2025-09547",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-11",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21050/lei9547.pdf",
+     "sha256": "fcae012d5eaef1294289032c8a190a826904ad86fa0d1083a8c52816c6d34911",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.547, DE 10 DE JUNHO DE 2025 Dispõe sobre o procedimento de análise, avaliação e aprovação dos projetos físicos de estabelecimentos de saúde pelo órgão de Vigilância Sanitária do Município de Divinópolis.\nO Presidente da Câmara Municipal de Divinópolis, Vereador Israel da Farmácia, nos termos do § 7º do art. 51 da Lei Orgânica Municipal, promulga a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os estabelecimentos de saúde devem ter seus projetos para construção, ampliação, reforma, adaptação ou instalação analisados e aprovados pelo órgão de Vigilância Sanitária do Município, observadas, no que couber, as disposições da RDC nº 51, de 06 de outubro de 2011 (Anvisa) e demais normas pertinentes, ou dos atos que vierem substituí-las.\n§ 1º Ficam dispensadas da exigência mencionada no caput os projetos físicos de estabelecimentos de saúde e de interesse da saúde que realizem atividades de baixa e média complexidade, conforme disposição dos Anexos da Resolução SES/MG nº 7.426, de 25 de fevereiro de 2021, e da Resolução SES/MG nº 8.765, de 16 de maio de 2023, ou dos atos que vierem a lhes substituir.\n§ 2º Ficam também dispensadas da exigência mencionada no caput, as drogarias que se dedicam ao comércio varejista de produtos farmacêuticos para uso humano (CNAEs 4771-7/01, 4771-7/02, e 4771-7/03), não obstante sua inserção como atividade econômica classificada como nível de risco III para finalidade de licenciamento sanitário nos termos do Anexo II da Resolução SES/MG nº 7.426, de 25 de fevereiro de 2021, com as alterações da Resolução SES/MG nº 8.765, de 16 de maio de 2023.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Na hipótese de formulação de exigências de realização de adaptações físicas e/ou estruturais nos estabelecimentos sujeitos a licenciamento sanitário, em casos de construções novas, ampliações, adaptações ou reformas que impliquem alterações de fluxos, de ambientes e de layout e incorporação de novas atividades e tecnologias, diante da inexistência de outros impedimentos devidamente motivados, a concessão ou renovação do licenciamento sanitário não serão prejudicadas, autorizando-se a concessão ao solicitante do prazo de 12 (doze) meses a 84 (oitenta e quatro) meses, de acordo com a complexidade da obra e da necessidade indicada no seu cronograma, para a execução das obras de adaptação física e/ou estrutural do estabelecimento, sendo:\nI - obras e intervenções de baixa complexidade: 12 (doze) meses;\nII - obras e intervenções de média complexidade: 36 (trinta e seis) meses;\nIII - obras e intervenções de alta complexidade: 84 (oitenta e quatro) meses.\n§ 1º Para os fins deste artigo considerar-se-á:\nI - obras e intervenções de baixa complexidade: a instalação de acessórios e pequenas adequações internas que não envolvam obras de pequeno porte;\nII - obras e intervenções de média complexidade: a realização de obras de baixa complexidade, somadas às de pequeno e médio porte;\nIII - obras e intervenções de alta complexidade: a realização de obras de baixa e média complexidade, somadas às alterações estruturais e às obras de grande porte.\n§ 2º Na delimitação do cronograma de obras, os prazos, etapas e atividades poderão ser propostas na ordem de preferência do solicitante, de acordo com a complexidade, programação técnica e disponibilidade financeira, desde que observado o prazo legal fixado nesta Lei.\n§ 3º Na hipótese de não execução das obras e intervenções físicas e/ou estruturais exigidas, no prazo total estabelecido no cronograma, deverá ser promovida imediata notificação do estabelecimento e do seu proprietário, para imediata interdição e interrupção das atividades, sem prejuízo da garantia do exercício do contraditório e da ampla defesa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O descumprimento das disposições contidas nesta Lei, bem como na RDC nº 51, de 06 de outubro de 2011 (Anvisa) ou do ato que vier a substituí-la, naquilo que for aplicável, constitui infração sanitária na forma da lei local e das disposições da Lei nº 6.437, de 20 de agosto de 1977, sem prejuízo das responsabilidades civil, administrativa e penal cabíveis.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 10 de junho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.547, de 10 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09546",
+   "short": "Lei 9546/2025",
+   "title": "Lei nº 9.546, de 9 de junho de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21047",
+   "first_law": "lei-2025-09546",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-11",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21047/lei_no_9546.2025_-_doacao_bens_moveis_para_prefeitura_completa_1.pdf",
+     "sha256": "b87bdf25a364c966abc8cb8566831e4bf068c5ff34611e3b139b9b0d2b54f651",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.546, DE 09 DE JUNHO DE 2025 Dispõe sobre a doação de bens móveis de propriedade da Câmara Municipal de Divinópolis para a Prefeitura Municipal de Divinópolis.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizada a doação de 38 (trinta e oito) itens (bens móveis diversos), conforme termo de responsabilidade anexado, no valor total de R$ 1.534,92 (mil, quinhentos e trinta e quatro reais e noventa e dois centavos), à Prefeitura Municipal de Divinópolis, para que lhes dê a destinação que julgar mais conveniente, de acordo com as necessidades da Administração.\nParágrafo único. Os bens móveis referidos no art. 1º estão discriminados no termo de responsabilidade que acompanha a presente Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 09 de junho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.546, de 9 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09545",
+   "short": "Lei 9545/2025",
+   "title": "Lei nº 9.545, de 9 de junho de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21046",
+   "first_law": "lei-2025-09545",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-11",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21046/lei_no_9545.2025_-_calendario_limpeza_e_manutencao_em_cemiterios.pdf",
+     "sha256": "18a30831b25e35af792131eddc5e03d968bf40443c724076f211e158b9489f08",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.545, DE 09 DE JUNHO DE 2025 Autoriza o Município de Divinópolis a criar o calendário de manutenção preventiva e limpeza dos cemitérios do Município de Divinópolis e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Município de Divinópolis a criar o calendário de manutenção preventiva e limpeza para os cemitérios do Município de Divinópolis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O calendário deverá conter a relação de todos os cemitérios e constar, ainda, as datas em que as manutenções nestes espaços serão realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O calendário será anual e deverá ser comunicado à Câmara Municipal para conhecimento e fiscalização e também deverá ser inserido no site da Prefeitura Municipal de Divinópolis, para conhecimento da população.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 09 de junho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.545, de 9 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-00244",
+   "short": "LC 244/2025",
+   "title": "Lei Complementar nº 244, de 9 de junho de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21048",
+   "first_law": "lc-2025-00244",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-11",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21048/lei_complementar_no_244_-_2025.pdf",
+     "sha256": "64ed581e2d7f7ec6230c2589d92a550986fbee28cca22b84b1112883c4b1d78f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 244, DE 09 DE JUNHO DE 2025 Institui o Conselho Municipal de Segurança Pública de Divinópolis - COMSEP.\nO Povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome, sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DISPOSIÇÕES PRELIMINARES\nArt. 1º Fica instituído o Conselho Municipal de Segurança Pública de Divinópolis - COMSEP, órgão permanente, consultivo e de assessoramento ao Poder Executivo, nas questões relativas à segurança pública, visando à preservação da ordem pública e da incolumidade das pessoas e do patrimônio, em consonância com as diretrizes do Sistema Único de Segurança Pública.\nParágrafo único. O COMSEP será vinculado à Secretaria Municipal de Trânsito, Segurança Pública e Mobilidade Urbana - SETTRANS, podendo articular-se com outros órgãos da Administração Pública e entidades da sociedade civil, tais como associações comunitárias, organizações não governamentais, conselhos setoriais e demais instituições que atuem na área da segurança pública e defesa social.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DAS COMPETÊNCIAS\nArt. 2º Compete ao COMSEP:\nI - contribuir para a formulação, acompanhamento e avaliação da Política Municipal de Segurança Pública;\nII - propor diretrizes e estratégias para prevenção e repressão à violência e criminalidade no município;\nIII - monitorar e avaliar os serviços de segurança pública prestados à população, garantindo o respeito aos direitos humanos e a eficiência na proteção ao cidadão;\nIV - articular e promover a integração entre órgãos de segurança pública, instituições municipais e sociedade civil;\nV - sugerir campanhas educativas e preventivas sobre segurança e defesa social;\nVI - assessorar e emitir pareceres sobre programas e projetos de segurança pública;\nVII - propor ações específicas para combate à violência doméstica e segurança nas escolas;\nVIII - fomentar a participação da comunidade no planejamento das políticas públicas de segurança;\nIX - colaborar na elaboração e implementação do Plano Municipal de Segurança Pública, alinhado ao Plano Nacional de Segurança Pública e Defesa Social;\nX - estabelecer parcerias com instituições públicas e privadas para viabilizar ações de segurança pública no município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA COMPOSIÇÃO\nArt. 3º O COMSEP será composto por um representante titular e um suplente dos seguintes órgãos e entidades:\nI - representantes do Poder Executivo:\na) da Secretaria Municipal de Trânsito, Segurança Pública e Mobilidade Urbana;\nb) da Secretaria Municipal de Desenvolvimento Social;\nc) da Secretaria Municipal de Educação;\nd) da Secretaria Municipal de Saúde;\ne) da Secretaria Municipal de Desenvolvimento Econômico e Turismo;\nf) da Procuradoria-Geral do Município.\nII - representantes das Forças de Segurança:\na) da Polícia Civil do Estado de Minas Gerais;\nb) da Polícia Militar do Estado de Minas Gerais;\nc) do Corpo de Bombeiros Militar do Estado de Minas Gerais;\nd) da Polícia Penal do Estado de Minas Gerais;\ne) da Polícia Federal;\nf) da Fiscalização Municipal de Trânsito de Divinópolis.\nIII - representantes da Sociedade Civil:\na) da Ordem dos Advogados do Brasil - OAB, Subseção Divinópolis;\nb) da Associação Comercial, Industrial, de Serviços e Agropecuária de Divinópolis - ACID;\nc) da Câmara de Dirigentes Lojistas de Divinópolis - CDL Divinópolis;\nd) da Associação Comunitária de Segurança Pública - ACASP.\n§ 1º A indicação dos membros será feita pelas respectivas instituições, devendo-se observar critérios de experiência e conhecimento na área de segurança pública, bem como o compromisso com a promoção de políticas públicas voltadas à segurança e defesa social.\n§ 2º Os membros titulares terão um suplente para substituição em suas faltas e impedimentos.\n§ 3º A Diretoria do COMSEP será composta por Presidente, na pessoa do Secretário Municipal de Trânsito, Segurança Pública e Mobilidade Urbana, além de VicePresidente e Secretário-Geral, estes eleitos entre os membros titulares, para mandato de 02 (dois) anos, permitida a recondução.\n§ 4º Conforme necessidade demonstrada, notadamente, diante de eventual evolução da política municipal de segurança pública, será permitida a inclusão ou exclusão de órgãos ou entidades no COMSEP, por decreto executivo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DO FUNCIONAMENTO\nArt. 4º O COMSEP se reunirá ordinariamente a cada dois meses e extraordinariamente sempre que necessário, por convocação do Presidente ou de 1 /3 (um terço) de seus membros.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As deliberações do COMSEP serão tomadas por maioria absoluta dos membros presentes e assumirão as seguintes formas: indicações, pareceres, recomendações, colaborações, projetos e relatórios direcionados às autoridades competentes.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O não comparecimento injustificado a três reuniões consecutivas ou cinco alternadas no período de um ano resultará na perda do mandato do conselheiro.\n§ 1º Em caso de destituição, o órgão ou entidade responsável pela indicação deverá nomear um novo representante no prazo de 30 dias, garantindo-se a continuidade dos trabalhos do conselho.\n§ 2º O membro suplente deverá representar a instituição nas reuniões até a nomeação de membro em substituição ao destituído.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Todas as reuniões do COMSEP serão registradas em ata, que será lida e aprovada na reunião ordinária subsequente.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A participação no COMSEP será considerada de relevante interesse público e sem remuneração específica para tal finalidade.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## CAPÍTULO V DISPOSIÇÕES FINAIS\nArt. 9º O COMSEP deverá discutir e auxiliar na elaboração do Plano Municipal de Segurança Pública e acompanhar a execução das metas nele previstas.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O Conselho deverá elaborar seu Regimento Interno, submetendo-o à homologação do Poder Executivo por decreto.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. As despesas decorrentes da execução desta Lei Complementar ocorrerão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Esta Lei Complementar entra em vigor na data de sua publicação.\nDivinópolis, 09 de junho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 244, de 9 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09544",
+   "short": "Lei 9544/2025",
+   "title": "Lei nº 9.544, de 6 de junho de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21041",
+   "first_law": "lei-2025-09544",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-09",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21041/lei_no_9544.2025_-_incentivo_leitura_de_autores_divinopolitanos.pdf",
+     "sha256": "be4ba40273d4a7b6e1bb8e639842d07f0c6ccc149d492e73b8983bd8df3b0739",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.544, DE 06 DE JUNHO DE 2025 Dispõe sobre a política municipal de incentivo ao li vro e à cultura da leitura de autores, escritores e poe tas divinopolitanos, estabelece as suas diretrizes e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica estabelecida, para o Município de Divinópolis, a Política Municipal de Incentivo ao Livro e à Cultura da Leitura de autores, escritores e poetas divinopolitanos, que obedecerá às disposições previstas nesta Lei e terá como objetivos:\nI - estimular a leitura e a formação de uma sociedade de leitores;\nII - ampliar o acesso ao livro de autores, escritores e poetas divinopolitanos;\nIII - incentivar a produção literária e editorial dos munícipes;\nIV - preservar a identidade, a diversidade étnico-cultural, a memória e o imaginário do povo divinopolitano;\nV - fomentar a formação continuada de mediadores de leitura.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para a concretização da difusão da leitura e da criação literária e editorial, o Poder Executivo Municipal está autorizado a desenvolver programas e projetos que cumpram o objetivo de:\nI - estimular o uso do livro como instrumento de formação da cidadania, fonte de conhecimento e prazer, ampliação do imaginário;\nII - incentivar o uso do livro como instrumento de difusão de valores e de fomento à cultura da paz;\nIII - promover a circulação de livros dos autores, escritores e poetas divinopolitanos, por meio de mecanismos estabelecidos nesta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Com a finalidade de cumprir os objetivos previstos no artigo anterior e os desta Lei, o Executivo Municipal poderá estabelecer, sem prejuízo de outras, as seguintes ações:\nI - manter atualizados os acervos da Biblioteca Pública Municipal Ataliba Lago;\nII - priorizar as instalações de bibliotecas em bairros e regiões desprovidas desses serviços;\nIII - incentivar a realização de eventos diversificados com vistas à difusão do livro e da leitura na cidade;\nIV - apoiar e estabelecer mecanismos de integração da Biblioteca Pública Municipal com as bibliotecas comunitárias;\nV - dar apoio às instituições, programas e projetos que tenham como objetivo a difusão do livro e o incentivo à leitura de autores, escritores e poetas divinopolitanos;\nVI - criar mecanismos de fomento e apoio à produção, edição, difusão, distribuição e comercialização do livro;\nVII - estimular a produção intelectual dos escritores, autores e poetas divinopolitanos, tanto de obras científicas quanto artísticas e educacionais;\nVIII - desenvolver programas que estimulem a leitura no âmbito da Administração Pública Municipal, Direta e Indireta;\nIX - dar o necessário estímulo para a realização de concursos que promovam o reconhecimento de leitores, especialmente entre o público infantil e jovem;\nX - estimular e desenvolver programas de formação de mediadores de leitura, visando à capacitação permanente dos profissionais do livro e da leitura;\nXI - criar programas que assegurem o acesso à leitura das pessoas com deficiência visual e auditiva;\nXII - realizar oficinas e/ou cursos de capacitação dos integrantes das bibliotecas comunitárias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Executivo priorizará na Lei Orçamentária Anual as ações e metas relativas à implantação da presente Lei, com seus programas, projetos e congêneres.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Executivo Municipal fica autorizado a criar condições para que as bibliotecas públicas, bibliotecas e salas de leituras da Rede Municipal de Ensino ampliem o horário de funcionamento e atendam o público em geral.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Fica o Poder Executivo Municipal autorizado a firmar convênios ou parcerias com instituições públicas ou privadas, nacionais ou internacionais, com o objetivo de criar, manter e ampliar bibliotecas existentes, desde que essas deem acesso irrestrito ao público.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Executivo Municipal, através do seu órgão competente, fica autorizado a organizar anualmente concursos literários de contos, romances, teatro, poesia, contagem de histórias, todos direcionados a escritores do Município, estudantes do ensino público, visando estimular a criação literária e realizar campanhas de mobilização das comunidades para difundir a importância do hábito da leitura.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Executivo Municipal, por meio da Secretaria Municipal de Educação, fica autorizado a realizar ações que estimulem a circulação e maior aproveitamento do livro e criar campanhas de doação de livros para distribuição em escolas e bibliotecas públicas e comunitárias.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O Executivo Municipal, por meio da Secretaria Municipal de Educação, fica autorizado a fazer campanha de mobilização da comunidade para difundir a importância do ato de ler autores, poetas e escritores divinopolitanos e atualizar os acervos das bibliotecas públicas.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O Poder Público Municipal, através da Secretaria Municipal de Educação, poderá criar parcerias públicas ou privadas para o desenvolvimento de programas de incentivo à leitura, e criar projetos voltados para o estímulo e consolidação do prazer de ler, tanto para as crianças quanto para os pais, por meio das Associações de pais e professores e demais entidades parceiras.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Cabe à Secretaria Municipal de Educação implementar programas anuais para a manutenção e atualização do acervo de bibliotecas públicas municipais, bibliotecas populares e salas de leitura da Rede Municipal de Ensino, com autores, escritores e poetas divinopolitanos, incluídas obras em Sistema Braille.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. As despesas decorrentes da presente Lei correrão por conta de dotações orçamentárias próprias vigentes, suplementadas quando necessário.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Caberá ao Poder Executivo regulamentar a presente Lei.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 06 de junho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.544, de 6 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09543",
+   "short": "Lei 9543/2025",
+   "title": "Lei nº 9.543, de 28 de maio de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21021",
+   "first_law": "lei-2025-09543",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-29",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21021/lei_no_9543.2025_-_declaracao_de_utilidade_publica_lions_clube_1.pdf",
+     "sha256": "a87bd83582eb869fc450e8a30ecf6918be2f88d36b56bee3dc7a8723b178e8ae",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.543, DE 28 DE MAIO DE 2025 Declara de utilidade pública o \"Lions Clube de Divinópolis Bike\", com sede e foro neste município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado de utilidade pública o \"Lions Clube de Divinópolis Bike\", inscrito no CNPJ sob o nº 52.031.024/0001-01, com sede e foro neste município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica a entidade declarada de utilidade pública no artigo anterior, obrigada remeter à Câmara Municipal de Divinópolis, anualmente até o dia 30 de junho, relatório de suas atividades, dando destaque aos serviços prestados à comunidade no ano anterior, acompanhado do balanço de receitas e despesas, confeccionado em documento próprio da entidade, bem como cópia da ata da Diretoria em exercício, assinada pelos seus representantes legais, Presidente, 1º Tesoureiro, 1º Secretário e o Conselho Fiscal Efetivo, que responderão pelas informações prestadas relativas ao período.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 28 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.543, de 28 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09542",
+   "short": "Lei 9542/2025",
+   "title": "Lei nº 9.542, de 28 de maio de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21020",
+   "first_law": "lei-2025-09542",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-29",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21020/lei_no_9542.2025_-_revoga_dispositivo_da_lei__9110_1.pdf",
+     "sha256": "14aeaa379d617f832d110e2db98cf79990a9832b623c4336a3cd0a67e457011c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.542, DE 28 DE MAIO DE 2025 Revoga o parágrafo único do art. 5º da Lei nº 9.110, de 04 de outubro de 2022, que autoriza o Poder Executivo a criar o Programa de Apoio ao Esporte Amador no Município de Divinópolis e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica revogado o parágrafo único do art. 5º da Lei nº 9.110, de 04 de outubro de 2022, que autoriza o Poder Executivo a criar o Programa de Apoio ao Esporte Amador no Município de Divinópolis e dá outras providências.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 28 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.542, de 28 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09541",
+   "short": "Lei 9541/2025",
+   "title": "Lei nº 9.541, de 28 de maio de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21034",
+   "first_law": "lei-2025-09541",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21034/lei_no_9541.2025_-_desafeta_e_aliena_imovel_empresa_th_empreendimentos.pdf",
+     "sha256": "0929157218ac12454f22adf0f61843d957dd5ac6ecec0583fdf7d0a6619b7629",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.541, DE 28 DE MAIO DE 2025 Autoriza o Poder Executivo a desafetar e a alienar o imóvel público que especifica.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a desafetar da finalidade pública original e específica, bem como alienar à TH Empreendimentos e Participações, CNPJ 34.919.309/0001-00, a gleba nº 002, da zona 25, sub-lote 000, situada no lugar denominado \"Fazenda da Chácara\", neste município, com área de 524,70 m², havida da matrícula nº 73996, livro 02, do Cartório de Registro de Imóveis local.\n§ 1º A alienação de que trata o caput dar-se-á mediante pagamento em favor do Município do preço de R$ 302.000,00 (trezentos e dois mil reais), produto de avaliação pela Comissão Municipal de Avaliação Imobiliária.\n§ 2º A alienação se dá em conformidade com o disposto no art. 16, III, da Lei Orgânica Municipal, uma vez se tratar de área outrora integrada ao patrimônio municipal para fins de abertura da Rua Maria Imaculada Vale, no Bairro Interlagos, porém, que não chegou a ser implantada, não se vislumbrando mais viabilidade para tal, nos termos de estudos técnicos pertinentes e aprovação pela Comissão de Uso e Ocupação do Solo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A receita decorrente da alienação autorizada nesta Lei deverá ser necessariamente aplicada em investimento de capital, agregando-se ao patrimônio público municipal, especificamente para instalação de cobertura metálica e outras melhorias permanentes na quadra poliesportiva do CMEI José Cristóvão, localizado no Centro Social Urbano, no Bairro Interlagos, e para a instalação de sinalização semafórica no cruzamento da Avenida Dolores de Aguiar Rabelo com Rua Antônio Fonseca Filho, no Bairro Interlagos, visando assegurar a segurança de alunos e demais pedestres que utilizam a via pública.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas com escrituração e registro ocorrerão às expensas do adquirente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 28 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.541, de 28 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09540",
+   "short": "Lei 9540/2025",
+   "title": "Lei nº 9.540, de 27 de maio de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21019",
+   "first_law": "lei-2025-09540",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-30",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21019/lei_no_9540.2025_-_denominacao_de_praca_-_iraci_gualberto.pdf",
+     "sha256": "4c8dcb307cf2d40164c19b5856c643ee02dfb3d83f6fec1ce5c1e5e8dd5fb519",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.540, DE 27 DE MAIO DE 2025 Denomina \"Iraci Gualberto Pereira\" a Praça situada entre as ruas Paraná, Guapé e Afrânio Peixoto no bairro Morada Nova.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Iraci Gualberto Pereira\" a Praça situada entre as ruas Paraná, Guapé e Afrânio Peixoto no bairro Morada Nova.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, à Companhia de Saneamento de Minas Gerais - COPASA, à Companhia Energética de Minas Gerais - CEMIG, às empresas de telefonia e aos Cartórios de Registro de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 27 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.540, de 27 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09538",
+   "short": "Lei 9538/2025",
+   "title": "Lei nº 9.538, de 12 de maio de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21010",
+   "first_law": "lei-2025-09538",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-26",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21010/lei_no_9538.2025_-_calendario_manutencao_preventiva_estradas_rurais.pdf",
+     "sha256": "f1d928cffd303f38dfb89f67f5f7dce41d0a19e71cbdf44d28b8e8778540e8d3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.538, DE 12 DE MAIO DE 2025 Autoriza o Município de Divinópolis a criar o calendário de manutenção preventiva para as estradas rurais do Município de Divinópolis e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Município de Divinópolis, a criar o calendário de manutenção preventiva para as estradas rurais do Município de Divinópolis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O calendário de manutenção preventiva deverá conter a relação de todas as comunidades rurais e principais estradas de acesso e constar ainda as datas em que as manutenções nestes espaços serão realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O calendário de manutenção preventiva será anual, e deverá ser comunicado à Câmara Municipal para conhecimento e fiscalização e também deverá ser inserido no site da Prefeitura Municipal de Divinópolis, para conhecimento da população.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 12 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.538, de 12 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09537",
+   "short": "Lei 9537/2025",
+   "title": "Lei nº 9.537, de 12 de maio de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21009",
+   "first_law": "lei-2025-09537",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-26",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21009/lei_no_9537.2025_-_atribui_zoneamento_lotes_bairro_dona_ceci.pdf",
+     "sha256": "909e2c7038a729a525b35494e65351e96018d80abb9d236c62dc558909c35ef1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.537, DE 12 DE MAIO DE 2025 Atribui zoneamento de uso e ocupação do solo aos lotes que menciona, localizados no Bairro Dona Ceci.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica atribuído aos lotes 52, 77 e 102, da quadra 100, zona 004, localizados na Rua Dois, Bairro Dona Ceci, zona urbana deste município, o zoneamento de uso e ocupação do solo Zona Corredor 1 - ZCO1, nos termos da Lei 9.330/24.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 12 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.537, de 12 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09535",
+   "short": "Lei 9535/2025",
+   "title": "Lei nº 9.535, de 12 de maio de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21007",
+   "first_law": "lei-2025-09535",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-26",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21007/lei_no_9535.2025_-_disponibilizacao_de_wifi_nas_pracas.pdf",
+     "sha256": "d862648bfdd938853193a9be253b545366bdae04cef0391ffb9f1e69e290e3f8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.535, DE 12 DE MAIO DE 2025 Autoriza o Poder Executivo a celebrar parceria com empresas provedoras de internet para a disponibilização gratuita de Wi-Fi em praças públicas, para uso do público bem como para uso em câmeras de segurança, mediante contrapartida publicitária, e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a firmar parcerias com empresas do setor de telecomunicações e internet para a disponibilização gratuita de acesso à internet via rede Wi-Fi em praças e demais espaços públicos do Município de Divinópolis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As empresas participantes da parceria deverão fornecer, sem custos ao Município, os equipamentos necessários para a implementação e manutenção do serviço, incluindo modens, cabeamentos, roteadores Wi-Fi, switches, e outros necessários.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A empresa contratada deverá garantir a qualidade do serviço prestado, a segurança das informações e a manutenção adequada dos equipamentos instalados, sob pena de rescisão do contrato.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O contrato de parceria deverá conter, no mínimo:\nI - as condições de fornecimento do serviço;\nII - a delimitação dos espaços publicitários;\nIII - as obrigações da empresa quanto à manutenção e segurança da rede;\nIV - o prazo de vigência, de modo a não gerar prejuízos às partes, e as condições de rescisão;\nV - as penalidades em caso de descumprimento das obrigações assumidas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo regulamentará esta Lei, estabelecendo os critérios para implantação e fiscalização do serviço.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 12 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.535, de 12 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09534",
+   "short": "Lei 9534/2025",
+   "title": "Lei nº 9.534, de 12 de maio de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/21006",
+   "first_law": "lei-2025-09534",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-23",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/21006/lei_no_9534.2025_-_separacao_lei_sus_para_gestante_com_obito_fetal_ou_natimorto.pdf",
+     "sha256": "81faab945bdf4c0f5b9a045ac4b512d2e90a6d2fad48728c376d60630ec695bd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.534, DE 12 DE MAIO DE 2025 Determina, no Município de Divinópolis, que as unidades de saúde credenciadas no Sistema Único de Saúde - SUS, bem como as da rede privada, ofereçam leito separado para pessoas que gestaram natimorto e para gestantes com óbito fetal.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º As unidades de saúde credenciadas no Sistema Único de Saúde - SUS, no âmbito do município de Divinópolis, bem como as da rede privada de saúde, deverão oferecer às pessoas que gestaram natimorto acomodação em área separada das demais gestantes.\n§ 1º A separação de que trata o caput deste artigo também se estende às pessoas que gestaram que tenham sido diagnosticadas com óbito fetal e estejam aguardando a retirada do feto.\n§ 2º As unidades de saúde citadas no caput deverão garantir às pessoas que gestaram natimorto e às diagnosticadas com óbito fetal o direito de contar com 1 (um) acompanhante, de escolha da pessoa que gestou, durante o período de internação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Caso seja necessário, tanto as pessoas que gestaram natimorto como as de óbito fetal, deverão ser encaminhadas pela unidade de saúde respectiva para acompanhamento psicológico na própria unidade ou, em caso de não haver profissional habilitado no estabelecimento, à unidade mais próxima de sua residência.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A redação da presente Lei deverá ser exposta em cartaz, escrita de forma ostensiva e de fácil visualização nos setores de maternidade das unidades de saúde a que se refere o caput do seu art. 1º.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ato do Poder Executivo regulamentará a presente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 12 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.534, de 12 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09533",
+   "short": "Lei 9533/2025",
+   "title": "Lei nº 9.533, de 6 de maio de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20964",
+   "first_law": "lei-2025-09533",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-12",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/20964/lei_no_9533.2025_-_instalacao_de_tomada_e_tokens_carragamento_celular.pdf",
+     "sha256": "876daaee8f6fad980b14541d6c3f7e6753a4a35e993cfb3e4621e413b780763c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.533, DE 06 DE MAIO DE 2025 Dispõe sobre a autorização ao Executivo para celebrar parcerias para a instalação e o fornecimento gratuito de tomadas e/ou totens para o carregamento de celulares e/ou dispositivos móveis e também para o fornecimento de internet Wi-Fi - tecnologia de rede sem fio - no Terminal Rodoviário Joaquim Martins Lara, podendo ser estendidos a outros órgãos públicos do Município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a celebrar parcerias para a instalação e exploração de totens de carregamento de dispositivos móveis com publicidade e o fornecimento de internet com tecnologia sem fio Wi-Fi para os usuários do Terminal Rodoviário Joaquim Martins Lara, podendo ser estendida a outros órgãos do município.\n§ 1º Os totens de carregamento de dispositivos móveis oferecerão gratuitamente tomadas e/ou entradas USB para o carregamento de celulares, tablets e outros dispositivos eletrônicos portáteis.\n§ 2º A exploração de publicidade nos totens será a contrapartida da empresa parceira pela instalação e manutenção dos equipamentos, não gerando custos ao Município.\n§ 3º A parceria de que trata esta Lei poderá incluir a instalação de totens em outros espaços públicos de grande circulação de pessoas, a serem definidos em regulamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O edital de convocação para a parceria deverá prever, no mínimo:\nI - as especificações técnicas dos totens, incluindo design, materiais, número de tomadas e/ou entradas USB, e recursos de acessibilidade;\nII - os critérios de seleção da empresa parceira, que deverão incluir experiência em projetos similares, capacidade técnica e financeira, e proposta de design dos totens;\nIII - as obrigações da empresa parceira, que deverão incluir a instalação, manutenção, segurança e limpeza dos totens, bem como a garantia de funcionamento dos equipamentos;\nIV - as obrigações do Município, que deverão incluir a disponibilização dos espaços públicos para a instalação dos totens e a fiscalização do cumprimento do contrato;\nV - a forma de remuneração da empresa parceira, que será exclusivamente por meio da exploração de publicidade nos totens;\nVI - o prazo de vigência do contrato, que deverá ser compatível com o tempo necessário para a amortização dos investimentos realizados pela empresa parceira.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A instalação dos totens deverá observar as normas técnicas de segurança e acessibilidade, garantindo a segurança dos usuários e a acessibilidade para pessoas com deficiência ou mobilidade reduzida.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo Municipal regulamentará a presente Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 06 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.533, de 6 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09532",
+   "short": "Lei 9532/2025",
+   "title": "Lei nº 9.532, de 6 de maio de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20965",
+   "first_law": "lei-2025-09532",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-12",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/20965/lei_no_9532.2025_-_criacao_de_casa_de_apoio_ao_terceiro_setor.pdf",
+     "sha256": "3cdaa6d7b13a263434cb7df210b13673c186a220cbbcda35e22cef04932444da",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.532, DE 06 DE MAIO DE 2025.\nAutoriza a criação da Casa de Apoio ao Terceiro Setor no Município de Divinópolis.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizada a criação da Casa de Apoio ao Terceiro Setor do Município de Divinópolis, com o objetivo de formar indivíduos aptos à constituição, acompanhamento e prestação de contas de Organizações Não Governamentais (ONGs) e associações sem fins lucrativos, além de divulgar e valorizar tais iniciativas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Após sua criação, a Casa de Apoio ao Terceiro Setor:\nI - será composta pelos mais diversos materiais relativos à organização, consulta, criação, composição e instituição de organizações sem fins lucrativos;\nII - será aberta a visitas e consultas às documentações necessárias para a constituição de entidades sem fins lucrativos, podendo essas entidades ser constituídas em conjunto com instituições públicas, privadas e demais entidades da sociedade civil.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para a implementação e manutenção do projeto poderão ser firmados convênios e/ou parcerias com instituições públicas e privadas sem fins lucrativos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo poderá regulamentar esta Lei no que for necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 06 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.532, de 6 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09531",
+   "short": "Lei 9531/2025",
+   "title": "Lei nº 9.531, de 6 de maio de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20966",
+   "first_law": "lei-2025-09531",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-12",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/20966/lei_no_9531.2025_-_reversao_parcial_imovel_da_lei_6165.pdf",
+     "sha256": "81b3500ce6d9821744e8fa75359cb407f584231935f907d30ba37f58c3547890",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.531, DE 06 DE MAIO DE 2025.\nDispõe sobre a reversão parcial do imóvel objeto da doação de que trata a Lei nº 6.165, de 10 de maio de 2005, e dá providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica revertida ao acervo patrimonial imobiliário do Município de Divinópolis a área correspondente a 1.760,00 m² (um mil e setecentos e sessenta metros quadrados), constituída pelo lote 200, quadra 109, zona 07, situado na Rua Candeias, no Bairro São Judas Tadeu, nesta cidade, havido da matrícula nº 88.118, livro nº 02, do Cartório de Registro de Imóveis local.\nParágrafo único. A reversão de que trata o caput ocorre a bem do interesse público, diante da constatação da ausência de real aproveitamento do terreno objeto da doação em sua totalidade, no que diz respeito à área de 2.120,00 m² (dois mil cento e vinte metros quadrados).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica convalidada a doação em favor da associação Projeto Pão e Vida de Assistência aos Menos Favorecidos, realizada nos termos da Lei nº 6.165/2005, relativamente à área de 360,00 m² (trezentos e sessenta metros quadrados), onde já existe uma edificação erguida pela própria donatária.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O lote nº 200, quadra 109, zona 07, considerado em sua totalidade, conforme menciona o parágrafo único do art. 1º, deverá ser objeto de regular subdivisão, com a finalidade de dar origem à unidade autônoma correspondente à área descrita no art. 2º.\nParágrafo único. Quando da subdivisão a que se refere o caput, dever-se-á incorporar à área descrita no art. 2º e respeitada a medida total ali estabelecida, faixa correspondente a 1,5 m (um metro e meio) perpendicular, na confrontação pelo lado direito com o lote 200, do qual é desmembrada, diante da existência de vãos de janela na edificação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A donatária deverá proceder à lavratura de escritura pública de doação, às suas expensas, no prazo de doze meses, a contar da publicação desta Lei, sob pena de reversão da área descrita no art. 2º ao patrimônio público municipal, por ato administrativo, independentemente de qualquer tipo de indenização à donatária.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 06 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.531, de 6 de maio de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09529",
+   "short": "Lei 9529/2025",
+   "title": "Lei nº 9.529, de 28 de abril de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20952",
+   "first_law": "lei-2025-09529",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-02",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/20952/lei_no_9529.2025_-_transporte_de_pacientes_pelo_sus.pdf",
+     "sha256": "4113f1b27f0c973c29f5d610d4fda3de62d200c29483feb0d994931e006dc1c9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.529, DE 28 DE ABRIL DE 2025.\nAutoriza o Poder Executivo Municipal a instituir o Serviço de Atendimento Especial de Transporte de Pacientes em tratamento dentro do município de Divinópolis, e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Poder Executivo Municipal a instituir o Serviço de Atendimento Especial de Transporte de Pacientes em tratamento dentro do município de Divinópolis, destinado a transportar gratuitamente pessoas que não possuem condições de mobilidade e acessibilidade autônoma aos meios de transportes convencionais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Terá direito à utilização do serviço de que trata o art. 1º, todo paciente que se encontrar em tratamento continuado, que seja assistido pelo SUS. Parágrafo único. O paciente deverá ser cadastrado no CadÚnico e comprovar que não possui condição financeira para arcar com o transporte privado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Poderão ser disponibilizadas aos usuários que se enquadrarem nesta lei as seguintes modalidades de atendimento:\nI - atendimento regular: transporte realizado através de uma programação de viagens fixas e regulares;\nII - atendimento eventual: transporte para viagens esporádicas, para fins específicos.\nParágrafo único. Os limites e as regras de utilização serão definidos de acordo com a prescrição médica referente ao tratamento em que o paciente se encontra.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A origem e o destino das viagens dos usuários deverão estar localizados dentro dos limites geográficos do Município de Divinópolis.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Ficará a cargo da Secretaria Municipal de Saúde a execução do serviço de que trata esta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As despesas com a execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 28 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.529, de 28 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09528",
+   "short": "Lei 9528/2025",
+   "title": "Lei nº 9.528, de 28 de abril de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20951",
+   "first_law": "lei-2025-09528",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-02",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/20951/lei_no_9528.2025_-_altera_l_8265-2017.pdf",
+     "sha256": "565ab4439f4e5b20128ad9f4d7bcfa0125221becb5a32fde2d4133cfcd36a45c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.528, DE 28 DE ABRIL DE 2025.\nAltera a Lei nº 8.265/2017, que dispõe sobre os eventos de incentivo e viabilização da realização de atividades de lazer, de cultura e esportivas no leito de vias públicas urbanas locais, por meio do estabelecimento de seus trechos denominados \"Ruas de Lazer\" e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera o art. 6º da Lei nº 8.265/2017, que passará a vigorar com a seguinte redação:\n\"Art. 6º Fica designada \"Rua de Lazer Permanente\" para fins de práticas esportivas:\nI - Rua Pitangui, da Rua Eliza Pinto do Amaral até a Rua Maria Eufrásia, aos domingos de 8h às 12h, podendo esse horário ser estendido caso haja interesse público.\nParágrafo único. Considera-se \"Rua de Lazer Permanente\" o evento que ocorrer semanalmente e de maneira permanente, devendo os locais de sua realização ser discriminados nesta Lei.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Acrescenta o art. 7º à Lei nº 8.265/2017, com a seguinte redação:\n\"Art. 7º O Executivo regulamentará o uso das áreas autorizadas ao uso de \"Rua de Lazer Permanente\" através de Decreto.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Acrescenta o art. 8º à Lei nº 8.265/2017, com a seguinte redação:\n\"Art. 8º Esta Lei entra em vigor na data de sua publicação.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 28 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.528, de 28 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09526",
+   "short": "Lei 9526/2025",
+   "title": "Lei nº 9.526, de 14 de abril de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20931",
+   "first_law": "lei-2025-09526",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-17",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/20931/lei_no_9526.2025_-_servidao_administrativa_cemig.pdf",
+     "sha256": "4034ab3371790b1771c4aada70e7328462287c46ceb54d8ea8092a8b29bc4eb3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.526, DE 14 DE ABRIL DE 2025.\nAutoriza servidão administrativa de interesse público.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a firmar instrumento próprio para constituição de servidão administrativa de área pública, para fins de implantação de rede de distribuição de energia elétrica, Sistema CEMIG, de 138 KV ou de outras interligações do mesmo Sistema.\n§ 1º A servidão ora constituída será exercida sobre a faixa de terreno relativa ao imóvel rural de matrícula nº 76.732, denominado \"Fazenda do Gafanhoto\", sem benfeitorias, conforme traçado do desenho na planta CEMIG nº 31199 - AVALICON - 003c, com a seguinte descrição:\nP09 - inicia se no vértice E01, definido pela coordenada UTM N=7.774.339,635 m e E=518.287,313 m, deste, segue confrontando com P08 - ALICE MIRANDA DE OLIVEIRA E OUTROS, com distância de 15,94 m e azimute de 117°57'36\" até encontrar o vértice E02, definido pela coordenada UTM N=7.774.332,161 m e E=518.301,391 m, deste, segue confrontando com P09 - PREFEITURA MUNICIPAL DE DIVINÓPOLIS, com distância de 18,63 m e azimute de 164°08'12\" até encontrar o vértice E03, definido pela coordenada UTM N=7.774.314,245 m e E=518.306,483 m, deste, segue confrontando com P10 - JOSÉ CLÁUDIO NETO E OUTROS, com distância de 23,00 m e azimute de 253°23'14\" até encontrar o vértice E04, definido pela coordenada UTM N=7.774.307,668 m e E=518.284,441 m, deste, segue confrontando com P09 - PREFEITURA MUNICIPAL DE DIVINÓPOLIS, com distância de 41,00 m e azimute de 344°08'12\" até encontrar o vértice E05, definido pela coordenada UTM N=7.774.347,108 m e E=518.273,234 m, deste, segue confrontando com P08 - ALICE MIRANDA DE OLIVEIRA E OUTROS, com distância de 15,94 m, com azimute de 117°57'36\" até encontrar o vértice E01, de coordenada UTM N=7.774.339,635 m e E=518.287,313 m, vértice inicial, fechando o perímetro com extensão de 29,81 m (vinte e nove metros e oitenta e um centímetros), 23 m (vinte e três) metros de largura e perfazendo uma área total de 685,71 m² (seiscentos e oitenta e cinco metros quadrados e setenta e um centésimos quadrados).\n§ 2º A servidão dar-se-á de forma permanente e irremovível, sem prejuízo da utilização do imóvel, cuja propriedade segue sob titulação do Município de Divinópolis, podendo utilizar, gozar, fruir e dispor a área de modo adequado, de forma a não turbar de modo algum a servidão ora constituída.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A título de indenização, caberá à CEMIG pagar ao Município a quantia certa de R$ 16.100,00 (dezesseis mil e cem reais), nos termos da avaliação contida em laudo técnico.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A servidão administrativa ora constituída deriva da declaração de utilidade pública contida no Decreto Estadual nº 289, de 22 de abril de 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 14 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.526, de 14 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09525",
+   "short": "Lei 9525/2025",
+   "title": "Lei nº 9.525, de 14 de abril de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20930",
+   "first_law": "lei-2025-09525",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-17",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/20930/lei_no_9525.2025_-_declaracao_de_utilidade_publica_probar.pdf",
+     "sha256": "b8bd68ff3f90a9c459788781d5b6480890012a5f8f6749c7d3d0ccbdfdeb94cb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.525, DE 14 DE ABRIL DE 2025.\nDeclara de utilidade pública o \"PROBAR - Instituto de Educação, Cultura e Pesquisa\", com sede e foro neste município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado de utilidade pública o \"PROBAR - Instituto de Educação, Cultura e Pesquisa\", inscrito no CNPJ com o número 22.557.849/0001-01, com sede e foro neste município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica a entidade declarada de utilidade pública no artigo anterior obrigada a remeter à Câmara Municipal de Divinópolis, anualmente, até o dia 30 de junho, relatório de suas atividades, dando destaque aos serviços prestados à comunidade no ano anterior, acompanhado do balanço de receita e despesas, confeccionado em documento próprio da entidade, bem como cópia da ata da Diretoria em exercício, sendo assinada pelos seus representantes legais, Presidente, 1º Tesoureiro, 1º Secretário e o Conselho Fiscal Efetivo, que responderão pelas informações prestadas relativas ao período.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 14 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.525, de 14 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09524",
+   "short": "Lei 9524/2025",
+   "title": "Lei nº 9.524, de 11 de abril de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20929",
+   "first_law": "lei-2025-09524",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-15",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/20929/lei_no_9524.2025_-_projeto_meu_kit_escolar.pdf",
+     "sha256": "d5c4d1be0c82b0e3cfeaf0d3c6abec3733a243b2914901ebf51918262bafb541",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.524, DE 11 DE ABRIL DE 2025 Autoriza a instituição do Projeto \"Meu Kit Escolar\", que consiste na distribuição anual de kits de material escolar às crianças que estão matriculadas nas escolas públicas municipais.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza a criação, no Município de Divinópolis/MG, do Projeto \"Meu Kit Escolar\", que consiste na distribuição anual de kits de material escolar às crianças que estão matriculadas nos anos iniciais do ensino fundamental, na rede pública municipal de ensino.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para o recebimento dos kits, os alunos deverão estar regularmente matriculados em sua unidade de ensino.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica o Poder Executivo Municipal autorizado a firmar parcerias objetivando a implementação ou ampliação do Projeto \"Meu Kit Escolar\" para a aquisição dos referidos materiais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas, se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 11 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.524, de 11 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09523",
+   "short": "Lei 9523/2025",
+   "title": "Lei nº 9.523, de 11 de abril de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20928",
+   "first_law": "lei-2025-09523",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-15",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/20928/lei_no_9523.2025_-_afetacao_area_praca_-av_parana_e_rua_guape.pdf",
+     "sha256": "904442d58ab0289ff565f57c7b52731e446177184ece27d70f64cbaf2fb4ac58",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.523, DE 11 DE ABRIL DE 2025 Dispõe sobre a afetação da área pública que menciona.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica afetada para a finalidade de uso comum do povo, como praça de lazer, a área pública constituída pelo lote 200, quadra 126, zona 011, sublote 000, com área de 1.120 m², situada na interseção da Avenida Paraná com as Ruas Guapé e Afrânio Peixoto, no Bairro São José, zona urbana deste município.\nParágrafo único. A finalidade pública e originária da praça de lazer descrita no caput é proporcionar espaço adequado à população para o convívio social, prática de atividades físicas, recreação, contato com a natureza e entretenimento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 11 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.523, de 11 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09522",
+   "short": "Lei 9522/2025",
+   "title": "Lei nº 9.522, de 1 de abril de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20914",
+   "first_law": "lei-2025-09522",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-03",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/20914/lei_no_9522.2025_-_altera_a_lei_no_7.441.pdf",
+     "sha256": "f56d6af174e7a552ed92d9954bf1e8205783e35d654ee5e6891ec7423ffb8aef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.522, DE 1° DE ABRIL DE 2025 Altera a Lei nº 7.441, de 06 de dezembro de 2011, que autoriza o Poder Executivo a doar, com encargos, imóvel de propriedade do Município e transferir posse de outro imóvel, para a Mitra Diocesana de Divinópolis.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O § 3º do art. 2º da Lei nº 7.441, de 06 de dezembro de 2011, passa a vigorar com a seguinte redação:\n\"Art. 2º (…)\n§ 3º A donatária deverá concluir a edificação no imóvel objeto da doação e dar-lhe a efetiva destinação de uso, em conformidade com o previsto nesta Lei, até 31 de dezembro de 2028.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 1° de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.522, de 1 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09521",
+   "short": "Lei 9521/2025",
+   "title": "Lei nº 9.521, de 1 de abril de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20913",
+   "first_law": "lei-2025-09521",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-03",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/20913/lei_no_9521.2025_-_dispoe_sobre_a_obrigatoriedade_de_autorizacao_dos_pais_ou_representantes_legais_para_a_realizacao_de_procedimentos_abortivos_em_adolescentes.pdf",
+     "sha256": "a071aee27607aa71fab184fddbd42d6088b8c04bbeeefc5fde448cce66450ca3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.521, DE 1° DE ABRIL DE 2025 Dispõe sobre a obrigatoriedade de autorização dos pais ou representantes legais para a realização de procedimentos abortivos em adolescentes nos hospitais e outros estabelecimentos da rede municipal de saúde e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica estabelecida a obrigatoriedade de autorização expressa dos pais ou representantes legais para a realização de procedimentos abortivos em adolescentes nos hospitais e outros estabelecimentos da rede municipal de saúde, sejam públicos ou privados.\n§ 1º A presente Lei tem por escopo disciplinar em âmbito municipal a realização de procedimentos abortivos autorizados por lei federal.\n§ 2º Para os fins desta lei, considera-se adolescentes mulheres entre doze e dezoito anos de idade, não emancipadas.\n§ 3º A autorização mencionada deverá ser formalizada por escrito, contendo:\nI - a identificação completa da adolescente e dos pais ou representantes legais;\nII - a declaração de que foram informados sobre as consequências do aborto para a saúde da gestante, bem como da existência de outras alternativas para a gravidez indesejada,\nIII - a assinatura dos pais ou representantes legais;\nIV - a data e local de emissão.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os estabelecimentos da rede municipal de saúde deverão:\nI - disponibilizar assistência psicológica e social à adolescente e à família, sempre que necessário;\nII - oferecer, de forma clara e acessível, informações sobre alternativas ao aborto para a gravidez indesejada, incluindo:\na) a possibilidade de entrega legal do recém-nascido para adoção, conforme previsto na legislação federal;\nb) acesso às redes de proteção e suporte à maternidade, em parceria com órgãos públicos e entidades assistenciais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Fica estabelecida a obrigatoriedade de envio de relatórios mensais à Secretaria de Saúde informando sobre a ocorrência de abortos em adolescentes, os quais devem ser acompanhados pela respectiva autorização.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O descumprimento do disposto nesta Lei sujeitará os responsáveis pelas unidades de saúde ao pagamento de multa, no valor de 500 (quinhentas) UPFMD, sem prejuízo de outras sanções administrativas cabíveis.\nParágrafo único. Qualquer cidadão ou instituição interessada pode fiscalizar e notificar as autoridades municipais o descumprimento do estabelecido nesta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, de 1° de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.521, de 1 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09520",
+   "short": "Lei 9520/2025",
+   "title": "Lei nº 9.520, de 1 de abril de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20912",
+   "first_law": "lei-2025-09520",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-03",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/20912/lei_no_9520.2025_-_autoriza_a_intervencao_em_imoveis_privados_para_garantir_a_seguranca_em_vias_publicas.pdf",
+     "sha256": "51d0347fbf03dea6bd7ab7d91bbdb24dfaa8a2ebd880043058ae9f2dd76f671a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.520, DE 1° DE ABRIL DE 2025.\nAutoriza a intervenção em imóveis privados para garantir a segurança em vias públicas.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza o Município de Divinópolis a realizar intervenções em áreas particulares lindeiras a vias públicas, cujas condições de superfície, desnível do relevo, com aclives ou declives acentuados, possam representar riscos a transeuntes e de danos ou obstrução de vias públicas regulares.\nParágrafo único. A situação de risco a que alude o caput deverá ser formalmente demonstrada e atestada, por relatório técnico firmado por profissional habilitado, ouvidos os órgãos técnicos da Defesa Civil do Município e da Secretaria Municipal de Trânsito, Segurança Pública e Mobilidade Urbana (SETTRANS).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As intervenções de que trata o art. 1º consistirão na realização de obras necessárias à estabilização do respectivo terreno e/ou taludes, como retaludamento; gabião; escada dissipadora de energia; arrimo ou muro de gravidade; grampeamento de solo; cortina atirantada;\nestacamento; dentre outras técnicas a serem definidas por profissional técnico devidamente habilitado.\nParágrafo único. Quando não se revelar bastante, tanto quanto viável e capaz de atender à segurança viária desejada, a execução de obras, na forma prevista no caput, condicionar-se-á a instauração de procedimento administrativo próprio, na forma da lei, para a respectiva contratação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ressalvando-se casos excepcionais e devidamente fundamentados, a intervenção de que trata o art. 1º ocorrerá apenas em áreas correspondentes a imóveis de propriedade de pessoa física que se encontre em estado de vulnerabilidade econômica e não consiga arcar com a realização das obras necessárias à estabilização, sem comprometimento de sustento próprio e de sua família.\nParágrafo único. A hipossuficiência será confirmada quando a pessoa física for beneficiária do Programa \"Bolsa Família\", ou de outro Programa que eventualmente venha a substituí-lo, desde que mantida sua natureza social; ou ainda através de cadastros mantidos pela Secretaria Municipal de Desenvolvimento Social (SEMDS); pelos Centros de Referência de Assistência Social (CRAS); pelos Centros de Referência Especializado de Assistência Social (CREAS); ou quaisquer outros mecanismos previstos no Sistema Único de Assistência Social (SUAS)\".\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A execução desta Lei ocorrerá por meio de dotações próprias do orçamento, sem prejuízo da abertura de créditos adicionais suplementares ou especiais, conforme o caso, se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta lei entra em vigor na data de sua publicação.\nDivinópolis, de 1° de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.520, de 1 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09519",
+   "short": "Lei 9519/2025",
+   "title": "Lei nº 9.519, de 1 de abril de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20911",
+   "first_law": "lei-2025-09519",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-03",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/20911/lei_no_9519.2025_-_denominacao_de_rua_-_antonio_clementino_pereira.pdf",
+     "sha256": "8d7fb76981e93d145baafda406b75a2e048fc1861ad5bf4c59ef7e3ff928edec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.519, DE 1° DE ABRIL DE 2025.\nDenomina \"Antônio Clementino Pereira\" a Rua \"Um\", localizada entre a Rua \"João Evaristo da Silva\" e a Rua \"Dois\", no bairro Totonho Carvalho, neste Município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Antônio Clementino Pereira\" a Rua \"Um\", localizada entre as Ruas \"João Evaristo da Silva\" e \"Dois\", no bairro Totonho Carvalho, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, à Companhia de Saneamento de Minas Gerais - COPASA, à Companhia Energética de Minas Gerais - CEMIG, às empresas de telefonia e aos Cartórios de Registro de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 1° de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.519, de 1 de abril de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09518",
+   "short": "Lei 9518/2025",
+   "title": "Lei nº 9.518, de 24 de março de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20910",
+   "first_law": "lei-2025-09518",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-03-28",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/20910/lei_no_9518.2025_-_programa_pit_stop_bike.pdf",
+     "sha256": "a8f8870a66e9b73c85ec29b800f613280e9e816ff8b6dd87e4f766cbd5ccea3c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.518, DE 24 DE MARÇO DE 2025.\nAutoriza o Poder Executivo a implantar o Programa denominado \"Pit Stop Bike\" nas vias públicas do Município de Divinópolis e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Poder Executivo a implantar o Programa denominado \"Pit Stop Bike\" nas vias públicas do município de Divinópolis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O \"Pit Stop Bike\" é uma estação de reparos rápidos para bicicletas e deve ser caracterizada como um ponto imóvel, onde serão inseridas as ferramentas básicas e necessárias para a manutenção de uma bicicleta com as seguintes ferramentas:\nI - 01 jogo de chaves Allen, contendo 07 Peças;\nII - 01 chave de boca 8/9;\nIII - 01 chave de boca 10/11;\nIV - 01 chave Phillips;\nV - 01 chave de fenda;\nVI - 01 espátula para pneu;\nVII - 01 alicate multiuso;\nVIII - 01 bomba de ar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo Municipal poderá promover campanhas de divulgação, firmar convênios e parcerias com empresas privadas, instituições ou entidades não governamentais, para a plena consecução dos objetivos visados nesta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A pessoa jurídica participante do Programa \"Pit Stop Bike\" será denominada \"Empresa Amiga do Ciclista\".\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A manutenção e a conservação do \"Pit Stop Bike\" serão de responsabilidade exclusiva da instituição ou empresa que firmar parceria com o Poder Executivo Municipal, garantindo também a exclusividade na divulgação de sua marca ou serviço.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º É vedada a propaganda e a publicidade de:\nI - cunho político ou partidário;\nII - tabagismo e seus derivados;\nIII - bebidas alcoólicas;\nIV - jogos de azar;\nV - produtos cujos componentes possam causar dependência física ou psíquica por utilização indevida;\nVI - fogos de estampido e de artifício;\nVII revistas e publicações contendo material impróprio ou inadequado para crianças e adolescentes.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A estação de reparos rápidos para bicicletas é gratuita, sendo vedada qualquer tipo de cobrança pela utilização dos itens disponíveis.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A substituição das ferramentas e da bomba, caso apresentem algum defeito, será de competência da instituição ou empresa parceira do Município.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O Poder Executivo poderá regulamentar a presente Lei no que lhe couber.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 24 de março de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.518, de 24 de março de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09517",
+   "short": "Lei 9517/2025",
+   "title": "Lei nº 9.517, de 24 de março de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20909",
+   "first_law": "lei-2025-09517",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-03-28",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/20909/lei_no_9517.2025_-_denominacao_de_rua_-_joao_franca_de_oliveira.pdf",
+     "sha256": "50760e70f461bbe39cfe9e91e44c629862025ee7e78aa7cdd20c9d5c6b8ff404",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.517, DE 24 DE MARÇO DE 2025.\nDenomina \"João França de Oliveira\" a Rua \"Dois\", localizada entre as Ruas \"Um\" e \"Pedro Ferreira de Morais\", no bairro Totonho Carvalho, neste Município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"João França de Oliveira\" a Rua \"Dois\", localizada entre as Ruas \"Um\" e \"Pedro Ferreira de Morais\", no bairro Totonho Carvalho, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, à Companhia de Saneamento de Minas Gerais - COPASA, à Companhia Energética de Minas Gerais - CEMIG, às empresas de telefonia e aos Cartórios de Registro de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 24 de março de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.517, de 24 de março de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-09516",
+   "short": "Lei 9516/2025",
+   "title": "Lei nº 9.516, de 20 de março de 2025",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20865",
+   "first_law": "lei-2025-09516",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-03-24",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2025/20865/lei_no_9516.2025_-_calendario_manutencao_dos_espacos_de_esporte_e_lazer.pdf",
+     "sha256": "624ec5d55ad40d08e2224df8ce77547bf91dfc4974901683455c1c1e286209a8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.516, DE 20 DE MARÇO DE 2025.\nAutoriza o Município de Divinópolis a criar o calendário de manutenção preventiva para os espaços públicos voltados ao esporte e lazer e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Município de Divinópolis a criar o calendário de manutenção preventiva para os espaços públicos voltados ao esporte e lazer.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O calendário de manutenção preventiva deverá conter a relação de todos os espaços públicos voltados ao esporte e lazer no Município de Divinópolis e constar ainda as datas em que as manutenções nestes espaços serão realizadas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O calendário de manutenção preventiva será anual e deverá ser comunicado à Câmara Municipal para conhecimento e fiscalização e também deverá ser inserido no site da Prefeitura Municipal de Divinópolis, para conhecimento da população.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 20 de março de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.516, de 20 de março de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
