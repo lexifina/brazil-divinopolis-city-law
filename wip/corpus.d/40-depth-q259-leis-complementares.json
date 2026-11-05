@@ -1,0 +1,259 @@
+{
+ "laws": {
+  "lc-2024-00239": {
+   "label": "Lei Complementar nº 239, de 23 de maio de 2024",
+   "title": "Altera a Lei Complementar nº 192, de 1º de julho de 2019 que cria o Fundo Municipal de Cultura, e dá outras providências e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-05-23",
+   "published": "2024-05-27",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20119",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-00238": {
+   "label": "Lei Complementar nº 238, de 13 de março de 2024",
+   "title": "Altera o art. 26 da Lei Complementar nº 07, de 28 de dezembro de 1991, que aprova o Código Tributário e Fiscal para o Município de Divinópolis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-03-13",
+   "published": "2024-03-14",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19961",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-00236": {
+   "label": "Lei Complementar nº 236, de 5 de dezembro de 2023",
+   "title": "Altera o art. 18 da Lei Complementar n° 07, de 28 de Dezembro de 1991 e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-12-05",
+   "published": "2023-12-07",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19701",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-00235": {
+   "label": "Lei Complementar nº 235, de 16 de novembro de 2023",
+   "title": "Institui o Conselho Municipal de Política Cultural de Divinópolis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-11-16",
+   "published": "2023-11-20",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19642",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2024-00239",
+   "short": "LC 239/2024",
+   "title": "Lei Complementar nº 239, de 23 de maio de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/20119",
+   "first_law": "lc-2024-00239",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-27",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/20119/lei_complementar_no_239_-_2024.pdf",
+     "sha256": "149bf3bf7bc1d849a8984f7042d6c60b975c28dff2bdff3eb5732572a3d01625",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 239, DE 23 MAIO DE 2024.\nAltera a Lei Complementar nº 192, de 1º de julho de 2019 e dá outras providências.\nO Povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome, sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar nº 192, de 1º de julho de 2019, passa a vigorar acrescida do art. 18-A, com a seguinte redação em seu caput:\n\"Art. 18-A. O Comitê Gestor será composto por 07 membros, a serem nomeados por ato do Chefe do Executivo, na seguinte forma:\nI - O Secretário Municipal de Cultura, que o presidirá;\nII - 03 (três) membros indiciados pelo Conselho Municipal de Política Cultural de Divinópolis; III - 03 (três) membros escolhidos pelo Poder Executivo.\"\nParágrafo único. Caberá ao Comitê Gestor gerir o Fundo Municipal de Cultura, estabelecendo a política de aplicação de seus recursos em consonância com a política definida pelo Conselho Municipal de Política Cultural de Divinópolis.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam revogados os art. 4º e 5º da Lei Complementar nº 235, de 16 de novembro de 2023.\nDivinópolis, 23 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 239, de 23 de maio de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-00238",
+   "short": "LC 238/2024",
+   "title": "Lei Complementar nº 238, de 13 de março de 2024",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19961",
+   "first_law": "lc-2024-00238",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-03-14",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2024/19961/lc238.pdf",
+     "sha256": "5aef0ccd8494908c6193df0008156a45bfd8a7a114ff6e86770c8278e0f5c070",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 238, DE 13 DE MARÇO DE 2024 Altera o art. 26 da Lei Complementar nº 07, de 28 de dezembro de 1991, que aprova o Código Tributário e Fiscal para o Município de Divinópolis e dá outras providências.\nO Presidente em exercício da Câmara Municipal de Divinópolis, Vereador Israel da Farmácia, nos termos do § 7º do art. 51 da Lei Orgânica Municipal, promulga a presente Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° O § 1º do art. 26 da Lei Complementar nº 07, de 28 de dezembro de 1991 passa a vigorar com a seguinte redação:\nArt. 26. (…)\n§ 1º Se o contribuinte não concordar com os lançamentos, poderá protocolar reclamação por escrito no prazo máximo de 15 (quinze) dias contados da notificação, hipótese em que ficará suspensa a exigibilidade do crédito e afastada a eventual cobrança de multa e juros de mora referente ao período em que estiver pendente a resposta do órgão fiscal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta Lei Complementar entra em vigor na data da sua publicação.\nDivinópolis, 13 de março de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 238, de 13 de março de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-00236",
+   "short": "LC 236/2023",
+   "title": "Lei Complementar nº 236, de 5 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19701",
+   "first_law": "lc-2023-00236",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-07",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19701/lei_complementar_no_236_-_2023_1.pdf",
+     "sha256": "e877502675f4d07cbfcee91db05989b2c590f2328d2ed16247e059b0da2ea9c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 236, DE 05 DEZEMBRO DE 2023 Altera o art. 18 da Lei Complementar nº 07, de 28 de dezembro de 1991, que aprova o Código Tributário e Fiscal para o Município de Divinópolis, e dá outras providências.\nO Povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome, sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O §3º do art. 18 da Lei Complementar nº 07, de 28 de dezembro de 1991 passa a vigorar com a seguinte redação:\n\"Art. 18. (…)\n§ 3º A cobertura para fins de proteção da laje que não possua divisão interna, banheiro, vaso, pia, tanque, churrasqueira e que não se caracterize como área gourmet, não será considerada área construída (A.C), desde que, caso tenha fechamento nas laterais, este seja inferior a 1,10 m de altura; não se aplicando a mesma regra de fechamento nas laterais para imóveis que estejam construídos a menos de 1,50 m da divisa, situação que exige o fechamento completo da altura sem descaracterizar a exclusão do espaço como área construída (A.C).\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Será permitido escada de acesso à cobertura exclusivamente para manutenção em caixas d'água e antenas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica revogado o §4º do art. 18 da Lei Complementar nº 07, de 28 de dezembro de 1991.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data da sua publicação Divinópolis, 05 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 236, de 5 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-00235",
+   "short": "LC 235/2023",
+   "title": "Lei Complementar nº 235, de 16 de novembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19642",
+   "first_law": "lc-2023-00235",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-20",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19642/lc235-atualizada.pdf",
+     "sha256": "8cb1d4ef7283b655085138bf842165c3465d0b53de63462498d3a798fb18a67f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 235, DE 16 DE NOVEMBRO DE 2023 Institui o Conselho Municipal de Política Cultural de Divinópolis e dá outras providências.\nO Povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome, sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Conselho Municipal de Política Cultural de Divinópolis - CMPC, com competência para:\nI - institucionalizar as relações entre a Administração Pública Municipal e os diversos setores da sociedade civil, com a finalidade de promover uma gestão democrática da política cultural no município;\nII - colaborar com a Secretaria Municipal de Cultura na convocação e organização da Conferência Municipal de Cultura;\nIII - acompanhar e avaliar a execução do Plano Municipal de Cultura;\nIV - manifestar-se sobre propostas de marcos regulatórios que tenham impacto direto ou indireto na Política de Cultura, bem como sobre outros temas que lhe sejam apresentados pela gestão;\nV - articular-se com órgãos federais, estaduais e municipais, voltados às atividades culturais, de modo a assegurar o conhecimento da realidade do Município e um desenvolvimento equilibrado dos programas culturais existentes;\nVI - desempenhar outras atribuições que lhe forem conferidas pelo Executivo.\nParágrafo único. Cabe ainda ao CMPC elaborar seu próprio regimento interno, o qual deverá ser homologado por decreto executivo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O CMPC será composto de forma paritária, com representatividade do Poder Público e da sociedade civil, conforme regulamento, que deverá ser expedido no prazo de até 60 dias da publicação desta Lei Complementar, com observância a:\nI - o Secretário Municipal de Cultura será o membro nato do CMPC, ocupando uma das vagas do Poder Público, tendo a Secretaria Municipal de Cultura como apoio técnico e administrativo;\nII - o mandato será de 2 (dois) anos, permitida a recondução;\nIII - o exercício do mandato de membro do CMPC dar-se-á independentemente de retribuição financeira específica, sendo considerada função de relevante interesse público.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Ementa da Lei Complementar nº 192, de 1º de julho de 2019, passa a vigorar com a seguinte redação:\n\"Cria o Fundo Municipal de Cultura e dá outras providências.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O art. 18 da Lei Complementar nº 192, de 1º de julho de 2019, passa a vigorar acrescido dos incisos I, II e III e com a seguinte redação em seu caput: \"Art. 18. O Comitê Gestor será composto por 07 membros, a serem nomeados por ato do Chefe do Executivo, na seguinte forma:\nI - o Secretário Municipal de Cultura, que o presidirá;\nII - 03 (três) membros indiciados pelo Conselho Municipal de Política Cultural de Divinópolis;\nIII - 03 (três) membros escolhidos pelo Poder Executivo.\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O inciso I do art. 20 da Lei Complementar nº 192, de 1º de julho de 2019, passa a vigorar com a seguinte redação: \"Art. 20. (…)\nI - gerir o Fundo Municipal de Cultura, estabelecendo a política de aplicação de seus recursos em consonância com a política definida pelo Conselho Municipal de Política Cultural de Divinópolis.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Revogam-se os artigos 1º ao 15 da Lei Complementar nº 192, de 1º de julho de 2019.\nDivinópolis, 16 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 235, de 16 de novembro de 2023; dated by its publication date in SAPL. Original wording is preserved under the official PDF's strike-through; only its eight explicit later-repeal annotations are excluded from this historical version."
+    },
+    {
+     "from": "2024-05-27",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19642/lc235-atualizada.pdf",
+     "sha256": "8cb1d4ef7283b655085138bf842165c3465d0b53de63462498d3a798fb18a67f",
+     "changes": {
+      "art-0004": null,
+      "art-0005": null
+     },
+     "credits": {
+      "art-0004": [
+       "lc-2024-00239"
+      ],
+      "art-0005": [
+       "lc-2024-00239"
+      ]
+     },
+     "note": "Articles 4 and 5 are repealed by Lei Complementar 239/2024, art. 3; its art. 2 makes it effective on publication, recorded in SAPL as 27 May 2024. The official LC 235 PDF strikes those articles and names that repealing law."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "Câmara Municipal de Divinópolis, SAPL: earlier complementary laws and dated history of LC 235/2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/api/norma/normajuridica/?page_size=100&ordering=-data&tipo=2",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Divinópolis, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.divinopolis.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Earlier Leis Complementares are recorded as enacted from the official SAPL PDF, credited to each law itself; later changes to other acts are not reconstructed.",
+  "Each version uses the official SAPL publication date and its own immediate-publication commencement clause; the source enactment date must match the PDF closing date.",
+  "Quoted articles of another law remain inside the amending law's own sequential article, rather than becoming independent files of that amending law.",
+  "LC 235/2023 has two source-backed versions: its original wording remains legible beneath the official PDF's strike-through, with eight explicit LC 239 repeal annotations excluded; LC 239 art. 3 repeals articles 4 and 5 from its publication on 27 May 2024. No missing historical word is supplied.",
+  "No OCR or model-generated legal text is included."
+ ],
+ "ai_use": [
+  "GPT-6 wrote job-local orchestration and validation code and selected official-source records. It did not write or alter legal text."
+ ]
+}
