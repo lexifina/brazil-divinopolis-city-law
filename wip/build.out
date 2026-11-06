@@ -1,8 +1,3 @@
-{
- "commits": 382,
- "tags": 764,
- "laws": 35,
- "unexplained": 0,
- "future": 0,
- "main": "c858956d618e69a41a2ffdc7a0b0a26d5841ac40"
-}
+corpus.json has problems:
+  act slug 'lc-2024-00239' must be unique lowercase ASCII and not data/tools
+  act slug 'lc-2024-00238' must be unique lowercase ASCII and not data/tools
