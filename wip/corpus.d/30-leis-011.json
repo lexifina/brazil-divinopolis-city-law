@@ -1,0 +1,1917 @@
+{
+ "country": {
+  "code": "BR-MG-DIVINOPOLIS",
+  "name": "Divinópolis",
+  "slug": "brazil-divinopolis-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Divinópolis (SAPL)",
+   "email": "sapl@divinopolis.mg.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Divinópolis, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.divinopolis.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Divinópolis, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Divinópolis, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.divinopolis.mg.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "34 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-09324": {
+   "label": "Lei nº 9.324, de 29 de dezembro de 2023",
+   "title": "Institui o Programa de Coleta Seletiva de Lixo Eletrônico e Tecnológico (Eletrolixo), na Zona Urbana e Rural do Município de Divinópolis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-12-29",
+   "published": "2024-01-03",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19780",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09319": {
+   "label": "Lei nº 9.319, de 29 de dezembro de 2023",
+   "title": "Altera a Lei 8.476/2018, que dispõe sobre móveis de grande porte, maquinários e veículos abandonados em espaço público no âmbito do Município de Divinópolis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-12-29",
+   "published": "2024-01-02",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19768",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09323": {
+   "label": "Lei nº 9.323, de 27 de dezembro de 2023",
+   "title": "Autoriza o Poder Executivo a alienar imóvel de propriedade do Município, mediante doação com encargos, à sociedade empresária Tricostura Indústria e Comércio LTDA.",
+   "kind": "law",
+   "enacted": "2023-12-27",
+   "published": "2023-12-28",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19774",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09322": {
+   "label": "Lei nº 9.322, de 27 de dezembro de 2023",
+   "title": "Autoriza o Poder Executivo a reconhecer direito e indenizar a sociedade empresária Fundição Santa Rafaela LTDA.",
+   "kind": "law",
+   "enacted": "2023-12-27",
+   "published": "2023-12-28",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19773",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09321": {
+   "label": "Lei nº 9.321, de 27 de dezembro de 2023",
+   "title": "Autoriza aquisição de imóvel para uso da Câmara Municipal de Divinópolis.",
+   "kind": "law",
+   "enacted": "2023-12-27",
+   "published": "2023-12-28",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19772",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09320": {
+   "label": "Lei nº 9.320, de 20 de dezembro de 2023",
+   "title": "Autoriza o Poder Executivo a isentar da taxa de alvará, os eventos esportivos e culturais realizados em nossa cidade, que tenham o apoio da Prefeitura Municipal de Divinópolis, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-12-20",
+   "published": "2023-12-22",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19769",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09318": {
+   "label": "Lei nº 9.318, de 20 de dezembro de 2023",
+   "title": "Autoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o Crédito Adicional Suplementar no montante de R$ 1.757.236,12.",
+   "kind": "law",
+   "enacted": "2023-12-20",
+   "published": "2024-01-22",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19767",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09317": {
+   "label": "Lei nº 9.317, de 19 de dezembro de 2023",
+   "title": "Autoriza o Poder Executivo a abrir na Câmara Municipal de Divinópolis, o crédito especial no montante de R$ 5.000.000,00.",
+   "kind": "law",
+   "enacted": "2023-12-19",
+   "published": "2023-12-22",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19766",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09316": {
+   "label": "Lei nº 9.316, de 15 de dezembro de 2023",
+   "title": "Autoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o crédito adicional suplementar no montante de R$ 1.733.912,99.",
+   "kind": "law",
+   "enacted": "2023-12-15",
+   "published": "2023-12-18",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19722",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09315": {
+   "label": "Lei nº 9.315, de 15 de dezembro de 2023",
+   "title": "Altera as Leis nº 9.246, de 21 de agosto de 2023, e nº 9.273, de 02 de outubro de 2023, que autoriza o Poder Executivo a desafetar e alienar imóvel de propriedade do Município, por meio de doação com encargos, em favor da Organização Comunitária Nova Vida - Projeto Quero Viver.",
+   "kind": "law",
+   "enacted": "2023-12-15",
+   "published": "2023-12-18",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19721",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09312": {
+   "label": "Lei nº 9.312, de 12 de dezembro de 2023",
+   "title": "Autoriza o Poder Executivo a abrir na Secretaria Municipal de Governo o Crédito Adicional Suplementar no montante de R$ 128.050,36.",
+   "kind": "law",
+   "enacted": "2023-12-12",
+   "published": "2023-12-18",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19720",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09310": {
+   "label": "Lei nº 9.310, de 12 de dezembro de 2023",
+   "title": "Institui a Campanha Permanente \"A Mulher na Política\" dispondo sobre medidas de incentivo à participação da mulher na atividade política no Município de Divinópolis.",
+   "kind": "law",
+   "enacted": "2023-12-12",
+   "published": "2023-12-14",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19710",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09308": {
+   "label": "Lei nº 9.308, de 1 de dezembro de 2023",
+   "title": "Declara de utilidade pública a Associação Vem Viver, com sede e foro neste Município.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": "2023-12-07",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19700",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09307": {
+   "label": "Lei nº 9.307, de 1 de dezembro de 2023",
+   "title": "Fica o Município obrigado a publicar no site oficial da Prefeitura de Divinópolis - MG, demonstrativos de arrecadação e de destinação dos recursos decorrentes da aplicação de multas de transito.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": "2023-12-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19688",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09306": {
+   "label": "Lei nº 9.306, de 1 de dezembro de 2023",
+   "title": "Altera a Lei nº 9.186/2023 que dispõe sobre a utilização do cordão de girassol como símbolo para a identificação da pessoa com deficiência oculta no Município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": "2023-12-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19687",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09304": {
+   "label": "Lei nº 9.304, de 1 de dezembro de 2023",
+   "title": "Dispõe sobre a inclusão da Corrida de Pentecostes no Calendário Anual de Esportes de Divinópolis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": "2023-12-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19685",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09301": {
+   "label": "Lei nº 9.301, de 1 de dezembro de 2023",
+   "title": "Altera a Lei nº 8.780, de 02 de dezembro de 2020, que cria o Polo Gastronômico no Município de Divinópolis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": "2023-12-05",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19682",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09300": {
+   "label": "Lei nº 9.300, de 1 de dezembro de 2023",
+   "title": "Dispõe sobre a obrigatoriedade de fixação de placas informativas ou comunicados, nas unidades públicas e privadas de saúde situadas no Município de Divinópolis, que versem sobre a entrega legal, instituída pela Lei nº 13.509, de 22 de novembro de 2017.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": "2023-12-07",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19699",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09297": {
+   "label": "Lei nº 9.297, de 28 de novembro de 2023",
+   "title": "Altera a Lei nº 7.011, de 30 de junho de 2009, que dispõe sobre a constituição do Serviço de Inspeção Municipal - S.I.M e os procedimentos de inspeção sanitária, do processo de produção de bebidas e alimentos de origem animal e/ou vegetal, destinados ao consumo humano e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-11-28",
+   "published": "2023-11-30",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19664",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09296": {
+   "label": "Lei nº 9.296, de 17 de novembro de 2023",
+   "title": "Altera o art. 163 da Lei nº 6.907 de 2008, que dispõe sobre o Código de Posturas do Município de Divinópolis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-11-17",
+   "published": "2023-11-23",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19657",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09295": {
+   "label": "Lei nº 9.295, de 17 de novembro de 2023",
+   "title": "Altera dispositivos da Lei Municipal nº 8.298, de 03 de julho de 2017, que dispõe sobre a organização administrativa da Câmara Municipal de Divinópolis e estabelece o Plano de Cargos, Carreira, Vencimentos e Atribuições de seus Servidores.",
+   "kind": "law",
+   "enacted": "2023-11-17",
+   "published": "2023-11-20",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19643",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09294": {
+   "label": "Lei nº 9.294, de 16 de novembro de 2023",
+   "title": "Autoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o Crédito Adicional Suplementar no montante de R$ 1.887.773,77.",
+   "kind": "law",
+   "enacted": "2023-11-16",
+   "published": "2023-11-20",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19641",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09293": {
+   "label": "Lei nº 9.293, de 10 de novembro de 2023",
+   "title": "Altera a Lei nº 6.870, de 21 de outubro de 2008 - Autoriza o Poder Executivo a adquirir imóvel que menciona, sob a forma de cessão antecipada de área institucional, e repassá-lo, sob a forma de doação simples, ao Estado de Minas Gerais, destinado à construção da residência do Comandante Regional da Polícia Militar do Estado de Minas Gerais.",
+   "kind": "law",
+   "enacted": "2023-11-10",
+   "published": "2023-11-14",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19635",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09292": {
+   "label": "Lei nº 9.292, de 9 de novembro de 2023",
+   "title": "Institui o programa PROGRAMA \"ADOTE UM ATLETA\", objetivando fomentar a prática desportiva mediante apoio a participação de atletas ou equipes Divinopolitanas em competições, representando o Município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-11-09",
+   "published": "2023-11-17",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19636",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09290": {
+   "label": "Lei nº 9.290, de 9 de novembro de 2023",
+   "title": "Denomina Vereador Zé Milton o Complexo Esportivo do Bairro São Sebastião no Município de Divinópolis.",
+   "kind": "law",
+   "enacted": "2023-11-09",
+   "published": "2023-11-13",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19634",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09289": {
+   "label": "Lei nº 9.289, de 23 de outubro de 2023",
+   "title": "Abre na Secretaria Municipal de Educação, o crédito adicional suplementar no montante de R$ 6.530.000,00.",
+   "kind": "law",
+   "enacted": "2023-10-23",
+   "published": "2023-10-25",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19594",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09288": {
+   "label": "Lei nº 9.288, de 23 de outubro de 2023",
+   "title": "Altera o inciso III do art. 2º, o art. 4º e os incisos I e II do art. 5º, da Lei Municipal nº 9.110, de 4 de outubro de 2022, que trata sobre o Programa de Apoio ao Esporte Amador no Município de Divinópolis e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-10-23",
+   "published": "2023-10-26",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19608",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09285": {
+   "label": "Lei nº 9.285, de 20 de outubro de 2023",
+   "title": "Denomina Rua Aristóteles Manoel Fonseca, a Rua 8, situada no Residencial Alta Vista.",
+   "kind": "law",
+   "enacted": "2023-10-20",
+   "published": "2023-10-25",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19595",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09284": {
+   "label": "Lei nº 9.284, de 20 de outubro de 2023",
+   "title": "Denomina Professora Risa Passos, a Rua 6, situada no Prolongamento do Bairro Interlagos.",
+   "kind": "law",
+   "enacted": "2023-10-20",
+   "published": "2023-10-25",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19596",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09283": {
+   "label": "Lei nº 9.283, de 20 de outubro de 2023",
+   "title": "Denomina Maria Evô Correa, a Rua 5, no Bairro Residencial Leblon neste Município.",
+   "kind": "law",
+   "enacted": "2023-10-20",
+   "published": "2023-10-25",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19597",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09282": {
+   "label": "Lei nº 9.282, de 20 de outubro de 2023",
+   "title": "Denomina Renilda Dias, a rua 02 situada no Prolongamento do Bairro Interlagos.",
+   "kind": "law",
+   "enacted": "2023-10-20",
+   "published": "2023-10-25",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19598",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09281": {
+   "label": "Lei nº 9.281, de 19 de outubro de 2023",
+   "title": "Autoriza o Poder Executivo a abrir na Secretaria Municipal de Trânsito e Segurança Pública e Mobilidade Urbana o Crédito Adicional Suplementar no montante de R$ 50.000,00.",
+   "kind": "law",
+   "enacted": "2023-10-19",
+   "published": "2023-10-26",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19606",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09280": {
+   "label": "Lei nº 9.280, de 11 de outubro de 2023",
+   "title": "Autoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o Crédito Adicional Suplementar no montante de R$ 3.326.280,50.",
+   "kind": "law",
+   "enacted": "2023-10-11",
+   "published": "2023-10-17",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19576",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-09279": {
+   "label": "Lei nº 9.279, de 11 de outubro de 2023",
+   "title": "Denomina \"Manoel Canêdo da Silva\" a Rua \"Quarto\", no Bairro Residencial Leblon, neste Município.",
+   "kind": "law",
+   "enacted": "2023-10-11",
+   "published": "2023-10-20",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19590",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-09324",
+   "short": "Lei 9324/2023",
+   "title": "Lei nº 9.324, de 29 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19780",
+   "first_law": "lei-2023-09324",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-03",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19780/lei_no_9324.2023_-_eletrolixo.pdf",
+     "sha256": "0d457c7bd12d33c36c947176bdf3351e3d4719dc21a8c06212478ee3b4406076",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.324, DE 29 DEZEMBRO DE 2023.\nInstitui o Programa de \"Coleta Seletiva de Lixo Eletrônico e Tecnológico - ELETROLIXO\", na zona urbana e rural do Município de Divinópolis e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa de Coleta Seletiva do Lixo Eletrônico e Tecnológico - ELETROLIXO, urbano e rural do Município de Divinópolis.\nParágrafo único. O Programa instituído por esta Lei consiste em ordenar, programar, recolher, transportar e dar correta destinação ao lixo eletrônico e tecnológico, oriundo da zona urbana e rural.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para efeitos desta Lei fica entendido por:\nI - lixo eletrônico e tecnológico: é todo e qualquer tipo de material produzido a partir do descarte de equipamentos eletrônicos, tais como:\na) eletroeletrônicos: micro computadores, celulares, tabletes e assemelhados, como pilhas e baterias;\nb) eletrodomésticos: torradeiras, liquidificadores, televisões, micro-ondas e assemelhados;\nII - ambiente adequado: é a gestão que garanta o correto procedimento para com o lixo eletrônico e tecnológico, a partir do seu descarte, acondicionamento, recolhimento, até a sua destinação final segura;\nIII - descarte adequado: é todo lixo eletrônico e tecnológico descartado num estabelecimento apropriado, que poderá ser providenciado pelo Poder Executivo e/ou por instituição em parceria com o Executivo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São objetivos do Programa de Coleta Seletiva de Lixo Eletrônico e Tecnológico - ELETROLIXO:\nI - conscientização sobre os riscos à saúde e ao meio ambiente, quando o lixo não é descartado corretamente;\nII - incentivar e praticar o correto descarte do lixo;\nIII - manter a regularidade e a continuidade do transporte do lixo, mediante estabelecimento de calendário e/ou cronograma de coleta e destinação final;\nIV - incentivar as pessoas a colaborarem e a participarem da prática do correto descarte do lixo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para o cumprimento do disposto nesta Lei deverá ser elaborado pelo setor competente do Município, um calendário e/ou cronograma para o recolhimento deste tipo de lixo, na zona urbana e na zona rural, que será parte integrante desta Lei.\n§ 1º Serão fixados datas e locais para que as pessoas físicas e jurídicas levem os materiais e equipamentos para descarte e será fixado um cronograma para o transporte deste lixo.\n§ 2º Deverá ser dada ciência à população do conteúdo do calendário e/ou cronograma expresso no caput deste artigo, que será feito pelos veículos de comunicação públicos e privados.\n§ 3º As pessoas físicas e jurídicas são obrigadas a descartar o lixo nos locais indicados para tal finalidade, ficando vedada a colocação deste lixo em outros locais, como beiras de estradas, beiras de rodovias, junto a calçadas, terrenos baldios, contêineres e lixeiras destinadas a lixo não eletrônico e tecnológico - ELETROLIXO.\n§ 4º O recolhimento do lixo poderá ser feito pelo Poder Executivo, trimensalmente, podendo, de acordo com a demanda, ser feito em prazo de tempo menor ou maior, desde que não ultrapasse o prazo máximo de 4 (quatro) meses.\n§ 5º No local e dia indicados no calendário e/ou cronograma para o recolhimento do lixo, as pessoas físicas e jurídicas levarão o mesmo para descarte.\n§ 6º Quando alguém não puder fazer o descarte do lixo no dia marcado e no local mais próximo da sua residência ou imóvel, poderá levar o lixo em qualquer outro local constante no calendário e/ou cronograma.\n§ 7º O Município colocará à disposição do descartador, sem custos, local de descarte e armazenamento do lixo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Após recolhido, o lixo terá a destinação final, em local apropriado para tal, sendo que as pessoas, empresas, entidades e outros, poderão fazer uso deste material descartado mediante prévio cadastramento junto à administração municipal.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Fica autorizada a realização de campanhas de conscientização para o cumprimento desta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Aos infratores desta Lei serão aplicadas as penalizações previstas na legislação municipal vigente ou no decreto que regulamentar a presente Lei.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 29 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.324, de 29 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09319",
+   "short": "Lei 9319/2023",
+   "title": "Lei nº 9.319, de 29 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19768",
+   "first_law": "lei-2023-09319",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-02",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19768/lei_no_9319.2023_-_altera_l_8476-2018_-_copia.pdf",
+     "sha256": "9780410b26c00833d3cab45f2a155be0f468f756fd42420ebfc203e6a845e747",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.319, DE 29 DE DEZEMBRO DE 2023 Altera a Lei nº 8.476 de 2018, que dispõe sobre móveis de grande porte, maquinários e veículos abandonados em espaço público no âmbito do Município de Divinópolis e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei nº 8.476, de 9 de julho de 2018, que dispõe sobre móveis de grande porte, maquinários e veículos abandonados em espaço público no âmbito do Município de Divinópolis e dá outras providências, passa a vigorar acrescida do inciso VII no art. 1º, acrescida da alínea \"j\" no inciso I do § 4º do art. 2º, assim como alteração na redação do § 4º do art. 2º:\n\"Art. 1º (...)\nVII - veículos motorizados ou não, estacionados em via de forma ininterrupta ou com frequência diária, notadamente utilizando os veículos como ambiente de moradia, caracterizando-os como abandono temporário.\"\n\"Art. 2º (...)\n§ 4º Entende-se por abandono ou passível de remoção o objeto que estiver nas seguintes condições:\nI - do veículo:\n...\nj) esteja há mais de 12 horas no local utilizando o veículo estacionado como ambiente de moradia, caracterizando-o como abandono temporário.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 29 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.319, de 29 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09323",
+   "short": "Lei 9323/2023",
+   "title": "Lei nº 9.323, de 27 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19774",
+   "first_law": "lei-2023-09323",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-28",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19774/lei_no_9323.2023_-_doacao_imovel.pdf",
+     "sha256": "a43541f72b11404546c3434597eaeebafbb0515d639107edfc9a33cf66769b16",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.323, DE 27 DEZEMBRO DE 2023.\nAutoriza o Poder Executivo a alienar imóvel de propriedade do Município, mediante doação com encargos, à sociedade empresária Tricostura Indústria e Comércio Ltda.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica o Poder Executivo autorizado a alienar à sociedade empresária Tricostura Indústria e Comércio LTDA., CNPJ 21.859.335/0001-30, mediante doação com encargos, o lote de terreno nº. 080, quadra 153, zona 031, situado no cruzamento das ruas Geraldo Batista de Oliveira e Tupã, nesta cidade, com área de 5.000 m² (cinco mil metros quadrados), conforme matrícula nº 46406, Livro 02, do Cartório de Registro de Imóveis local.\n§ 1º O imóvel descrito no caput se destina à instalação da referida empresa, para o desenvolvimento de atividades econômicas, com a produção de têxteis e de confecções, como incentivo à criação de pontos de trabalho e geração de renda no município de Divinópolis.\n§ 2º A Comissão Municipal de Avaliação Imobiliária atribuiu ao imóvel objeto desta Lei o preço de R$ 695.000,00 (seiscentos e noventa e cinco mil reais), conforme laudo correspondente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A doação tratada nesta Lei, com fundamento no interesse público, sedimentado no fomento ao desenvolvimento econômico local, dar-se-á conforme art. 16, I, \"a\" e § 3º, da Lei Orgânica Municipal e nos termos da Lei nº 3.686/94, mediante o cumprimento dos seguintes encargos pela donatária:\nI - concluir a construção, que deverá ocupar no mínimo 30% (trinta por cento) da metragem do imóvel, iniciando o funcionamento de suas atividades econômicas no prazo máximo de 24 (vinte e quatro) meses, contado da data da assinatura do instrumento de doação, salvo os casos em que, comprovadamente, fique constatada a impossibilidade do início de suas atividades, em virtude da complexidade das obras de construção civil ou da dificuldade encontrada na obtenção de autorização dos órgãos governamentais para o seu funcionamento;\nII - manter ininterrupto o funcionamento da empresa pelo prazo de 10 (dez) anos contados da data de assinatura do instrumento de doação;\nIII - admitir, preferencialmente, trabalhadores residentes no Município de Divinópolis;\nIV - faturar toda a produção de sua unidade de Divinópolis;\nV - não destinar ou utilizar o seu imóvel para outros fins, que não os constantes do ato da concessão de autorização de funcionamento da empresa, pelo prazo mínimo de 10 (dez) anos;\nVI - licenciar toda a sua frota de veículos no município de Divinópolis;\nVII - pagar a título de compensação financeira o valor correspondente R R$ 695.000,00 (seiscentos e noventa e cinco mil reais\nVIII - dotar a área de infraestrutura necessária e adequada à suas operações, como energia elétrica, telefonia, abastecimento de água potável, asfaltamento (se necessário) e tratamento de esgotos sanitários e efluentes industriais, lógica, dados, inclusive manutenção de segurança, ocorrendo sob responsabilidade da donatária todas as despesas necessárias, observando-se às normas legais cabíveis, principalmente, no tocante à apresentação e execução de projetos técnicos, obrigatoriamente apresentados para a aprovação dos órgãos competentes, sendo ainda de responsabilidade dos adquirentes a organização, contratação, realização e demais obrigações quanto a tais obras.\nIX - Observar as regras e exigências contidas no Edital regente do Chamamento Público e respectivo Termo de Referência, no qual a donatária restou selecionada para receber o imóvel descrito nesta Lei em doação onerosa, especialmente, quanto às obrigações mencionadas no item 14.1\n§ 1º Mesmo após o fim do prazo decenal de que tratam os incisos II e V do caput, a donatária ou eventual sucessora, se assim permitido por lei, não poderá cessar as atividades industriais no local objeto desta Lei por período superior a dois anos, sob pena de incidência de multa mensal a ser fixada por decreto executivo, com base no valor atualizado do terreno; condição esta que deverá ser gravada no assento imobiliário do imóvel.\n§ 2º A compensação financeira de que trata o inciso VII do caput possui base no valor atribuído ao terreno, conforme Laudo de Avaliação, e poderá ser integralizada mediante pagamento à vista ou em até 12 (doze) parcelas mensais, sendo os valores devidamente atualizados pela UPMFD, até a data do pagamento, em conformidade com o disposto no inciso II do § 1° do art.\n1º da Lei 3.686/94.\n§ 3º O valor arrecadado a título de compensação financeira, mencionado no § 2º, terá 50% (cinquenta por cento) destinado à indenização de que trata a ação judicial nº. 5013639-70.2023.8.13.0223, em favor da Fundição Santa Rafaela Ltda, quem detinha o domínio útil do imóvel descrito no art. 1º, renunciando-o nos termos do acordo homologado em juízo no referido processo.\n§ 4º Se alegada, a circunstância prevista no inciso I do caput, bem como situação excepcional que motivadamente possa justificar a paralisação de atividades por prazo superior ao estabelecido no § 1º, dependerão de análise a cargo de Comissão Avaliadora/SEMDES.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Na forma do art. 16, § 3º, da Lei Orgânica do Município, o imóvel descrito no art. 1º não poderá ser alienado ou transferido a terceiro, a qualquer título, antes de esgotado o prazo de dez anos, contado da publicação desta Lei, sob pena de reversão.\nParágrafo único. A cláusula contida no caput deverá constar em destaque do ato translativo, sob pena nulidade da doação, independentemente da transcrição integral desse diploma legal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O imóvel de que trata esta Lei será revertido ao patrimônio do Município se descumprido, a qualquer tempo, qualquer um dos encargos estabelecidos no art. 2º, assim como se não der início às atividades no prazo de trinta meses a contar do instrumento de doação mencionado no inciso I do art. 2º, e, ainda, na hipótese de extinção ou qualquer outra forma de cessação das atividades ou finalidades assumidas pela donatária ou eventual sucessora.\n§ 1º Ressalva-se à donatária quanto à possibilidade de prorrogação do prazo contido no caput, mediante justificativa plausível, nos termos do parágrafo único do art. 3º da Lei nº 3.686/94.\n§ 2º Não haverá direito de retenção, por parte da donatária, em hipótese alguma, por benfeitorias realizadas no imóvel, mesmo que estas sejam autorizadas pelo doador, na hipótese de aplicação da reversão.\n§ 3º A reversão do imóvel, decorrente do descumprimento de normas que regem a doação, dar-se-á de pleno direito, a qualquer tempo e sem direito a qualquer tipo de indenização à donatária ou a terceiro, inclusive, em razão de benfeitorias incorporadas ao imóvel ou pelas obras nele realizadas, independentemente de interpelação judicial ou do ajuizamento de qualquer espécie de ação ou de ulterior deliberação legislativa.\n§ 4º A reversão concretizar-se-á por notificação unilateral a cargo do Município ao Cartório de Registro de Imóveis local, que deverá ser averbada como cancelamento da nota cartorária correspondente à doação, constituindo esta como cláusula a ser gravada no ato translativo, sob natureza de cláusula resolutiva e constituição de gravame, para os devidos fins de direito e conhecimento de todos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Nos termos do art. 4º, II, da Lei nº 3.686/94, a escritura pública de doação poderá ser lavrada após 02 (dois) anos do ato que atestar o integral cumprimento dos encargos ou do início das atividades, o que ocorrer primeiro.\nParágrafo único. As despesas para formalização da doação, inclusive, para lavratura da respectiva escritura pública, ocorrerão à conta da donatária.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 27 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.323, de 27 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09322",
+   "short": "Lei 9322/2023",
+   "title": "Lei nº 9.322, de 27 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19773",
+   "first_law": "lei-2023-09322",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-28",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19773/lei_no_9322.2023_-indenizacao_a_sociedade_empresaria_fundicao_santa_rafaela_ltda.pdf",
+     "sha256": "2fc384b1fd38b3d4fc33e844081d990df4cbc24efe4565c49afe7479e6f2727c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.322, DE 27 DE DEZEMBRO DE 2023.\nAutoriza o Poder Executivo a reconhecer direito e indenizar a sociedade empresária Fundição Santa Rafaela Ltda.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado reconhecer o direito de domínio útil e posse autorizada por Chefes do Executivo Municipal, exercidos pela sociedade empresária Fundição Santa Rafaela Ltda., CNPJ 00.317.170/0001-02, relativamente ao lote de terreno nº 12 (atual lote 080), quadra F (atual quadra 153), zona 31, situado na Rua Geraldo Batista de Oliveira (antiga Rua Três), equina com Rua Tupã (antiga Rua Nove), no Centro Industrial Cel. Jovelino Rabelo, com área de 5.000 m² (cinco mil metros quadrados), conforme matrícula nº 46406, Livro 02, do Cartório de Registro de Imóveis local.\n§ 1º O domínio útil e posse autorizada de que trata o caput decorreram de autorização pretérita emanada em favor da referida sociedade empresária, para que pudesse edificar e funcionar suas operações no imóvel de propriedade do Município, com a instalação de forno de fundição e atividades industriais no local, e perseguisse, por seus próprios meios, a regularização fundiária do terreno, diante da necessidade de reversão judicial.\n§ 2º A regularização mencionada no § 1º se deu diante de anterior doação a terceiro, o qual deixou de cumpriu os encargos estabelecidos, ensejando o direcionamento do terreno à sociedade empresária descrita no caput; tratando-se de medida necessária à formalização da doação, a qual não se consumou, mesmo após a decisão judicial proferida no processo nº.\n223.98.018041-6, que cuidou da referida reversão da doação anterior.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Diante do reconhecimento de direito de que trata o art. 1º e sendo de maior interesse público a destinação da área para efetivo e célere fomento da economia local, a considerar a melhor proposta apresentada no procedimento regido pelo Edital de Chamamento Público nº.\n20/2023/SEMDES, com aceitação de encargos, com pagamento do valor integral do preço do imóvel e aproveitamento da área para geração imediata de novos postos de trabalho, fica o Executivo Municipal autorizado a destinar 50% do valor atribuído ao imóvel mencionado nesta Lei, em pagamento à Fundição Santa Rafaela Ltda., a título de indenização.\n§ 1º Além do valor mencionado no caput, equivalente a R$ 347.500,00 (trezentos e quarenta e sete mil e quinhentos reais), integrará a indenização em favor da Fundição Santa Rafaela os valores correspondentes a R$ 4.674,75 (quatro mil, seiscentos e setenta e quatro reais e setenta e cinco centavos) e R$ 1.627,60 (um mil seiscentos e vinte e sete reais e sessenta centavos), acrescidos dos juros, multa e correção monetária a serem calculados no dia do pagamento, referente ao débito de IPTU incidente sobre o próprio imóvel descrito no art. 1º, correspondente ao exercício financeiro de 2023 e eventual lançamento relativo ao IPTU/2024.\n§ 2º Os valores referentes ao crédito tributário, mencionados no § 1º, correspondem a saldo de Dívida Ativa em aberto e a IPTU relativo ao exercício financeiro atual, respectivamente, cujo pagamento à Fundição Santa Rafaela Ltda. dar-se-á mediante imediata compensação, para consequente quitação do crédito tributário.\n§ 3º Os fatos, direitos e obrigações mencionados nesta Lei foram objeto do acordo homologado em juízo, mediante manifestação por Órgão do Ministério Público Estadual, no bojo da ação judicial nº. 5013639-70.2023.8.13.0223.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O pagamento de que trata o art. 2º ficará condicionado à plena e irrevogável quitação por parte da Fundição Santa Rafaela Ltda., nada mais podendo reclamar do Município de Divinópolis em razão de qualquer fato relacionado ao imóvel descrito no art. 1º, seja a que título for.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O imóvel descrito no art. 1º foi previamente avaliado pela Comissão Municipal de Avaliação Imobiliária, que lhe atribuiu o valor de R$ 695.000,00 (seiscentos e noventa e cinco mil reais).\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 27 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.322, de 27 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09321",
+   "short": "Lei 9321/2023",
+   "title": "Lei nº 9.321, de 27 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19772",
+   "first_law": "lei-2023-09321",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-28",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19772/lei9321_e_laudo.pdf",
+     "sha256": "a92f04483260b38d493369e0eb110ee33fd901a90fa10919812105f433424b52",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.321, DE 27 DE DEZEMBRO DE 2023.\nAutoriza aquisição de imóvel para uso da Câmara Municipal de Divinópolis.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Município de Divinópolis autorizado a adquirir, para uso da Câmara Municipal, mediante utilização de recursos próprios do orçamento do Poder Legislativo, o imóvel correspondente ao lote nº 207, quadra 10, zona 17, sublotes 001 a 009, com área de 735m², matrícula nº 155973, Livro 2, do 1º Registro Geral de Imóveis da Comarca de Divinópolis, situado na Rua São Paulo, nesta cidade, de propriedade da Loja Maçônica Estrela do Oeste de Minas, CNPJ 18.291.294/0001-13.\nParágrafo único. O imóvel descrito no caput contém edificação com área total de 862,87m², consistente em um templo maçônico nº 315-A, sublote 001, com área construída de 230,56m²; uma loja comercial nº 315-B, sublote 002, com área construída de 47,23m²; uma loja comercial nº 317, sublote 003, com área construída de 166,54m²; uma sala comercial nº 01/315, sublote 004, com área construída de 34,83m²; uma sala comercial nº 02/315, sublote 005, com área construída de 46,17m²; uma sala comercial nº 03/315, sublote 006, com área construída de 49,41m²;\numa sala comercial nº 04/315, sublote 007, com área construída de 49,41m²; uma sala comercial nº 05/315, sublote 008, com área construída de 22,16m²; uma sala templo maçônico nº 315, 2º pavimento, sublote 009, com área construída de 216,56m².\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Pelo imóvel identificado no art. 1º, o Município pagará ao vendedor a importância de R$ 4.800.000,00 (quatro milhões e oitocentos mil reais), sendo este compatível com o valor de mercado, conforme laudo de avaliação que acompanha esta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Considerando que a iniciativa desta Lei decorre da indicação contida no Ofício nº CM-024/2023, oriundo da Presidência da Câmara Municipal, apontando a necessidade de iniciativa legislativa pelo Executivo, por força do art. 48, § 3º, XI, da Lei Orgânica Municipal, ainda que a aquisição satisfaça anseios do Poder Legislativo e seja suportada com recursos próprios deste, fica reservado à Câmara Municipal a incumbência de formalizar e conduzir o processo de compra, ordenação da respectiva despesa e realização do pagamento, na forma prescrita em lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 27 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.321, de 27 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09320",
+   "short": "Lei 9320/2023",
+   "title": "Lei nº 9.320, de 20 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19769",
+   "first_law": "lei-2023-09320",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-22",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19769/lei_no_9320.2023_-_isencao_de_alvara_eventos_esportivos_e_culturais.pdf",
+     "sha256": "c96aea572a86bd8a5f88464d18befb88e6c883252973c76c2217bc99373a6fdf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.320, DE 20 DE DEZEMBRO DE 2023.\nAutoriza o Poder Executivo a isentar da taxa de alvará, os eventos esportivos e culturais realizados em nossa cidade, que tenham o apoio da Prefeitura Municipal de Divinópolis, e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a isentar da taxa de alvará, os eventos esportivos e culturais realizados em nossa cidade que tenham o apoio da Prefeitura Municipal de Divinópolis.\nParágrafo único. Entendem-se por eventos esportivos e culturais, todos aqueles que tenham como objetivo, a promoção do esporte e da cultura, em quaisquer que sejam seus segmentos, visando proporcionar o bem estar da população.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para fazer jus ao benefício que trata o artigo 1º desta Lei, os promotores dos eventos, deverão dar maciça publicidade ao apoio da Prefeitura Municipal de Divinópolis, Secretaria Municipal de Esportes e/ou Secretaria Municipal de Cultura, de acordo com o tipo de evento, através da divulgação de suas logomarcas, em todo material de propaganda, seja ele impresso, falado, veiculados em rádio, Tv e redes sociais, como forma de compensação pela isenção da referida taxa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O pedido do alvará deverá ser feito diretamente na secretaria responsável, de acordo com o segmento do evento, ou seja, cultural ou esportivo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A isenção da taxa de alvará e o apoio da Prefeitura Municipal de Divinópolis ao evento, não exime os promotores do evento das responsabilidades de quaisquer acontecimentos eventuais que possam ocorrer antes, durante e após a realização do mesmo.\nParágrafo único. Fica a Prefeitura Municipal de Divinópolis isenta de quaisquer responsabilidade em relação ao evento.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data da sua publicação.\nDivinópolis, 20 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.320, de 20 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09318",
+   "short": "Lei 9318/2023",
+   "title": "Lei nº 9.318, de 20 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19767",
+   "first_law": "lei-2023-09318",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-22",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19767/lei_no_9318.2023_-_credito_adicional_semusa.pdf",
+     "sha256": "58a1aef7bf73afddadbcbfa5dd165155900dcc854c55ff3fa5392293907ba3b1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.318, DE 20 DE DEZEMBRO DE 2023.\nAutoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o Crédito Adicional Suplementar no montante de R$ 1.757.236,12.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a abrir na Secretaria Municipal de Saúde, o Crédito Adicional Suplementar no montante de R$ 1.757.236,12 (um milhão, setecentos e cinquenta e sete mil, duzentos e trinta e seis reais e doze centavos), a fim de atender as seguintes despesas:\n02.12.02.10.302.0007.2821 - PISO SALARIAL DOS PROFISSIONAIS DE ENFERMAGEM 3.1.90.11.00 - F. 1583 - Fonte 1605 - Vencimentos e Vantagens Fixas Pessoal Civil.R$ 220.649,54 3.3.50.41.00 - F. 1584 - Fonte 1605 - Contribuições ............................................... R$ 1.375.005,67 3.3.50.85.00 - F. 1585 - Fonte 1605 - Contrato de Gestão......................................... R$ 158.858,33 3.3.70.41.00 - F. 1586 - Fonte 1605 - Contribuições ...................................................... R$ 2.722,58 Total ............................................................................................................... R$ 1.757.236,12\n§ 1º Para dar cobertura à abertura do crédito adicional suplementar mencionado no caput, serão utilizados recursos de excesso de arrecadação, conforme inciso II do art. 43 da Lei Federal nº 4.320/64, e conforme demonstrado no cálculo de tendência de excesso de arrecadação das Fontes 1605 (Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem).\n§ 2º Este crédito vigorará até 31/12/2023.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\nDivinópolis, 20 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.318, de 20 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09317",
+   "short": "Lei 9317/2023",
+   "title": "Lei nº 9.317, de 19 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19766",
+   "first_law": "lei-2023-09317",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-22",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19766/lei_no_9317.2023_-_credito_adicional_camara.pdf",
+     "sha256": "17e0018d0be951b37cf56da098dcd9060edefd154753bc2f20c02f8d88ea7a09",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.317, DE 19 DE DEZEMBRO DE 2023.\nAutoriza o Poder Executivo a abrir na Câmara Municipal de Divinópolis, o crédito especial no montante de R$ 5.000.000,00 (cinco milhões de reais).\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a abrir na Câmara Municipal de Divinópolis, o crédito adicional especial no montante de R$ 5.000.000,00 (cinco milhões de reais), a fim de atender as seguintes despesas:\n01.01.01.01.031.0001.1000 - MODERNIZAÇÃO DE INFRAESTRUTURA FÍSICA E DE EQUIPAMENTOS 4.4.90.61.00 Ficha X - Aquisições de imóveis.............................R$ 5.000.000,00 Total............................................................................................R$ 5.000.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para fazer face às despesas de que trata o art. 1º, fica utilizado o superavit financeiro apurado pelas contas vinculadas do exercício anterior, nos termos do art.\n43 da Lei Federal nº. 4.320/64, sendo que o Grupo da Fonte e Destinação de Recursos é 2 (dois), de acordo com a Instrução Normativa nº 05/2011, Anexo III do TCEMG.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Este crédito vigorará até 31 de dezembro de 2023.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entrará em vigor na data de sua publicação.\nDivinópolis, 19 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.317, de 19 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09316",
+   "short": "Lei 9316/2023",
+   "title": "Lei nº 9.316, de 15 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19722",
+   "first_law": "lei-2023-09316",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-18",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19722/lei_no_9316.2023_-_credito_adicional_semusa_1.pdf",
+     "sha256": "f7aedddbf16107d8f1adf73b9775c83c5e2285736dc97d252b4bb187850a8945",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.316, DE 15 DE DEZEMBRO DE 2023.\nAutoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o crédito adicional suplementar no montante de R$ 1.733.912,99.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a abrir na Secretaria Municipal de Saúde, o crédito adicional suplementar no montante de R$ 1.733.912,99 (um milhão, setecentos e trinta e três mil, novecentos e doze reais e noventa e nove centavos), a fim de atender as seguintes despesas:\n02.12.02.10.302.0007.2821 - PISO SALARIAL DOS PROFISSIONAIS DE ENFERMAGEM 3.1.90.11.00 - F. 1583 - Fonte 1605 - Vencimentos e Vantagens Fixas - Pessoal Civil............................................................................................................................R$ 240.356,79 3.3.50.41.00 - F. 1584 - Fonte 1605 - Contribuições ............................................... R$ 1.320.192,12 3.3.50.85.00 - F. 1585 - Fonte 1605 - Contrato de Gestão......................................... R$ 170.810,00 3.3.70.41.00 - F. 1586 - Fonte 1605 - Contribuições ..................................................... R$ 2.554,08 Total ............................................................................................................... R$ 1.733.912,99\n§ 1º Para dar cobertura à abertura do crédito adicional suplementar mencionado no artigo anterior, serão utilizados recursos de excesso de arrecadação, conforme inciso II do Artigo 43 da Lei 4.320/64, e conforme demonstrado no cálculo de excesso de arrecadação da Fonte 1605 (Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem.\n§ 2º Este crédito vigorará até 31/12/2023.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\nDivinópolis, 15 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.316, de 15 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09315",
+   "short": "Lei 9315/2023",
+   "title": "Lei nº 9.315, de 15 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19721",
+   "first_law": "lei-2023-09315",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-18",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19721/lei_no_9315.2023_-_altera_l_9273_e_9246.pdf",
+     "sha256": "4b26450db1b7dee8506a2ad09c2b9cf61a17dbbfadb3e86ea43a5ff76bfe0d24",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.315, DE 15 DE DEZEMBRO DE 2023.\nAltera as Leis nº 9.246, de 21 de agosto de 2023, e nº 9.273, de 02 de outubro de 2023.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os incisos I, II e parágrafo único do art. 2º da Lei nº 9.246, de 21 de agosto de 2023, passam a vigorar com a seguinte redação:\n\"Art. 2º ...\nI - área de propriedade do Município de Divinópolis, correspondente a arruamento, constante da matrícula de imóvel nº 2747, livro 02, do Cartório de Registro de Imóveis local, no Bairro Interlagos, relativamente a 2.058,20 m² (dois mil e cinquenta e oito metros quadrados e vinte centésimos de metros quadrados), avaliada em R$ 874.000,00 (oitocentos e setenta e quatro mil reais), conforme laudo de avaliação;\nII - área de propriedade da Gerdau Aços Longos S.A. medindo 1.649,67m² (mil e seiscentos e quarenta e nove metros e setenta e sete centésimos de metros quadrados), situada no Bairro Interlagos, correspondentes a partes dos lotes constantes das matrículas nº 15.136, 18.786, 20.200, 28.242, 29.348, 38.388, 52.860, 90.461, 94.668, 94.669, 94.674, 94.690, 107.623, 107.624, 107.625, 1.369, 24.600, 83.613, 87.261, 95.811, 9.801; avaliada em R$ 505.000,00 (quinhentos e cinco mil reais), conforme laudo.\nParágrafo único: Para a transferência de propriedade dos imóveis objeto da permuta será necessário promover a adequação fundiária, mediante desdobro e/ou unificação de áreas, sem prejuízo da imediata imissão na posse, pela Gerdau Aços Longos S.A., a fim de realizar as intervenções e obras pertinentes.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O inciso I do art. 3º da Lei nº 9.246, de 21 de agosto de 2023, passa a vigorar com a seguinte redação:\n\"Art. 3º ...\nI - executar, com recursos próprios, todas as obras necessárias à realocação da Rua Mateus Leme com as dimensões regulares, conforme croqui contido no Termo de Compromisso firmado entre a Gerdau Aços Longos S.A. e o Município de Divinópolis, aos 17/05/2023, o qual integra esta Lei como Anexo Único, dotando a via de redes de drenagem pluvial, de água, de esgotamento sanitário e energia elétrica, inclusive, com iluminação pública, e regular pavimentação.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O caput do art. 1º da Lei nº 9.273, de 02 de outubro de 2023, passa a vigorar com a seguinte redação:\n\"Art. 1º Fica o Poder Executivo autorizado a doar, com encargos, em prol da Organização Comunitária Nova Vida Projeto Quero Viver -, inscrita no CNPJ sob o nº 23.774.300/0001-23, em conformidade com alínea \"a\" inciso I e § 3º do art. 16 da Lei Orgânica Municipal, os lotes nº 194, 204 e 214, quadra nº 279, zona nº 43, com áreas somadas de 1.126,00m² (mil cento e vinte seis metros quadrados), ambos situados às ruas Frei Odulfo e Antônio Gonçalves Gravatá, no bairro São Simão, inscritos sob a matrícula nº 50337, 50338 e 50339, respectivamente, do Livro nº 02, do Cartório de Registro de Imóveis local.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Compõe esta Lei, como Anexo Único, o croqui de que trata o inciso I do art. 3º da Lei nº. 9.246/23.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 15 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.315, de 15 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09312",
+   "short": "Lei 9312/2023",
+   "title": "Lei nº 9.312, de 12 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19720",
+   "first_law": "lei-2023-09312",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-18",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19720/lei_no_9312.2023_-_credito_adicional_segov.pdf",
+     "sha256": "1fdc04464ff010de38036038481d4ca2e87f5bc875211b58061eac01cddb48c8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.312, DE 12 DE DEZEMBRO DE 2023.\nAutoriza o Poder Executivo a abrir na Secretaria Municipal de Governo o crédito adicional suplementar no montante de R$ 128.050,36.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a abrir na Secretaria Municipal de Governo o crédito adicional suplementar no montante de R$ 128.050,36 (cento e vinte e oito mil e cinquenta reais e trinta e seis centavos), a fim de atender as seguintes despesas:\n02.09.03.04.122.0002.2520 - MANUTENÇÃO DAS ATIVIDADES ADMINISTRATIVAS DA ASSESSORIA ESPECIAL DE ASSUNTOS COMUNITÁRIOS 4.4.90.52.00 - F. 0857 - Fonte 1500 - Equipamentos e Material Permanente................................................................................................................R$ 56.050,36 02.09.03.08.244.0002.2521 - MANUTENÇÃO DE PROGRAMAS E EVENTOS NOS BAIRROS E COMUNIDADES RURAIS 4.4.90.52.00 - Fonte 1500 - Equipamentos e Material Permanente.................................................................................................................R$ 45.000,00 02.09.03.08.244.0002.2523 - MANUTENÇÃO DE APOIO A CONSELHOS DE MORADORES DE BAIRROS E ASSOCIAÇÕES 4.4.90.52.00 - Fonte 1500 - Equipamentos e Material Permanente.................................................................................................................R$ 27.000,00 Total ..................................................................................... R$ 128.050,36\nParágrafo único: São os seguintes os recursos necessários à abertura do Crédito Adicional Suplementar mencionado no caput:\n02.09.03.08.244.0002.2523 - MANUTENÇÃO DE APOIO A CONSELHOS DE MORADORES DE BAIRROS E ASSOCIAÇÕES 3.3.50.41.00 - F. 0863 - Fonte 1500 - Contribuições ................... R$ 128.050,36 Total ..................................................................................... R$ 128.050,36\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Este crédito vigorará até 31/12/2023.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nDivinópolis, 12 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.312, de 12 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09310",
+   "short": "Lei 9310/2023",
+   "title": "Lei nº 9.310, de 12 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19710",
+   "first_law": "lei-2023-09310",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-14",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19710/lei_no_9310.2023_-_mulher_na_politica.pdf",
+     "sha256": "b397f6d9f3f9e9540806fd904f4beafd6aa1087804b61244ebae6c61aec7c33d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.310, DE 12 DE DEZEMBRO DE 2023.\nInstitui a Campanha Permanente \"A Mulher na Política\" dispondo sobre medidas de incentivo à participação da mulher na atividade política no Município de Divinópolis.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Campanha Permanente \"A Mulher na Política\", a ser desenvolvida durante todo o ano, com maior intensidade no mês de março e, com a finalidade de incentivar a participação da mulher na atividade política no Município de Divinópolis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Campanha Permanente \"A Mulher na Política\" terá os seguintes objetivos, sem exclusão de outros pertinentes:\nI - conscientizar a sociedade sobre a importância da presença da mulher na política;\nII - incentivar as mulheres filiadas a partidos políticos para concorrerem a cargos eletivos, e as demais para se filiarem a partido político com o qual tenham afinidade ideológica;\nIII - incentivar as jovens mulheres entre dezesseis e dezoito anos para o alistamento eleitoral.\nParágrafo único. A Campanha de que trata esta Lei não será vinculada ou direcionada a um partido político específico, mas tão somente promoverá e incentivará a participação da mulher na política.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para o cumprimento do disposto nesta Lei, o Poder Executivo Municipal poderá celebrar parcerias com órgãos públicos e entidades privadas, objetivando:\nI - A realização de reuniões, palestras, seminários e cursos sobre capacitação atinentes à participação da mulher na política.\nII - A elaboração e distribuição de material informativo sobre os meios de participação na atividade política, os procedimentos para a filiação em partido político e demais informações essenciais a respeito do tema.\nIII - A divulgação de estatísticas, projetos e planos de políticas públicas relacionados à atuação da mulher na política.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo Municipal poderá buscar parcerias e firmar convênios junto às entidades, empresas e demais órgãos da iniciativa privada, para a execução das ações da Campanha \"A Mulher na Política\".\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 12 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.310, de 12 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09308",
+   "short": "Lei 9308/2023",
+   "title": "Lei nº 9.308, de 1 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19700",
+   "first_law": "lei-2023-09308",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-07",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19700/lei_no_9308.2023_-_declaracao_de_utilidade_publica_associacao_vem_viver.pdf",
+     "sha256": "09ef2d92fde68bfdacafa855fb3086fd106e8a11f8dbf8c10507a6b40457fdbf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.308, DE 1º DE DEZEMBRO DE 2023.\nDeclara de utilidade pública a \"Associação Vem Viver\", com sede e foro neste Município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada de utilidade pública a \"Associação Vem Viver\", nome fantasia - Projeto Vem Viver, número de inscrição no CNPJ 45.522.999/0001-77, com sede e foro neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica a entidade declarada de utilidade pública no artigo anterior, obrigada remeter à Câmara Municipal de Divinópolis, anualmente até o dia 30 junho, relatório de suas atividades, dando destaque aos serviços prestado à comunidade no ano anterior, acompanhando do balanço de receita e despesas, confeccionado em documento próprio da entidade, bem como cópia da ata da Diretoria em exercício, sendo assinada pelos seus representantes legais, Presidente, 1º Tesoureiro, 1º Secretário e o Conselho Fiscal Efetivo, que responderão pelas informações prestadas relativas ao período.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 1º de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.308, de 1 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09307",
+   "short": "Lei 9307/2023",
+   "title": "Lei nº 9.307, de 1 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19688",
+   "first_law": "lei-2023-09307",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19688/lei_9307.pdf",
+     "sha256": "14d8e8221ce55e8f415e920c61fbfda263421573ada9470bb13e5ae9e5ab6f50",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.307, DE 1º DE DEZEMBRO DE 2023.\nFica o Município obrigado a publicar no site oficial da Prefeitura de Divinópolis/MG, demonstrativos de arrecadação e de destinação dos recursos decorrentes da aplicação de multas de trânsito.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Município obrigado a publicar mensalmente no site oficial da Prefeitura de Divinópolis, demonstrativos de arrecadação e de destinação dos recursos decorrentes da aplicação de multas de trânsito, derivados do sistema de fiscalização e de de controle da Secretaria Municipal de Trânsito de Divinópolis - SETTRANS.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Demonstrativo de Arrecadação e de Destinação dos Recursos Decorrentes da Aplicação de Multas de Trânsito consistirá de relatório, entre outros, e deverá conter as seguintes informações:\nI - o número total de infrações de transito aplicadas por:\na) equipamentos eletrônicos de fiscalização;\nb) agentes de trânsito, para as infrações realizadas por anotação ou por meio de aplicativo;\nII - valor total arrecadado com multas de trânsito;\nIII - valor total destinado à educação de trânsito;\nIV - valor total destinado à saúde;\nV - valor total destinado ao custeio das atividades de trânsito;\nVI - valor total destinado a outras destinações, com a informação do valor individualizado do repasse a cada destinação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Demonstrativo de Arrecadação e de Destinação dos Recursos Decorrentes da Aplicação de Multas de Trânsito deverá ser publicado no site oficial da Prefeitura de Divinópolis até o dia 15 de cada mês.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo Municipal promoverá a regulamentação dessa Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 1º de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.307, de 1 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09306",
+   "short": "Lei 9306/2023",
+   "title": "Lei nº 9.306, de 1 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19687",
+   "first_law": "lei-2023-09306",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19687/lei_9306_1.pdf",
+     "sha256": "7b3a38573ae412cfd57790b8eca58be7db6ed59ad51699dd5c80bb79c987bdef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.306, DE 1º DE DEZEMBRO DE 2023.\nAltera a Lei nº 9.186 de 2023, que dispõe sobre a utilização do cordão de girassol como símbolo para a identificação da pessoa com deficiência oculta no Município e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica acrescido o Parágrafo único no art. 2º da Lei nº 9.186 de 2023, com a seguinte redação:\n\"Art. 2º (…)\nParágrafo único. As pessoas com Transtorno do Espectro Autista poderão utilizar o Cordão de Quebra-Cabeças, como símbolo, para sua identificação nos termos desta Lei. O Cordão de Quebra-Cabeças deverá ser composto por peças em formato de quebra-cabeças nas cores azul, vermelho e amarelo, e seguir o modelo contido no Anexo Único desta Lei.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O art. 3º da Lei nº 9.186 de 2023, passa a vigorar acrescido dos incisos de I ao VI, com a seguintes redações:\n\"Art. 3º Para os efeitos desta Lei, entende-se por pessoa com deficiência oculta aquela que possui impedimento de longo prazo, de natureza mental, intelectual ou sensorial, que possa impossibilitar sua participação plena e efetiva na sociedade quando em igualdade de condições com as demais pessoas. As deficiências ocultas incluem, mas não se limitam a:\nI - doenças mentais, como depressão, ansiedade, transtorno bipolar e esquizofrenia;\nII - desordens do neurodesenvolvimento, como autismo, TDAH (Transtorno do Déficit de Atenção e Hiperatividade) e dislexia;\nIII - doenças crônicas, como diabetes, doença celíaca, fibromialgia e síndrome da fadiga crônica;\nIV - deficiências auditivas e visuais, como perda auditiva parcial ou total, baixa visão, cegueira parcial ou daltonismo;\nV - doenças autoimunes, como artrite reumatoide, lúpus e esclerose múltipla;\nVI - transtornos alimentares, como anorexia nervosa, bulimia nervosa e compulsão alimentar.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 1º de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.306, de 1 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09304",
+   "short": "Lei 9304/2023",
+   "title": "Lei nº 9.304, de 1 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19685",
+   "first_law": "lei-2023-09304",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19685/lei_9304_1.pdf",
+     "sha256": "5449016805983ef0be977b286b369f57889af851a6488737751493197a2bd6fc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.304, DE 1º DE DEZEMBRO DE 2023.\nDispõe sobre a inclusão da \"Corrida de Pentecostes\" no Calendário Anual de Esportes de Divinópolis e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a inclusão da \"Corrida de Pentecostes\", em caráter permanente, no calendário Anual de Esportes do Município de Divinópolis, sempre no mês de junho em data a ser definida de acordo com as festivas do aniversário da cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A \"Corrida de Pentecostes\" ocorrerá anualmente, sempre no mês de junho, em data a ser definida através da Secretaria Municipal de Esporte e Juventude - SEMEJ, em consonância com as festivas do aniversário da cidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O percurso oficial da disputa é de 10 mil metros, tendo como ponto de partida e de chegada o Poliesportivo do Centro de Divinópolis (Av. Getúlio Vargas), percorrendo as seguintes ruas/avenidas:\n- Av. Getúlio Vargas, virando à esquerda na Rua Itapecerica;\n- Rua Itapecerica, virando à esquerda na Av. Primeiro de Junho;\n- Av. Primeiro de Junho virando à direita na Rua Goiás;\n- Rua Goiás virando à direita na Rua Itambé;\n- Rua Itambé, seguindo até a Rodovia dos Batistas;\n- Rodovia dos Batistas, até Rua Tedinho Alvim;\n- Rua Tedinho Alvim, virando à direita na Rua Itamarandiba;\n- Rua Itamarandiba, até a Av. Jk;\n- Av. Jk, até a Av. Primeiro de Junho;\n- Av. Primeiro de Junho, virando à esquerda na Rua Minas Gerais;\n- Rua Minas Gerais, virando à esquerda na Av. Getúlio Vargas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O percurso alternativo da disputa é de 5 mil metros, tendo como ponto de partida e de chegada o Poliesportivo do Centro de Divinópolis (Av. Getúlio Vargas), percorrendo as seguintes ruas/avenidas:\n- Av. Getúlio Vargas, virando à esquerda na Rua Itapecerica;\n- Rua Itapecerica, virando à esquerda na Av. Primeiro de Junho;\n- Av. Primeiro de Junho virando à direita na Rua Goiás;\n- Rua Goiás virando a direita na Rua Bananal;\n- Rua Bananal virando à direita na rua Minas Gerais;\n- Rua Minas Gerais virando à esquerda na Av. Getúlio Vargas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A organização da \"Corrida de Pentecostes\" ficará a cargo da Prefeitura Municipal de Divinópolis, através da Secretaria de Esporte e Juventude - SEMEJ, podendo contar também com o apoio de qualquer outra organização esportiva, empresa ganhadora do certame licitatório para esta finalidade.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O regulamento da prova de que se trata esta Lei bem como sua execução, será elaborado pela Secretaria de Esporte e Juventude - SEMEJ, ou organização esportiva, empresa ganhadora do certame licitatório para esta finalidade.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação, revogando em específico o de Decreto Lei nº 1.528, de 15 de novembro de 1987.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.304, de 1 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09301",
+   "short": "Lei 9301/2023",
+   "title": "Lei nº 9.301, de 1 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19682",
+   "first_law": "lei-2023-09301",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-05",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19682/lei_9301_1.pdf",
+     "sha256": "c79134a336d77721a078282ec6ae7bcae33d61279b3b31409c4a71d87bb6803b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.301, DE 1º DE DEZEMBRO DE 2023.\nAltera a Lei nº 8.780, de 02 de dezembro de 2020, que cria o Polo Gastronômico no Município de Divinópolis e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 1º da Lei nº 8.780, de 02 de dezembro de 2020, passa a vigorar com a seguinte redação:\n\"Art. 1º Fica designado como Polo Gastronômico do Município de Divinópolis:\nI - Rua Itamarandiba, no Bairro Bom Pastor;\nII - Rua Antônio Olímpio de Morais, Rua Vinte e Um de Abril e Rua Sete de Setembro, no quadrante compreendido entre a Rua São Paulo e a Praça do Mercado, abrangendo trecho das ruas João Notini, Paraíba e Rio de Janeiro;\nIII - Rua Oswaldo Machado Gontijo, entre as ruas Rio de Janeiro e Itapecerica;\nIV - Rua Bahia, entre as ruas Paraíba e Goiás;\nV - Rua Paraíba, entre as ruas Bahia e Oswaldo Machado Gontijo;\nVI - Rua Pitangui em toda sua extensão;\nVII - Av. Rio Grande do Sul entre Minas Gerais e São Paulo e no trecho entre Rio de Janeiro e Itapecerica\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 1º de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.301, de 1 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09300",
+   "short": "Lei 9300/2023",
+   "title": "Lei nº 9.300, de 1 de dezembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19699",
+   "first_law": "lei-2023-09300",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-07",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19699/lei_no_9300.2023_-_placas_informativas_sobre_a_entrega_legal_1.pdf",
+     "sha256": "88e7aab197f597a940ff3788e45346442c37f1d76b6f969755d924e10507b79a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.300, DE 1º DE DEZEMBRO DE 2023.\nDispõe sobre a obrigatoriedade de fixação de placas informativas ou comunicados nas unidades públicas e privadas de saúde situadas no Município de Divinópolis, que versem sobre a entrega legal, instituída pela Lei nº 13.509, de 22 de novembro de 2017.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei dispõe sobre a obrigatoriedade de fixação de placas informativas ou comunicados nas unidades públicas e privadas de saúde situadas no Município de Divinópolis, que versem sobre a entrega legal, instituída pela Lei nº 13.509, de 22 de novembro de 2017.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Todas as unidades públicas e privadas de saúde situadas no Município de Divinópolis devem manter afixadas placas informativas ou comunicados, em locais de fácil visualização, com os seguintes dizeres:\n\"A entrega de filho para adoção, mesmo durante a gravidez, não constitui crime.\nCaso você queira fazê-la, ou conheça alguém nesta situação, procure a justiça da infância e da juventude. Além de legal, o procedimento é sigiloso. Lei nº 13.509, de 2017\".\nParágrafo único. As placas informativas ou comunicados previstos no caput devem conter ainda o endereço e telefone atualizado do Juizado da Infância e da Juventude.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 1º de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.300, de 1 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09297",
+   "short": "Lei 9297/2023",
+   "title": "Lei nº 9.297, de 28 de novembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19664",
+   "first_law": "lei-2023-09297",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-30",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19664/lei_no_9297.2023_-_altera_l_7011.pdf",
+     "sha256": "bd6b6ad39e69f311ff08a3f31b5b769e33853e35d4672eea0c24678ef1b6ee33",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.297, DE 28 DE NOVEMBRO DE 2023.\nAltera a Lei nº 7.011, de 30 de junho de 2009, que dispõe sobre a constituição do Serviço de Inspeção Municipal - S.I.M e os procedimentos de inspeção sanitária, do processo de produção de bebidas e alimentos de origem animal e/ou vegetal, destinados ao consumo humano e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os §§ 3º e 4º do art. 2º da Lei nº 7.011 de 2009, passam a vigorar com a seguinte redação:\n\"Art. 2º (…) (…)\n§ 3º Será obrigatória no momento do abate a presença do responsável técnico referido no § 2º, em matadouros e/ou abatedouros, que deverão ser credenciados pela Administração Municipal, conforme normas pertinentes.\n§ 4º Sem prejuízo da obrigatoriedade a que menciona o § 3º, poderá em qualquer fase do abate, comparecer o agente de fiscalização para inspeção ante e post-mortem dos animais, inclusive carcaças.''\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 28 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.297, de 28 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09296",
+   "short": "Lei 9296/2023",
+   "title": "Lei nº 9.296, de 17 de novembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19657",
+   "first_law": "lei-2023-09296",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-23",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19657/lei_no_9296.2023_-_altera_l_6907-2008_1.pdf",
+     "sha256": "c0bf60c03d2e5f09a5bcacd7e6af1fcab91a5cb23c681b6c69bf368af27032a3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.296, DE 17 DE NOVEMBRO DE 2023.\nAltera o art. 163 da Lei nº 6.907 de 2008, que dispõe sobre o Código de Posturas do Município de Divinópolis e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O caput do art. 163 da Lei nº 6.907 de 2008, que dispõe sobre o Código de Posturas do Município de Divinópolis e dá outras providências, passa a vigorar com a seguinte redação:\n\"Art. 163. Na execução de obras de qualquer natureza em vias e logradouros públicos, serão de inteira responsabilidade do órgão executor ou contratante, a limpeza e a recuperação completa das condições originais de pisos, passeios, sarjetas, guias e outros elementos, eventualmente danificados, salvo se lei especial dispuser de forma diversa.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 17 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.296, de 17 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09295",
+   "short": "Lei 9295/2023",
+   "title": "Lei nº 9.295, de 17 de novembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19643",
+   "first_law": "lei-2023-09295",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-20",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19643/lei9295.pdf",
+     "sha256": "585cced08b589f0545f8f0536cfe5003303b811bd80c26ccb42524951ef47c42",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.295, DE 17 DE NOVEMBRO DE 2023 Altera dispositivos da Lei Municipal nº 8.298, de 03 de julho de 2017, que dispõe sobre a organização administrativa da Câmara Municipal de Divinópolis e estabelece o Plano de Cargos, Carreira, Vencimentos e Atribuições de seus Servidores.\nO Presidente em exercício da Câmara Municipal de Divinópolis, Vereador Israel da Farmácia, nos termos do § 7º do art. 51 da Lei Orgânica Municipal, promulga a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 8º, inciso III, da Lei Municipal nº 8.298, de 03 de julho de 2017, passa a vigorar acrescido da alínea \"h\", com a seguinte redação:\n\"Art. 8º (…)\nIII - (…)\nh) Assessoria Especial de Apoio ao Plenário e Procedimentos Regimentais.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O parágrafo único do art. 20, da Lei Municipal nº 8.298, de 03 de julho de 2017, passa a vigorar com a seguinte redação:\n\"Art. 20 (…)\nParágrafo Único. O cargo de Assessor Jurídico da Comissão de Direitos Humanos e Defesa Social é cargo em comissão de recrutamento restrito na estrutura administrativa da Câmara Municipal e será exercido por servidor efetivo portador de diploma de curso superior em Direito em instituição reconhecida pelos órgãos competentes e inscrito na Ordem dos Advogados do Brasil.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O art. 27, da Lei Municipal nº 8.298, de 03 de julho de 2017, passa a vigorar acrescido do inciso III, com a seguinte redação:\n\"Art. 27. (…)\nIII - Coordenador de Manutenção e Conservação Mobiliária.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Acrescenta o art. 29-A à Lei Municipal nº 8.298, de 03 de julho de 2017, com a seguinte redação:\n\"Art. 29-A. Compete ao Coordenador de Manutenção e Conservação Mobiliária:\nI - em relação ao pessoal sob sua subordinação, exercer a chefia imediata,fiscalizar o cumprimento das ordens emanadas da autoridade superior, e controlar os atos praticados;\nII - zelar pelo cumprimento efetivo das normas e procedimentos operacionais estabelecidos pelos órgãos hierarquicamente superiores na estrutura administrativa da Câmara Municipal;\nIII - assessorar o Secretário Geral da Câmara nas medidas de conservação,indicação de intervenção, adaptação, manutenção, e controle do patrimônio imobiliário da Câmara Municipal;\nIV - coordenar o levantamento dos dados e das informações necessárias à preparação dos demonstrativos patrimoniais;\nV - desenvolver e desempenhar outras atividades inerentes à área, que lhes forem atribuídas pelo Secretário Geral da Câmara Municipal.\nParágrafo único. O cargo de Coordenador de Manutenção e Conservação Mobiliária é cargo em comissão de recrutamento amplo na estrutura administrativa da Câmara Municipal e será exercido por portador de diploma de conclusão do ensino médio em instituição reconhecida pelos órgãos competentes ou detentor de experiência na Administração Pública de no mínimo 02 (dois) anos, comprovada através de documentos idôneos que deverão ser formalmente aceitos pelo Presidente da Câmara Municipal e arquivados na pasta funcional do servidor nomeado.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O inciso II do art. 35, da Lei Municipal nº 8.298, de 03 de julho de 2017, passa a vigorar com a seguinte redação:\n\"Art. 35. (…) (…)\nII - Diretoria Contábil, Financeira e Orçamentária:\na) Analista Legislativo - Especialidade Contabilidade.\"\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O art. 40, da Lei Municipal nº 8.298, de 03 de julho de 2017, passa a vigorar acrescido do inciso XXVI, com a seguinte redação:\n\"Art. 40 (…)\nXXVI - exercer as atividades de catalogação, inventário e controle do patrimônio da Câmara Municipal, e coordenar os levantamentos de dados e informações necessários à preparação dos demonstrativos patrimoniais.\"\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Fica suprimido o art. 41, da Lei Municipal nº 8.298, de 03 de julho de 2017:\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O art. 53, inciso I, da Lei Municipal nº 8.298, de 03 de julho de 2017, passa a vigorar com a seguinte redação:\n\"Art. 53. (…)\na) Assessoria Especial de Apoio ao Plenário e Procedimentos Regimentais;\nb) Coordenação de Apoio ao Vereador;\nc) Coordenação de Apoio ao Processo Legislativo;\nd) Assistente de Processo Legislativo;\ne) SAV - Serviço de Apoio ao Vereador.\"\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Acrescenta o art. 54-A à Lei Municipal nº 8.298, de 03 de julho de 2017, com a seguinte redação:\n\"Art. 54-A. Compete à Assessoria Especial de Apoio ao Plenário e Procedimentos Regimentais:\nI - assessorar o Diretor Legislativo da Câmara nas atividades inerentes ao processo legislativo;\nII - operar equipamentos disponíveis e os sistemas e recursos informatizados,na execução de suas atividades;\nIII - prestar orientações aos vereadores sobre os procedimentos a serem seguidos durante as sessões;\nIV - monitorar o cumprimento do regimento interno da câmara durante assessões, assegurando que os ritos sejam seguidos adequadamente.\nV - dar encaminhamento aos requerimentos, indicações, moções e outros documentos legislativos, garantindo que estejam em conformidade com com o regimento interno.\nVI - sugerir otimizações nos procedimentos regimentais, visando agilizar o processo legislativo sem comprometer a qualidade das deliberações;\nVII - acompanhar a realização de audiências públicas e debates temático;\nVIII - manter registros precisos e atualizados das sessões, proposições e documentos relacionados ao plenário e aos procedimentos regimentais;\nIX - prestar atendimento aos vereadores e ao público em geral, esclarecendo dúvidas sobre o processo legislativo e os procedimentos da câmara;\nX - desenvolver e desempenhar outras atividades inerentes à área, que lhes forem atribuídas pelo Diretor Legislativo da Câmara Municipal.\nParágrafo único. O cargo de Assessoria Especial de Apoio ao Plenário e Procedimentos Regimentais é cargo em comissão de recrutamento amplo na estrutura administrativa da Câmara Municipal e será exercido por portador de diploma de conclusão do ensino médio em instituição reconhecida pelos órgãos competentes ou detentor de experiência na Administração Pública de no mínimo 02 (dois) anos em atividades correlatas ao processo legislativo, comprovada por meio de documentos idôneos que deverão ser formalmente aceitos pelo Presidente da Câmara Municipal e arquivados na pasta funcional do servidor nomeado.\"\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O art. 61, da Lei Municipal nº 8.298, de 03 de julho de 2017, passa a vigorar com a seguinte redação:\n\"Art. 61. São serviços da Câmara Municipal o Centro de Atendimento ao Cidadão - CAC, o Núcleo de Licitações e o Núcleo de Contratos Administrativos e Convênios, todos normatizados por regimento próprio e subordinados diretamente ao Secretário Geral e ao Presidente da Câmara Municipal.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O art. 63, da Lei Municipal nº 8.298, de 03 de julho de 2017, passa a vigorar com a seguinte redação:\n\"Art. 63. Art. 63. São atribuições do Núcleo de Licitações da Câmara Municipal:\nI - organizar e executar as licitações da Câmara;\nII - por seu Agente de Contratações ou Pregoeiro receber os processos licitatórios e elaborar com o auxílio da Procuradoria da Câmara Municipal, se necessário, os editais de licitação, acompanhando e orientando a fase interna do processo licitatório, e conduzindo os trabalhos da respectiva equipe de apoio, se houver;\nIII - encaminhar editais de licitação para a emissão de parecer, efetuando,após aprovação, a publicação dos mesmos;\nIV - acolher, julgar e responder às impugnações de edital nos termos da legislação vigente;\nV - promover o credenciamento dos licitantes interessados em participar da seção pública de pregões presenciais, bem como promover, em sendo o caso, a análise prévia das propostas de preço dos produtos ofertados em pregões eletrônicos e abrir a sessão pública do pregão, no dia e horário preestabelecidos no instrumento convocatório;\nVI - receber, examinar e julgar propostas de preço e documentos de habilitação referentes a licitações eletrônicas e presenciais;\nVII - realizar consultas, junto ao setor interessado no produto ou serviço a ser contratado, visando esclarecer dúvidas relacionadas à qualidade e ao atendimento das especificações constantes no edital da licitação;\nVIII - promover, quando necessário, diligências destinadas a esclarecer ou a complementar a instrução do processo;\nIX - receber, analisar e emitir parecer sobre recursos interpostos contra as decisões em processos licitatórios, relacionadas à fase de julgamento das propostas e/ou de habilitação de licitantes, encaminhando o processo ao Presidente da Câmara Municipal, devidamente instruído para julgamento, decisão e conclusão final da licitação;\nX - encaminhar à Presidência da Câmara Municipal os processos licitatórios conclusos para homologação;\nParágrafo único. As atividades de competência do Núcleo de Licitações da Câmara Municipal serão exercidas por servidor efetivo do quadro funcional da Câmara Municipal mediante designação do Presidente da Câmara Municipal como agente de contratações, que poderá também designar, a pedido do Pregoeiro, a respectiva comissão de contratações.\"\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Os incisos I e II do art. 64, da Lei Municipal nº 8.298, de 03 de julho de 2017, passam a vigorar com a seguinte redação:\n\"Art. 64. (…)\nI - em cooperação com a Diretoria de Administração e Suprimentos da Câmara Municipal efetuar levantamentos, estudos, projetos e análise nos termos de referência de licitações de materiais, equipamentos e serviços para o desencadeamento das licitações através do Núcleo de Licitações da Câmara;\nII - realizar a gestão dos contratos e convênios administrativos celebrados pela Câmara Municipal, auxiliando a Diretoria de Administração e Suprimentos da Câmara Municipal na elaboração dos processos de dispensa e inexigibilidade de licitação relacionados à aquisição de materiais, equipamentos e contratação de serviços;\"\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. O art. 87, da Lei Municipal nº 8.298, de 03 de julho de 2017, passam a vigorar com a seguinte redação:\n\"Art. 87. Sem prejuízo das gratificações de função concedidas aos servidores, é facultado ao Presidente da Câmara Municipal em razão do exercício pelo servidor ocupante de cargo efetivo de atribuições especiais junto à Presidência da Câmara, à Mesa Diretora, às Comissões Parlamentares permanentes e especiais, aos órgãos administrativos de direção da Câmara, à Escola do Legislativo, à Comissão de contratações, ao Núcleo de Licitações, e ao Núcleo de Gestão de Contratos Administrativos e Convênios da Câmara Municipal, conceder gratificações de função em caráter temporário, mediante expedição de ato próprio estabelecendo a natureza especial das atribuições a serem desenvolvidas e a temporalidade da concessão da vantagem.\"\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Fica alterado o vencimento dos cargos de Técnico Legislativo - Apoio Administrativo e Técnico Legislativo - Informática, constante das tabelas dos anexos II e III-I da Lei nº 8.298, de 03 de julho de 2017, passando o vencimento inicial da carreira a corresponder a R$ 4.752,63 (quatro mil, setecentos e cinquenta e dois reais e sessenta e três centavos).\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Fica alterado o vencimento do cargo de Analista Legislativo - Especialidade Tecnologia da Informação, constante das tabelas dos anexos II e III-II da Lei nº 8.298, de 03 de julho de 2017, passando o vencimento inicial da carreira a corresponder a R$ 8.445,54 (oito mil, quatrocentos e quarenta e cinco reais e cinquenta e quatro centavos).\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Fica alterado o vencimento do cargo de Coordenador, constante das tabelas dos anexos II-II e III-III da Lei nº 8.298, de 03 de julho de 2017, passando o vencimento inicial a corresponder a R$ 2.313,18 (dois mil, trezentos e treze reais e dezoito centavos).\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Fica fixado o vencimento inicial do cargo de Assessor Especial de Apoio ao Plenário e Procedimentos Regimentais, constante das tabelas dos anexos II-II e III-III da Lei nº 8.298, de 03 de julho de 2017, no valor de R$ 3.381,08 (três mil, trezentos e oitenta e um reais e oito centavos).\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Os Anexos da Lei Municipal nº 8.298, de 03 de julho de 2017, passam a vigorar com a seguinte redação:\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 17 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.295, de 17 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09294",
+   "short": "Lei 9294/2023",
+   "title": "Lei nº 9.294, de 16 de novembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19641",
+   "first_law": "lei-2023-09294",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-20",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19641/lei_no_9294.2023_-_credito_adicional_semusa.pdf",
+     "sha256": "3e48202b4d08946767733c39ead3722e45613bcf39438323f4fd775fd602b9a3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.294, DE 16 DE NOVEMBRO DE 2023.\nAutoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o Crédito Adicional Suplementar no montante de R$ 1.887.773,77.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a abrir na Secretaria Municipal de Saúde, o Crédito Adicional Suplementar no montante de R$ 1.887.773,77 (um milhão, oitocentos e oitenta e sete mil, setecentos e setenta e três reais e setenta e sete centavos), a fim de atender as seguintes despesas:\n02.12.02.10.302.0007.2821 - PISO SALARIAL DOS PROFISSIONAIS DE ENFERMAGEM 3.1.90.11.00 - F. 1583 - Fonte 1605 - Vencimentos e Vantagens Fixas - Pessoal Civil............................................................................................................................R$ 257.432,31 3.3.50.41.00 - F. 1584 - Fonte 1605 - Contribuições ............................................... R$ 1.460.227,38 3.3.50.85.00 - F. 1585 - Fonte 1605 - Contrato de Gestão......................................... R$ 167.560,00 3.3.70.41.00 - F. 1586 - Fonte 1605 - Contribuições ...................................................... R$ 2.554,08 Total ............................................................................................................... R$ 1.887.773,77\n§ 1º Para dar cobertura à abertura do crédito especial mencionado no caput, serão utilizados recursos de excesso de arrecadação, conforme inciso II do art. 43 da Lei Federal nº 4.320/64, e demonstrado no cálculo de tendência de excesso de arrecadação da Fonte 1605 (Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem).\n§ 2º Este crédito vigorará até 31/12/2023.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\nDivinópolis, 16 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.294, de 16 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09293",
+   "short": "Lei 9293/2023",
+   "title": "Lei nº 9.293, de 10 de novembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19635",
+   "first_law": "lei-2023-09293",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-14",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19635/lei_no_9293.2023_-_altera_l_6870-2008.pdf",
+     "sha256": "1872a89f8aa13fc3290708b2cbcb57b856f0254ed68ac9ace537367779fa5e8f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.293, DE 10 DE NOVEMBRODE 2023.\nAltera a Lei nº 6.870, de 21 de outubro de 2008, autoriza o Poder Executivo a adquirir imóvel que menciona, sob a forma de cessão antecipada de área institucional, e repassá-lo, sob a forma de doação simples, ao Estado de Minas Gerais, destinado à construção da residência do Comandante Regional da Polícia Militar do Estado de Minas Gerais.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 3º da Lei nº. 6.870, de 21 de outubro de 2008, passa a vigorar acrescido do parágrafo único e com a seguinte redação em seu caput:\n\" Art. 3º A aquisição e subsequente doação tratadas nesta Lei destinam-se ao uso do imóvel pela Polícia Militar do Estado de Minas Gerais - PMMG.\nParágrafo único. Eventual alienação do imóvel objeto da doação autorizada na forma do art. 1º fica condicionada à utilização integral do recurso financeiro apurado para construção ou aquisição de bem imóvel destinado também ao uso pela PMMG.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 10 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.293, de 10 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09292",
+   "short": "Lei 9292/2023",
+   "title": "Lei nº 9.292, de 9 de novembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19636",
+   "first_law": "lei-2023-09292",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-17",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19636/lei_no_9292.2023_-_programa_adote_um_atleta_1.pdf",
+     "sha256": "286dd52c06269dce779a6a3b4f74fdbf3aaa5c115a5a29820d23dbcb68b53735",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.292, DE 09 DE NOVEMBRODE 2023.\nInstitui o Programa \"Adote um Atleta\", objetivando fomentar a prática desportiva mediante apoio à participação de atletas ou equipes divinopolitanas em competições, representando o Município e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica pela presente Lei, criado no âmbito do Município de Divinópolis, o Programa \"Adote um Atleta\", objetivando fomentar a prática desportiva mediante apoio ao treinamento e participação em competições de atletas ou equipes de atletas, representando o Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo a celebrar convênio com empresas públicas, de economia mista e privada, associações desportivas, clubes e instituições de ensino, para implantação do Programa \"Adote um Atleta\", com a finalidade de patrocinar o transporte, treinamento e participação em competições de atletas ou equipes, representando o Município de Divinópolis, assegurada a divulgação da entidade e patrocinador desta.\n§ 1º A Secretaria Municipal de Esporte e Juventude - SEMEJ, deverá adotar todos os procedimentos necessários para credenciar e celebrar convênios com empresas públicas, de economia mista e privadas, que tenham interesse em participar do Programa \"Adote um Atleta\".\n§ 2º A Secretaria Municipal de Esporte e Juventude - SEMEJ, deverá promover ainda um credenciamento público dos atletas e associações aptos a serem adotados, podendo estes serem beneficiados por esta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Caberão às partes interessadas estabelecer de comum acordo, as responsabilidades financeiras de cada uma em relação aos custos da modalidade (taxas de federação, arbitragem, transportes, alimentação, estadias, salários de atletas e/ou membros da comissão técnica, ou qualquer outra despesa).\nParágrafo único. Os recursos recebidos pelo convênio serão depositados na conta do Fundo Municipal do Esporte (Lei nº 6173, de 17 de maio de 2005), e serão administrados pela Secretaria Municipal de Esporte e Juventude - SEMEJ, no caso da conveniada, repassar diretamente o subsídio ao atleta ou à equipe, a Secretaria fiscalizará o repasse.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Competirá à Secretaria Municipal de Esporte e Juventude - SEMEJ, como participante atuante, fiscalizar o exato cumprimento do convênio celebrado.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Como estímulo ao Programa \"Adote um Atleta\" as entidades conveniadas poderão instalar elementos de publicidade nos locais de competição, administrados pela Secretaria Municipal de Esporte e Juventude, nos padrões e dimensões compatíveis com o aspecto arquitetônico e urbanístico e com a aprovação da SEMEJ, considerando-se os tipos de elementos de publicidade, onde serão instalados e respeitando as normas estabelecidas pelas emissoras de televisão nas transmissões das competições.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A entidade conveniada apresentará a documentação relativa a sua habilitação jurídica e regularidade fiscal.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As despesas decorrentes com a execução da presente Lei, correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Executivo regulamentará a presente Lei através de decreto próprio.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 09 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.292, de 9 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09290",
+   "short": "Lei 9290/2023",
+   "title": "Lei nº 9.290, de 9 de novembro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19634",
+   "first_law": "lei-2023-09290",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-13",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19634/lei_no_9290.2023_-_denomina_ze_milton_-_complexo_esportivo_sao_sebastiao_1.pdf",
+     "sha256": "d2dd4a0778424400c929440d032fb1fe9c9a42ea067a1b3ba3289212eba4d8a2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.290, DE 09 DE NOVEMBRODE 2023.\nDenomina \"Vereador Zé Milton\" o Complexo Esportivo do Bairro São Sebastião, no Município de Divinópolis.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado \"Vereador Zé Milton\", o próprio municipal correspondente ao Complexo Esportivo do Bairro São Sebastião, neste município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo Municipal providenciará a colocação de placa indicativa no local, com adoção das providências pertinentes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Constitui parte integrante desta Lei a respectiva justificativa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entra em vigor na data de sua publicação.\nDivinópolis, 09 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.290, de 9 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09289",
+   "short": "Lei 9289/2023",
+   "title": "Lei nº 9.289, de 23 de outubro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19594",
+   "first_law": "lei-2023-09289",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-25",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19594/lei_no_9289.2023_-_credito_adicional_semed.pdf",
+     "sha256": "fe2f2632e42f1f0102a4df884517d77d5048ee333c7b870422f8a987d4573742",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.289, DE 23 DE OUTUBRO DE 2023.\nAbre na Secretaria Municipal de Educação, o crédito adicional suplementar no montante de R$ 6.530.000,00.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica aberto na Secretaria Municipal de Educação, o crédito adicional suplementar no montante de R$ 6.530.000,00 (seis milhões, quinhentos e trinta mil reais), a fim de atender as seguintes despesas:\n02.06.01.12.122.0006.2350 - MANUTENÇÃO DAS ATIVIDADES ADMINISTRATIVAS DA SECRETARIA MUNICIPAL DE EDUCAÇÃO 3.3.90.39.00 - F. 0564 - Fonte 1500 - Outros Serviços de Terceiros - Pessoa Jurídica ............ R$ 200.000,00 02.06.01.12.361.0006.2357 - MANUTENÇÃO DAS ATIVIDADES DO ENSINO FUNDAMENTAL 3.3.90.39.00 - F. 0595 - Fonte 1500 - Outros Serviços de Terceiros - Pessoa Jurídica ......... R$ 2.600.000,00 02.06.01.12.365.0006.2360 - MANUTENÇÃO DAS ATIVIDADES DA EDUCAÇÃO INFANTIL 3.3.90.39.00 - F. 0618 - Fonte 1500 - Outros Serviços de Terceiros - Pessoa Jurídica ......... R$ 3.700.000,00 02.06.01.12.367.0006.2362 - MANUTENÇÃO DAS ATIVIDADES DA EDUCAÇÃO ESPECIAL 3.3.90.39.00 - F. 0652 - Fonte 1500 - Outros Serviços de Terceiros - Pessoa Jurídica .............. R$ 30.000,00 Total ................................................................................................................................ R$ 6.530.000,00\n§ 1º São os seguintes os recursos necessários à abertura do crédito adicional suplementar mencionado no artigo anterior:\n02.06.01.12.122.0006.2350 - MANUTENÇÃO DAS ATIVIDADES ADMINISTRATIVAS DA SECRETARIA MUNICIPAL DE EDUCAÇÃO 3.3.90.92.00 - F. 0568 - Fonte 1500 - Despesas de Exercícios Anteriores.............................. R$ 110.000,00 4.4.90.52.00 - F. 0572 - Fonte 1500 - Equipamentos e Material Permanente ......................... R$ 50.000,00 02.06.01.12.361.0006.1350 - AMPLIAÇÃO E CONSERVAÇÃO DA REDE FÍSICA ESCOLAR DO ENSINO FUNDAMENTAL 4.4.90.61.00 - F. 0587 - Fonte 1500 - Aquisição de Imóveis ................................................. R$ 740.000,00 02.06.01.12.361.0006.2357 - MANUTENÇÃO DAS ATIVIDADES DO ENSINO FUNDAMENTAL 4.4.90.52.00 - F. 0600 - Fonte 1500 - Equipamentos e Material Permanente ....................... R$ 300.000,00 02.06.01.12.365.0006.1351 - AMPLIAÇÃO E CONSERVAÇÃO DA REDE FÍSICA DA EDUCAÇÃO INFANTIL 4.4.90.61.00 - F. 0605 - Fonte 1500 - Aquisição de Imóveis .............................................. R$ 4.200.000,00 02.06.01.12.367.0006.2353 - CENTRO DE EDUCAÇÃO ESPECIALIZADO PARA ATENDIMENTO AOS ALUNOS COM DIFICULDADE E TRANSTORNOS DE APRENDIZAGEM 3.1.90.11.00 - F. 0634 - Fonte 1500 - Vencimentos e Vantagens Fixas Pessoal Civil .............. R$ 330.000,00 3.1.90.16.00 - F. 0636 - Fonte 1500 - Outras Despesas Variáveis Pessoal Civil ........................ R$ 20.000,00 3.3.90.30.00 - F. 0638 - Fonte 1500 - Material de Consumo ................................................... R$ 50.000,00 3.3.90.36.00 - F. 0639 - Fonte 1500 - Outros Serviços de Terceiros Pessoa Física ................... R$ 50.000,00 3.3.90.39.00 - F. 0640 - Fonte 1500 - Outros Serviços de Terceiros - Pessoa Jurídica .............. R$ 90.000,00 3.3.90.40.00 - F. 0641 - Fonte 1500 - Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica ................................................................................................................................. R$ 10.000,00 3.3.90.46.00 - F. 0642 - Fonte 1500 - Auxílio-alimentação ................................................... R$ 100.000,00 3.3.90.49.00 - F. 0643 - Fonte 1500 - Auxílio-Transporte ..................................................... R$ 100.000,00 3.3.90.93.00 - F. 0644 - Fonte 1500 - Indenizações e Restituições ......................................... R$ 10.000,00 4.4.90.52.00 - F. 0645 - Fonte 1500 - Equipamentos e Material Permanente ......................... R$ 50.000,00 Total ................................................................................................................................ R$ 6.530.000,00\n§ 2º Este crédito vigorará até 31/12/2023.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\nDivinópolis, 23 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.289, de 23 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09288",
+   "short": "Lei 9288/2023",
+   "title": "Lei nº 9.288, de 23 de outubro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19608",
+   "first_law": "lei-2023-09288",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-26",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19608/lei_no_9288.2023_-_altera_l_9110.pdf",
+     "sha256": "4787b7d2f110674fd5d7285d789cb6e8309c522b6bbbd00836b91de65d48c2be",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.288, DE 23 DE OUTUBRO DE 2023.\nAltera o inciso III do art. 2º, o art. 4º e os incisos I e II do art. 5º, da Lei Municipal nº 9.110, de 4 de outubro de 2022, que trata sobre o Programa de Apoio ao Esporte Amador no Município de Divinópolis e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O inciso III do art. 2º da Lei Municipal nº 9.110, de 4 de outubro de 2022, passa a vigorar com a seguinte redação:\n\"Art. 2º (…) III - incentivar e custear financeiramente a participação de atletas individuais ou em equipes, em eventos esportivos, em campeonatos a nível municipal, estadual, nacional e internacional;\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O art. 4º da Lei Municipal nº 9.110, de 4 de outubro de 2022, passa a vigorar com a seguinte redação:\n\"Art. 4º Serão beneficiados por esta Lei, organizadores de torneios ou campeonatos, atletas e instrutores esportivos das categorias infantojuvenil, juvenil, juniores e adultos, equipes amadoras que representarem o Município de Divinópolis, nas diversas modalidades esportivas municipal, estadual, federal e internacional.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os incisos I e II do art. 5º da Lei Municipal nº 9.110, de 4 de outubro de 2022, passa a vigorar com a seguinte redação: \"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O auxílio financeiro que trata esta Lei fica autorizado da seguinte forma:\nI - individual: no valor máximo de até 20 (vinte) UPFMD, por evento esportivo, municipal, estadual ou nacional, e até 40 (UPFMD) em evento esportivo internacional, levando em consideração a distância, servindo a mencionada importância como custeio ou reembolso das despesas com a participação nos eventos, inclusive do acompanhante e ou instrutor se necessário;\nII - por equipe: no valor máximo de até 60 (sessenta) UPFMD, por evento esportivo municipal, estadual ou nacional, e até 100 (cem) UPFMD, por evento esportivo internacional, levando em consideração a distância, servindo a mencionada importância como custeio ou reembolso das despesas com a participação nos eventos.\"\nArt. 4º Esta Lei entra em vigor na data da sua publicação.\nDivinópolis, 23 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.288, de 23 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09285",
+   "short": "Lei 9285/2023",
+   "title": "Lei nº 9.285, de 20 de outubro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19595",
+   "first_law": "lei-2023-09285",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-25",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19595/lei_no_9285.2023_-_nome_de_rua_-_aristoteles_manoel.pdf",
+     "sha256": "52d67be904cbf88f642a1ffd060ff89d8efad90dcc0e99d4aaa24ccd36d12f76",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.285, DE 20 DE OUTUBRO DE 2023.\nDenomina \"Aristóteles Manoel Fonseca\" a Rua \"Oito\", localizada no Residencial Alta Vista, neste Município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Aristóteles Manoel Fonseca\" a Rua \"Oito\", localizada no Residencial Alta Vista, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, Companhia de Saneamento de Minas Gerais - COPASA, Companhia Energética de Minas Gerais - CEMIG, Empresas de Telefonia e Cartórios de Registros de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 20 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.285, de 20 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09284",
+   "short": "Lei 9284/2023",
+   "title": "Lei nº 9.284, de 20 de outubro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19596",
+   "first_law": "lei-2023-09284",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-25",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19596/lei_no_9284.2023_-_nome_de_rua_-_professora_risa_passos.pdf",
+     "sha256": "5a9cd5de2030175aca39dd4081f5aeb9b0a13cd1751bba405275bbda639e4e2d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.284, DE 20 DE OUTUBRO DE 2023.\nDenomina \"Professora Risa Passos\" a Rua \"Seis\", localizada no Prolongamento do Bairro Interlagos, neste Município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Professora Risa Passos\" a Rua \"Seis\", localizada no Prolongamento Bairro Interlagos, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, Companhia de Saneamento de Minas Gerais - COPASA, Companhia Energética de Minas Gerais - CEMIG, Empresas de Telefonia e Cartórios de Registros de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 20 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.284, de 20 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09283",
+   "short": "Lei 9283/2023",
+   "title": "Lei nº 9.283, de 20 de outubro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19597",
+   "first_law": "lei-2023-09283",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-25",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19597/lei_no_9283.2023_-_nome_de_rua_-_maria_evo.pdf",
+     "sha256": "e345c462478286b918a05f6724017376d9f8b2892a2bdae78dc47a37f0d5d455",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.283, DE 20 DE OUTUBRO DE 2023.\nDenomina \"Maria Evô Correa\" a Rua \"Cinco\", localizada no Bairro Residencial Leblon, neste Município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Maria Evô Correa\" a Rua \"Cinco\", localizada no Bairro Residencial Leblon, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, Companhia de Saneamento de Minas Gerais - COPASA, Companhia Energética de Minas Gerais - CEMIG, Empresas de Telefonia e Cartórios de Registros de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 20 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.283, de 20 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09282",
+   "short": "Lei 9282/2023",
+   "title": "Lei nº 9.282, de 20 de outubro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19598",
+   "first_law": "lei-2023-09282",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-25",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19598/lei_no_9282.2023_-_nome_de_rua_-_renilda_dias.pdf",
+     "sha256": "e2395f038e76a2d24a200eaf96e8a187b7c0d4a4e9eb018358a3a7a2c26d0010",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.282, DE 20 DE OUTUBRO DE 2023.\nDenomina \"Renilda Dias\" a Rua \"Dois\", localizada no Prolongamento do Bairro Interlagos, no Município de Divinópolis/MG e dá outras providências.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Renilda Dias\" a Rua \"Dois\", localizada no Prolongamento do Bairro Interlagos, neste Município de Divinópolis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, Companhia de Saneamento de Minas Gerais - COPASA, Companhia Energética de Minas Gerais - CEMIG, Empresas de Telefonia e Cartórios de Registros de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 20 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.282, de 20 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09281",
+   "short": "Lei 9281/2023",
+   "title": "Lei nº 9.281, de 19 de outubro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19606",
+   "first_law": "lei-2023-09281",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-26",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19606/lei_no_9281.2023_-_credito_adicional.pdf",
+     "sha256": "e6dbd9ff6d7c313893bde71121164876ca115ffdbd6ab687b1626216b0a94fc7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.281, DE 19 DE OUTUBRO DE 2023.\nAutoriza o Poder Executivo a abrir na Secretaria Municipal de Trânsito e Segurança Pública e Mobilidade Urbana o Crédito Adicional Suplementar no montante de R$ 50.000,00.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a abrir na Secretaria Municipal de Trânsito e Segurança Pública e Mobilidade Urbana o crédito adicional suplementar no montante de R$ 50.000,00 (cinquenta mil reais), a fim de atender as seguintes despesas:\n02.13.01.26.451.0014.1900 - IMPLANTAÇÃO E MANUTENÇÃO DO SISTEMA DE TRÂNSITO E TRANSPORTE 3.3.90.39.00 - F. 1286 - Fonte 1710 - Outros Serviços de Terceiros - Pessoa Jurídica....R$ 50.000,00 Total .................................................................................................................... R$ 50.000,00\n§ 1º São os seguintes os recursos necessários à abertura do crédito adicional suplementar mencionado no caput:\n02.06.01.12.361.0006.1350 - AMPLIAÇÃO E CONSERVAÇÃO DA REDE FÍSICA ESCOLAR DO ENSINO FUNDAMENTAL 4.4.90.51.00 - F. 0586 - Fonte 1710 - Obras e Instalações.............................................R$ 50.000,00 Total .................................................................................................................... R$ 50.000,00\n§ 2º Este crédito vigorará até 31/12/2023.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\nDivinópolis, 19 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.281, de 19 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09280",
+   "short": "Lei 9280/2023",
+   "title": "Lei nº 9.280, de 11 de outubro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19576",
+   "first_law": "lei-2023-09280",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-17",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19576/lei_no_9280.2023_-_credito_adicional_semusa.pdf",
+     "sha256": "f845927c6518e510810701cab7d6ea64145d7a66d2a6075511c67edfabfeee21",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.280, DE 11 DE OUTUBRO DE 2023.\nAutoriza o Poder Executivo a abrir na Secretaria Municipal de Saúde, o Crédito Adicional Suplementar no montante de R$ 3.326.280,50.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a abrir na Secretaria Municipal de Saúde, o Crédito Adicional Suplementar no montante de R$ 3.326.280,50 (três milhões, trezentos e vinte e seis mil, duzentos e oitenta reais e cinquenta centavos), a fim de atender as seguintes despesas:\n02.12.02.10.302.0007.2821 - PISO SALARIAL DOS PROFISSIONAIS DE ENFERMAGEM 3.1.90.11.00 - F. 1583 - Fonte 1605 - Vencimentos e Vantagens Fixas - P. Civil..........................R$590.957,50 3.3.50.41.00 - F. 1584 - Fonte 1605 - Contribuições..............................................................R$ 2.392.363,05 3.3.50.85.00 - F. 1585 - Fonte 1605 - Contrato de Gestão.........................................................R$ 337.648,65 3.3.70.41.00 - F. 1586 - Fonte 1605 - Contribuições.....................................................................R$ 5.311,30 Total..............................................................................................................................R$ 3.326.280,50\n§ 1º Nos termos do inciso II do art. 43 Lei Federal nº 4.320/64, para dar cobertura à abertura do crédito adicional suplementar mencionado no caput serão utilizados recursos de excesso de arrecadação demonstrado no cálculo de tendência de excesso de arrecadação da Fonte 1605 (Assistência financeira da União destinada à complementação ao pagamento dos pisos salariais para profissionais da enfermagem) em), de acordo com metodologia de cálculo\n§ 2º Este crédito vigorará até 31 de dezembro de 2023.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\nDivinópolis, 11 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.280, de 11 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-09279",
+   "short": "Lei 9279/2023",
+   "title": "Lei nº 9.279, de 11 de outubro de 2023",
+   "url": "https://sapl.divinopolis.mg.leg.br/norma/19590",
+   "first_law": "lei-2023-09279",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-20",
+     "source_url": "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/2023/19590/lei_no_9279.2023_-_nome_de_rua_-_manoel_canedo_da_silva.pdf",
+     "sha256": "1c8579802605d739ea7f5682927e54ffb720ab4ee7da14f9c9a5878ac3096075",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 9.279, DE 11 DE OUTUBRO DE 2023.\nDenomina \"Manoel Canêdo da Silva\" a Rua \"Quatro\", localizada no Bairro Residencial Leblon, neste Município.\nO povo do Município de Divinópolis, por seus representantes legais, aprova e eu, na qualidade de Prefeito Municipal, em seu nome sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Manoel Canêdo da Silva\" a Rua \"Quatro\", localizada no Bairro Residencial Leblon, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Prefeitura Municipal providenciará a colocação de placas indicativas no local, bem como a devida comunicação à Empresa Brasileira de Correios e Telégrafos - ECT, Companhia de Saneamento de Minas Gerais - COPASA, Companhia Energética de Minas Gerais - CEMIG, Empresas de Telefonia e Cartórios de Registros de Imóveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A justificativa da presente Lei é parte integrante da mesma e com ela se publica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nDivinópolis, 11 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 9.279, de 11 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
